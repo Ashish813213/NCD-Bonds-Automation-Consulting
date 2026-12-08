@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T17:34:44.480700+05:30",
+  "summary": {
+    "platforms_scanned": 13,
+    "platforms_ok": 7,
+    "platforms_failed": 0,
+    "platforms_skipped": 6,
+    "active_bonds_found": 4,
+    "new_bonds_detected": 0
+  },
+  "new_bonds": [],
+  "platforms": {
+    "Jiraaf": {
+      "status": "ok",
+      "bonds": [
+        {
+          "isin": "INE04UP07139",
+          "issuer": "BEST SERVICES",
+          "security_name": "BEST SERVICES",
+          "coupon_percent": 15.5,
+          "yield_percent": null,
+          "maturity_date": "2027-03-27",
+          "status": "active",
+          "rating": "BBB+",
+          "source_url": "https://www.jiraaf.com/bonds/isin/INE04UP07139",
+          "platform": "Jiraaf"
+        },
+        {
+          "isin": "INE138I07044",
+          "issuer": "MARWADI SHARES FINANCE",
+          "security_name": "MARWADI SHARES FINANCE",
+          "coupon_percent": 10.0,
+          "yield_percent": 10.5,
+          "maturity_date": "2027-11-01",
+          "status": "active",
+          "rating": "A+",
+          "source_url": "https://www.jiraaf.com/bonds/isin/INE138I07044",
+          "platform": "Jiraaf"
+        },
+        {
+          "isin": "INE403Q07GF7",
+          "issuer": "KOSAMATTAM FINANCE LTD",
+          "security_name": "KOSAMATTAM FINANCE LTD",
+          "coupon_percent": 10.0,
+          "yield_percent": 10.0,
+          "maturity_date": "2027-08-29",
+          "status": "active",
+          "rating": "A+",
+          "source_url": "https://www.jiraaf.com/bonds/isin/INE403Q07GF7",
+          "platform": "Jiraaf"
+        },
+        {
+          "isin": "INE916Y07107",
+          "issuer": "AKME FINTRADE INDIA",
+          "security_name": "AKME FINTRADE INDIA",
+          "coupon_percent": 11.4,
+          "yield_percent": 12.65,
+          "maturity_date": "2028-09-10",
+          "status": "active",
+          "rating": "A+",
+          "source_url": "https://www.jiraaf.com/bonds/isin/INE916Y07107",
+          "platform": "Jiraaf"
+        }
+      ],
+      "error": null,
+      "note": null
+    },
+    "Tippsons": {
+      "status": "skipped",
+      "bonds": [],
+      "error": null,
+      "note": "Listing page URL not confirmed yet - add it under 'listing_urls'."
+    },
+    "Stable Money": {
+      "status": "ok",
+      "bonds": [],
+      "error": null,
+      "note": null
+    },
+    "BondsIndia": {
+      "status": "ok",
+      "bonds": [],
+      "error": "https://www.bondsindia.com/bond-directory/bonds -> HTTPError: 404 Client Error: Not Found for url: https://digifinn.com/bond-directory/bonds",
+      "note": null
+    },
+    "GRIP": {
+      "status": "ok",
+      "bonds": [],
+      "error": null,
+      "note": null
+    },
+    "IDBI Capital": {
+      "status": "skipped",
+      "bonds": [],
+      "error": null,
+      "note": "Listing page URL not confirmed yet - add it under 'listing_urls'."
+    },
+    "Phillip Capital": {
+      "status": "skipped",
+      "bonds": [],
+      "error": null,
+      "note": "Listing page URL not confirmed yet - add it under 'listing_urls'."
+    },
+    "Wint Wealth": {
+      "status": "ok",
+      "bonds": [],
+      "error": null,
+      "note": null
+    },
+    "Liquid Loans": {
+      "status": "skipped",
+      "bonds": [],
+      "error": null,
+      "note": "Listing page URL not confirmed yet - add it under 'listing_urls'."
+    },
+    "Golden Pi": {
+      "status": "ok",
+      "bonds": [],
+      "error": "https://www.goldenpi.com/bonds -> HTTPError: 404 Client Error: Not Found for url: https://goldenpi.com/bonds",
+      "note": null
+    },
+    "SMEST": {
+      "status": "ok",
+      "bonds": [],
+      "error": "https://smest.in/bonds -> HTTPError: 404 Client Error: Not Found for url: https://smest.in/bonds",
+      "note": null
+    },
+    "Capri Global": {
+      "status": "skipped",
+      "bonds": [],
+      "error": null,
+      "note": "Listing page URL not confirmed yet - add it under 'listing_urls'."
+    },
+    "FinStars": {
+      "status": "skipped",
+      "bonds": [],
+      "error": null,
+      "note": "Listing page URL not confirmed yet - add it under 'listing_urls'."
+    }
+  }
+}

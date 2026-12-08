@@ -1,0 +1,3812 @@
+{
+ "IN00200": {
+  "name": "Government Of India",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "GOI Loan",
+   "GOVERNMENT OF INDIA",
+   "Government Of India",
+   "Government of India",
+   "Government of India (T-Bill)"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "IN10201": {
+  "name": "Government of Andhra Pradesh",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Government of Andhra Pradesh"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "IN13201": {
+  "name": "GOVERNMENT OF BIHAR",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "GOVERNMENT OF BIHAR"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "IN14202": {
+  "name": "GOVERNMENT OF GOA",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "GOVERNMENT OF GOA"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "IN15201": {
+  "name": "Government of Gujarat",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Government of Gujarat"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "IN19201": {
+  "name": "Government of Karnataka",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "GOVERNMENT OF KARNATAKA",
+   "Government of Karnataka"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "IN20201": {
+  "name": "Government of Kerala",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Government of Kerala"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "IN21201": {
+  "name": "GOVERNMENT OF MADHYA PRADESH",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "GOVERNMENT OF MADHYA PRADESH"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "IN22201": {
+  "name": "GOVERNMENT OF MAHARASHTRA",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "GOVERNMENT OF MAHARASHTRA"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "IN29201": {
+  "name": "Government Of Rajasthan",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Government Of Rajasthan"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "IN31202": {
+  "name": "GOVERNMENT OF TAMIL NADU",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "GOVERNMENT OF TAMIL NADU",
+   "Government Of Tamil Nadu"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "IN33202": {
+  "name": "GOVERNMENT OF UTTAR PRADESH",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "GOVERNMENT OF UTTAR PRADESH",
+   "government of uttar pradesh"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "IN49202": {
+  "name": "Government Of Jammu and Kashmir",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Government Of Jammu and Kashmir"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE002A": {
+  "name": "Reliance Industries Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "RELIANCE INDUSTRIES LIMITED",
+   "Reliance Industries Limited"
+  ],
+  "platforms": {
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE00DJ": {
+  "name": "Tapir Constructions Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Tapir Construction Limited",
+   "Tapir Constructions Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE00XL": {
+  "name": "B.N. Agritech Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "B.N. Agritech Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE01CY": {
+  "name": "ICL Fincorp Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "ICL Fincorp Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE01HV": {
+  "name": "Vivriti Capital Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "VIVRITI CAPITAL LIMITED",
+   "Vivriti Capital Limited",
+   "Vivriti Capital Private Limited"
+  ],
+  "platforms": {
+   "Jiraaf": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE01YL": {
+  "name": "Earlysalary Services Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "EARLYSALARY SERVICES PRIVATE LIMITED",
+   "EarlySalary",
+   "EarlySalary Services Private Limited",
+   "Earlysalary Services Private Limited",
+   "Fibe (formerly Earlysalary)"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE020B": {
+  "name": "Rural Electrification Corporation Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "REC LIMITED",
+   "REC Limited",
+   "Rural Electrification Corporation Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE027E": {
+  "name": "L and T Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "L and T Finance Limited",
+   "L&T FINANCE LIMITED",
+   "L&T Finance Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE02JD": {
+  "name": "Godrej Housing Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Godrej Housing Finance Limited"
+  ],
+  "platforms": {
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE02KN": {
+  "name": "Godrej Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Godrej Finance Limited"
+  ],
+  "platforms": {
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE02QA": {
+  "name": "ASK Financial Holdings Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "ASK FINANCIAL HOLDINGS PRIVATE LIMITED",
+   "ASK Financial Holdings Private Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE031A": {
+  "name": "Housing and Urban Development Corporation Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Housing and Urban Development Corporation Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE033L": {
+  "name": "Tata Capital Housing Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "TATA CAPITAL HOUSING FINANCE LIMITED",
+   "Tata Capital Housing Finance Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE03JZ": {
+  "name": "Share India Securities Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Share India Securities",
+   "Share India Securities Limited",
+   "Share India Securities Ltd"
+  ],
+  "platforms": {
+   "Jiraaf": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE03K3": {
+  "name": "Satin Finserv Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "SATIN FINSERV LIMITED",
+   "Satin Finserv",
+   "Satin Finserv Limited"
+  ],
+  "platforms": {
+   "Jiraaf": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE040A": {
+  "name": "Hdfc Bank Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Hdfc Bank Limited"
+  ],
+  "platforms": {
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE046W": {
+  "name": "Muthoot Microfin Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "MUTHOOT MICROFIN LIMITED",
+   "Muthoot Microfin Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE049A": {
+  "name": "Himatsingka Seide Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Himatsingka Seide Limited"
+  ],
+  "platforms": {
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE04HY": {
+  "name": "Vedika Credit Capital Ltd",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Vedika Credit Capital Limited",
+   "Vedika Credit Capital Ltd"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE04Q9": {
+  "name": "Dar Credit & Capital Ltd.",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Dar Credit & Capital Ltd."
+  ],
+  "platforms": {
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE04SE": {
+  "name": "Choice Finserv Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Choice Finserv Private Limited"
+  ],
+  "platforms": {
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE04UP": {
+  "name": "Best Capital Services Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "BEST CAPITAL SERVICES LIMITED",
+   "Best Capital Services",
+   "Best Capital Services Limited"
+  ],
+  "platforms": {
+   "Jiraaf": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE04VS": {
+  "name": "OXYZO Financial Services Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "OXYZO Financial Services Limited",
+   "Oxyzo"
+  ],
+  "platforms": {
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE053F": {
+  "name": "Indian Railway Finance Corporation Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Indian Railway Finance Corporation Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE05F4": {
+  "name": "Muthoot Mercantile Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "MUTHOOT MERCANTILE LIMITED",
+   "Muthoot Mercantile Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE06E5": {
+  "name": "Hella Infra Market Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Hella Infra Market Private Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE06WU": {
+  "name": "LAXMI INDIA FINANCE LIMITED",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "LAXMI INDIA FINANCE LIMITED"
+  ],
+  "platforms": {
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE076I": {
+  "name": "RDC Concrete (India) Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "RDC Concrete (India) Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE07HK": {
+  "name": "Krazybee Services Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "KRAZYBEE SERVICES LIMITED",
+   "KRAZYBEE SERVICES PRIVATE LIMITED",
+   "KrazyBee Services Limited",
+   "Krazybee Services",
+   "Krazybee Services Private Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE08XP": {
+  "name": "Akara Capital Advisors Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Akara",
+   "Akara Capital Advisors Private Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0A30": {
+  "name": "Western Capital Advisors Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Western Capital Advisors Private Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0APB": {
+  "name": "Mangalam Global Enterprise Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "MANGALAM GLOBAL ENTERPRISE LIMITED",
+   "Mangalam Global Enterprise Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0B2O": {
+  "name": "Prisma Global Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "PRISMA GLOBAL LIMITED",
+   "Prisma Global Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0BNQ": {
+  "name": "Avanti Finance Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "AVANTI FINANCE PRIVATE LIMITED",
+   "Avanti Finance Private Limited"
+  ],
+  "platforms": {
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0BUS": {
+  "name": "Indel Money Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "INDEL MONEY LIMITED",
+   "Indel",
+   "Indel Money Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0CYK": {
+  "name": "Purple Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Purple Finance Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0D8F": {
+  "name": "OPG Power Generation Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "OPG Power Generation Private Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0FWI": {
+  "name": "Sindhuja",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Sindhuja"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0GCN": {
+  "name": "Adani Airport Holdings Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "ADANI AIRPORT HOLDINGS LIMITED",
+   "Adani Airport Holdings",
+   "Adani Airport Holdings Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0I5X": {
+  "name": "Monedo Financial Services Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "MONEDO FINANCIAL SERVICES PRIVATE LIMITED",
+   "Monedo Financial Services Private Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0IID": {
+  "name": "Prachay Capital Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Prachay Capital Limited"
+  ],
+  "platforms": {
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0IX2": {
+  "name": "Namdev Finvest Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "NAMDEV FINVEST LIMITED",
+   "Namdev Finvest Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0JZO": {
+  "name": "Lucina Land Development Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Lucina Land Development Limited"
+  ],
+  "platforms": {
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0KUG": {
+  "name": "NATIONAL BANK FOR FINANCING INFRASTRUCTURE AND DEVELOPMENT",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "NATIONAL BANK FOR FINANCING INFRASTRUCTURE AND DEVELOPMENT"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0M23": {
+  "name": "Andhra Pradesh State Beverages Corporation Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "ANDHRA PRADESH STATE BEVERAGES CORPORATION LIMITED",
+   "Andhra Pradesh State Beverages Corporation Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0MEG": {
+  "name": "Viviana Power Tech Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Viviana Power Tech Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0MYJ": {
+  "name": "Progfin Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Progfin Private Limited",
+   "Progfin Private Ltd"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0NES": {
+  "name": "Keertana Finserv Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Keertana",
+   "Keertana Finserv",
+   "Keertana Finserv Limited",
+   "Keertana Finserv Private Limited"
+  ],
+  "platforms": {
+   "Jiraaf": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0O7U": {
+  "name": "Unigold Finance",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Unigold Finance",
+   "Unigold Finance Limited"
+  ],
+  "platforms": {
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0ONG": {
+  "name": "NTPC GREEN ENERGY LIMITED",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "NTPC GREEN ENERGY LIMITED"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0P6G": {
+  "name": "Hella Infra Market Retail Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Hella Infra Market Retail Private Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0R94": {
+  "name": "AVP Infracon Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "AVP Infracon Limited",
+   "Avp Infracon Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0S3G": {
+  "name": "Pace Digitek Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Pace Digitek Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0VOV": {
+  "name": "DevX",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "DevX"
+  ],
+  "platforms": {
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0Z48": {
+  "name": "Cyqure India Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Cyqure India Private Limited"
+  ],
+  "platforms": {
+   "Jiraaf": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE101Q": {
+  "name": "Muthoot Mcred Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "MUTHOOT MCRED LIMITED",
+   "Muthoot MCred Limited",
+   "Muthoot Mcred",
+   "Muthoot Mcred Limited",
+   "Muthoottu Mini Financiers Ltd"
+  ],
+  "platforms": {
+   "Jiraaf": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE103C": {
+  "name": "SMC Global Securities Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "SMC Global Securities Limited",
+   "Smc Global Securities Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE109C": {
+  "name": "Arman Financial Services Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Arman Financial Services Limited",
+   "Arman Financials"
+  ],
+  "platforms": {
+   "Jiraaf": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE121A": {
+  "name": "Cholamandalam Investment And Finance Company Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Cholamandalam Investment And Finance Company Limited"
+  ],
+  "platforms": {
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE134E": {
+  "name": "Power Finance Corporation Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "POWER FINANCE CORPORATION LIMITED",
+   "Power Finance Corporation Limited",
+   "Power Finance Corporation Ltd"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE138I": {
+  "name": "Marwadi Shares and Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "MARWADI SHARES AND FINANCE LIMITED",
+   "Marwadi Shares and Finance Limited"
+  ],
+  "platforms": {
+   "Jiraaf": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE146O": {
+  "name": "Hinduja Leyland Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "HINDUJA LEYLAND FINANCE LIMITED",
+   "Hinduja Leyland Finance Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE148I": {
+  "name": "Sammaan Capital Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "SAMMAAN CAPITAL LIMITED",
+   "Sammaan Capital Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE14H4": {
+  "name": "Finnable Credit Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Finnable Credit Private Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE153A": {
+  "name": "Mahanagar Telephone Nigam Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "MAHANAGAR TELEPHONE NIGAM LIMITED",
+   "Mahanagar Telephone Nigam Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE179P": {
+  "name": "Dvara Kshetriya Gramin Financial Services Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Dvara",
+   "Dvara Kshetriya Gramin Financial Services Private Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE180C": {
+  "name": "Capri Global Capital Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "CAPRI GLOBAL CAPITAL LIMITED",
+   "Capri Global Capital Limited"
+  ],
+  "platforms": {
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE1QWF": {
+  "name": "GREAVES FINANCE LIMITED",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "GREAVES FINANCE LIMITED"
+  ],
+  "platforms": {
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE1VXE": {
+  "name": "STL Networks Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "STL Networks Limited"
+  ],
+  "platforms": {
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE210Y": {
+  "name": "ITI Gold Loans Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "ITI GOLD LOANS LIMITED",
+   "ITI Gold Loans Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE229U": {
+  "name": "Namra Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Namra Finance Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE244B": {
+  "name": "Patel Engineering Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Patel Engineering Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE246R": {
+  "name": "NIIF Infrastructure Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "NIIF Infrastructure Finance Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE261F": {
+  "name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE282H": {
+  "name": "Jio Credit Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "JIO CREDIT LIMITED",
+   "Jio Credit",
+   "Jio Credit Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE296A": {
+  "name": "Baja Finance Limited Co",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Baja Finance Limited Co",
+   "Bajaj Finance Limited"
+  ],
+  "platforms": {
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE296G": {
+  "name": "Muthoot Capital Services Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "MUTHOOT CAPITAL SERVICES LIMITED",
+   "Muthoot Capital",
+   "Muthoot Capital Services Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE296Q": {
+  "name": "Moneyboxx Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "MoneyBoxx Finance Limited",
+   "Moneyboxx Finance Limited"
+  ],
+  "platforms": {
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE2LQA": {
+  "name": "SAARATHI FINANCE AND CREDIT PRIVATE LIMITED",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "SAARATHI FINANCE AND CREDIT PRIVATE LIMITED",
+   "Saarathi Finance and Credit Private Limited"
+  ],
+  "platforms": {
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE2T2Q": {
+  "name": "Hyderabad Metropolitan Development Authority",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "HYDERABAD METROPOLITAN DEVELOPMENT AUTHORITY",
+   "Hyderabad Metropolitan Development Authority"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE2Z09": {
+  "name": "Chain-N-Chains Jewels Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Chain-N-Chains Jewels Limited"
+  ],
+  "platforms": {
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE306N": {
+  "name": "Tata Capital Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "TATA CAPITAL LIMITED",
+   "Tata Capital Limited",
+   "Tata Motors Finance Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE312X": {
+  "name": "Magma General Insurance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Magma General Insurance Limited"
+  ],
+  "platforms": {
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE321N": {
+  "name": "InCred Financial Services Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "InCred Financial",
+   "InCred Financial Services Limited",
+   "Incred Financial Services Limited"
+  ],
+  "platforms": {
+   "Jiraaf": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE342T": {
+  "name": "Navi Finserv Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Navi Finserv Limited"
+  ],
+  "platforms": {
+   "Jiraaf": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE345H": {
+  "name": "Capital India Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Capital India Finance Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE348L": {
+  "name": "MAS Financial Services Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "MAS Financial",
+   "MAS Financial Services Limited",
+   "MAS Financial Services Ltd"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE363T": {
+  "name": "Agriwise Finserv Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "AGRIWISE FINSERV LIMITED",
+   "Agriwise Finserv Limited"
+  ],
+  "platforms": {
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE366T": {
+  "name": "Light Microfinance Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Light Microfinance Private Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE377Y": {
+  "name": "Bajaj Housing Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Bajaj Housing Finance Limited"
+  ],
+  "platforms": {
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE385W": {
+  "name": "Dishman Carbogen Amcis Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Dishman Carbogen Amcis",
+   "Dishman Carbogen Amcis Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE389Z": {
+  "name": "Profectus Capital Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Profectus Capital Private Limited"
+  ],
+  "platforms": {
+   "Jiraaf": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE401T": {
+  "name": "ITI Housing Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "ITI Housing Finance Limited"
+  ],
+  "platforms": {
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE403Q": {
+  "name": "Kosamattam Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "KOSAMATTAM FINANCE LIMITED",
+   "Kosamattam Finance Limited",
+   "Kosamattam Finance Ltd"
+  ],
+  "platforms": {
+   "Jiraaf": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE413U": {
+  "name": "IIFL Samasta Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "IIFL SAMASTA FINANCE LIMITED",
+   "IIFL Samasta Finance Limited",
+   "Iifl Samasta"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE414G": {
+  "name": "Muthoot Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "MUTHOOT FINANCE LIMITED",
+   "Muthoot Finance Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE420C": {
+  "name": "Paisalo Digital Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "PAISALO DIGITAL LIMITED",
+   "Paisalo",
+   "Paisalo Digital",
+   "Paisalo Digital Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE423A": {
+  "name": "Adani Enterprises Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Adani Enterprises Limited",
+   "Adani Enterprises NCD"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Phillip Capital": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE443L": {
+  "name": "Belstar Microfinance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Belstar Microfinance Limited"
+  ],
+  "platforms": {
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE477L": {
+  "name": "IIFL Home Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "IIFL Home Finance Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE501X": {
+  "name": "Aye Finance Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "AYE FINANCE LIMITED",
+   "AYE Finance Limited",
+   "Aye Finance Limited",
+   "Aye Finance Private Limited"
+  ],
+  "platforms": {
+   "Jiraaf": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE511C": {
+  "name": "Poonawalla Fincorp Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "POONAWALLA FINCORP LIMITED",
+   "Poonawalla Fincorp Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE514Q": {
+  "name": "Pahal Financial Services Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Pahal Financial Services Private Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE515Q": {
+  "name": "Annapurna Finance Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Annapurna Finance Private Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE516Q": {
+  "name": "Asirvad Micro Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "ASIRVAD MICRO FINANCE LIMITED",
+   "Asirvad Micro Finance Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE516Y": {
+  "name": "Piramal Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Piramal Finance Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE519Q": {
+  "name": "Au Small Finance Bank Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Au Small Finance Bank Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE522D": {
+  "name": "Manappuram Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Manappuram Finance Limited"
+  ],
+  "platforms": {
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE523L": {
+  "name": "Nuvama Wealth And Investment Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Nuvama Wealth And Investment Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE530B": {
+  "name": "IIFL Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "IIFL FINANCE LIMITED",
+   "IIFL Finance Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE530L": {
+  "name": "Nido Home Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Nido Home Finance Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE532F": {
+  "name": "Edelweiss Financial Services Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Edelweiss Financial Services Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE537P": {
+  "name": "India Infradebt Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "India Infradebt Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE539K": {
+  "name": "Credila Financial Services Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Credila Financial Services Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE540P": {
+  "name": "U.P. Power Corporation Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "U.P. Power Corporation Limited",
+   "UP Power Corporation Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE545L": {
+  "name": "Mangal Credit and Fincorp Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Mangal Credit and Fincorp Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE549K": {
+  "name": "Muthoot Fincorp Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "MUTHOOT FINCORP LIMITED",
+   "Muthoot Fincorp Limited",
+   "Muthoot Fincorp Limited 1"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Phillip Capital": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE579F": {
+  "name": "NASHIK MUNICIPAL CORPORATION",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "NASHIK MUNICIPAL CORPORATION"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE583D": {
+  "name": "UGRO Capital Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "UGRO Capital Limited",
+   "Ugro"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Jiraaf": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE604O": {
+  "name": "DMI Finance Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "DMI FINANCE PRIVATE LIMITED",
+   "DMI Finance Private Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE658F": {
+  "name": "Kerala Infrastructure Investment Fund Board",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "KERALA INFRASTRUCTURE INVESTMENT FUND BOARD",
+   "Kerala Infrastructure Investment Fund Board"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE674K": {
+  "name": "Aditya Birla Capital Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "ADITYA BIRLA CAPITAL LIMITED",
+   "Aditya Birla Capital Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE721A": {
+  "name": "SHRIRAM FINANCE LIMITED",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "SHRIRAM FINANCE LIMITED"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE734I": {
+  "name": "Finkurve Financial Services Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Finkurve Financial Services Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE735W": {
+  "name": "Utkarsh Small Finance Bank Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "UTKARSH SMALL FINANCE BANK LIMITED",
+   "Utkarsh Small Finance Bank Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE741K": {
+  "name": "CreditAccess Grameen Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "CREDITACCESS GRAMEEN LIMITED",
+   "CreditAccess Grameen Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE756I": {
+  "name": "HDB Financial Services Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "HDB Financial Services Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE760I": {
+  "name": "MEGHALAYA ENERGY CORPORATION LIMITED",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "MEGHALAYA ENERGY CORPORATION LIMITED",
+   "Meghalaya Energy Corporation Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE786X": {
+  "name": "ORANGE RETAIL FINANCE INDIA PRIVATE LIMITED",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "ORANGE RETAIL FINANCE INDIA PRIVATE LIMITED"
+  ],
+  "platforms": {
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE787H": {
+  "name": "India Infrastructure Finance Company Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "India Infrastructure Finance Company Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE814O": {
+  "name": "NeoGrowth Credit Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "NEOGROWTH CREDIT PRIVATE LIMITED",
+   "NeoGrowth Credit Private Limited",
+   "Neogrowth Credit"
+  ],
+  "platforms": {
+   "Jiraaf": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE818W": {
+  "name": "ESAF Small Finance Bank Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "ESAF Small Finance Bank Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE836B": {
+  "name": "Satin Creditcare Network Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Satin Creditcare Network Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE859C": {
+  "name": "IKF Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "IKF FINANCE LIMITED",
+   "IKF Finance Limited"
+  ],
+  "platforms": {
+   "Jiraaf": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE882Z": {
+  "name": "Muthoot Housing Finance Company Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Muthoot Housing Finance Company Limited"
+  ],
+  "platforms": {
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE884Q": {
+  "name": "Midland Microfin Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Midland Microfin Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": false
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE891K": {
+  "name": "Axis Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Axis Finance Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE896L": {
+  "name": "Indostar Capital Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Indostar Capital Finance Limited"
+  ],
+  "platforms": {
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE906B": {
+  "name": "National Highways Authority Of India",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "NATIONAL HIGHWAYS AUTHORITY OF INDIA",
+   "National Highways Authority Of India"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE911L": {
+  "name": "Mahaveer Finance",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Mahaveer Finance",
+   "Mahaveer Finance India Limited"
+  ],
+  "platforms": {
+   "Golden Pi": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE912E": {
+  "name": "SBI GLOBAL FACTORS LIMITED",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "SBI GLOBAL FACTORS LIMITED"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE916D": {
+  "name": "Kotak Mahindra Prime Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Kotak Mahindra Prime Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE916Y": {
+  "name": "Akme Fintrade (India) Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "AKME FINTRADE (INDIA) LIMITED",
+   "Akme Fintrade (India) Limited",
+   "Akme Fintrade Ltd."
+  ],
+  "platforms": {
+   "Jiraaf": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE918K": {
+  "name": "Nuvama Wealth Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Nuvama Wealth Finance Limited"
+  ],
+  "platforms": {
+   "BondsIndia (Digifinn)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE926R": {
+  "name": "Unifinz Capital India Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "UNIFINZ CAPITAL INDIA LIMITED",
+   "Unifinz Capital India Limited"
+  ],
+  "platforms": {
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE950O": {
+  "name": "Mahindra Rural Housing Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "MAHINDRA RURAL HOUSING FINANCE LIMITED",
+   "Mahindra Rural Housing Finance Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE957N": {
+  "name": "Hero FinCorp Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "HERO FINCORP LIMITED",
+   "Hero FinCorp Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "active": false
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE961U": {
+  "name": "AlphaGrep Securities Private Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "AlphaGrep Securities Private Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE996U": {
+  "name": "Si Creva Capital Services Pvt Ltd",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Kissht (Si Creva)",
+   "Si Creva Capital Services Pvt Ltd"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE998Y": {
+  "name": "Berar Finance Limited",
+  "first_seen": "2026-12-07",
+  "aliases": [
+   "Berar Finance Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "IN32202": {
+  "name": "GOVERNMENT OF TRIPURA",
+  "first_seen": "2026-12-08",
+  "aliases": [
+   "GOVERNMENT OF TRIPURA"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "IN35201": {
+  "name": "Government Of Chhattisgarh",
+  "first_seen": "2026-12-08",
+  "aliases": [
+   "Government Of Chhattisgarh"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE08KJ": {
+  "name": "Mufin Green Finance Limited",
+  "first_seen": "2026-12-08",
+  "aliases": [
+   "Mufin Green Finance Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE09B3": {
+  "name": "SLICE SMALL FINANCE BANK LIMITED",
+  "first_seen": "2026-12-08",
+  "aliases": [
+   "SLICE SMALL FINANCE BANK LIMITED"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE0LN1": {
+  "name": "Credit Wise Capital Limited",
+  "first_seen": "2026-12-08",
+  "aliases": [
+   "Credit Wise Capital Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE104W": {
+  "name": "Kanakadurga Finance Limited",
+  "first_seen": "2026-12-08",
+  "aliases": [
+   "Kanakadurga Finance Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE163N": {
+  "name": "ONGC Petro Additions Limited",
+  "first_seen": "2026-12-08",
+  "aliases": [
+   "ONGC PETRO ADDITIONS LIMITED",
+   "ONGC Petro Additions Limited"
+  ],
+  "platforms": {
+   "Tippsons (TheFixedIncome)": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   },
+   "SMEST": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE572J": {
+  "name": "Spandana Sphoorty Financial Limited",
+  "first_seen": "2026-12-08",
+  "aliases": [
+   "Spandana Sphoorty Financial Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE718F": {
+  "name": "CSL Finance Limited",
+  "first_seen": "2026-12-08",
+  "aliases": [
+   "CSL Finance Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ },
+ "INE861D": {
+  "name": "Shalibhadra Finance Limited",
+  "first_seen": "2026-12-08",
+  "aliases": [
+   "Shalibhadra Finance Limited"
+  ],
+  "platforms": {
+   "Stable Money": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-08"
+ }
+}

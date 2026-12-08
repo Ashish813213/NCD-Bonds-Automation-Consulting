@@ -1,0 +1,29 @@
+NCD platform scan – 2026-12-07
+========================================
+Platforms scanned OK: 8/13   |   active bonds: 606   |   distinct issuers: 163
+
+NEW ISSUERS (never seen before): 0
+
+Existing issuers newly listed on another platform: 0
+
+Issuers that dropped off a platform: 0
+
+Platform status:
+  Jiraaf                       OK                   19 bonds  
+  Tippsons (TheFixedIncome)    OK                  128 bonds  
+  Stable Money                 OK                   85 bonds  
+  BondsIndia (Digifinn)        OK                   71 bonds  
+  GRIP                         OK                   71 bonds  
+  IDBI Capital                 NO PUBLIC LISTING     0 bonds  No public live-bond list on IDBI Capital's site. (watching https://idbicapital.com/ipo-distribution.html for changes)
+  Phillip Capital              OK                    1 bonds  
+  Wint Wealth                  LOGIN NEEDED          0 bonds  Not logged in yet – run:  python ncd_tracker.py --login wint
+  Liquid Loans                 NO PUBLIC LISTING     0 bonds  LiquiLoans (P2P) has paused new transactions since 16-Aug-2024. (watching https://www.liquiloans.com/ for changes)
+  Golden Pi                    OK                   57 bonds  
+  SMEST                        OK                  174 bonds  
+  Capri Global                 NO PUBLIC LISTING     0 bonds  Capri Global is a lender/NCD issuer, not a bond platform – also tracked as a watched issuer. (watching https://www.capriloans.in/investors/ for changes)
+  FinStars                     NO PUBLIC LISTING     0 bonds  FinStars Capital is an NCD issuer, not a bond platform – tracked as a watched issuer across all platforms.
+
+Watched issuers:
+  Capri Global         GRIP, SMEST
+  FinStars             not listed anywhere today
+  Finstars Capital     not listed anywhere today
