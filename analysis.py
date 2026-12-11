@@ -395,6 +395,454 @@ def write_html(date, platforms, issuers, overview, isins, bonds, not_scanned, wa
     return path
 
 
+MIN_WIDE = 4                                # "present on most sites" = sold on at least this many platforms
+IPO_ONLY_PLATFORMS = {"Phillip Capital"}   # only distributes public NCD issues – compared on those alone
+
+
+def missing_bonds(df, platforms):
+    """One row per (platform, bond) where the bond is sold on another platform but not on this one.
+    A bond = a corporate ISIN (INE…); a public NCD issue without an ISIN yet = 'Public issue – <issuer>'.
+    Government securities (G-Sec / SDL / T-bill ISINs IN0…–IN3…) are left out: they are not NCDs."""
+    d = df.copy()
+    d["is_ipo"] = d["type"].astype(str).str.contains("Public Issue", case=False) & (d["isin"] == "")
+    d = d[(d["isin"].str.startswith("INE")) | d["is_ipo"]].copy()
+    d["bond_key"] = d.apply(lambda r: r["isin"] if r["isin"] else "IPO:" + r["issuer_key"], axis=1)
+
+    def first(vals):
+        return next((v for v in vals if str(v).strip() and str(v) != "nan"), "")
+
+    bonds = []
+    for key, g in d.groupby("bond_key"):
+        carriers = sorted(set(g["platform"]))
+        link = first([u for u in g["url"] if str(u).startswith("http")])
+        bonds.append({
+            "key": key, "issuer_key": g["issuer_key"].iloc[0], "Issuer": g["issuer_name"].iloc[0],
+            "ISIN": "" if key.startswith("IPO:") else key,
+            "Bond type": "Public issue (NCD IPO)" if key.startswith("IPO:") else first(g["type"]),
+            "Maturity": first(g["maturity"]),
+            "Best yield %": None if g["yield_pct"].isna().all() else round(float(g["yield_pct"].max()), 2),
+            "Coupon %": None if ("coupon_pct" not in g or g["coupon_pct"].isna().all()) else round(float(g["coupon_pct"].max()), 2),
+            "Rating": first(g["rating"]),
+            "Min investment ₹": None if g["min_investment"].isna().all() else round(float(g["min_investment"].min())),
+            "Available on": ", ".join(carriers), "# platforms": len(carriers), "carriers": carriers,
+            "is_ipo": key.startswith("IPO:"), "Link": link,
+        })
+
+    issuers_on = {p: set(df.loc[df["platform"] == p, "issuer_key"]) for p in platforms}
+    rows, summary = [], []
+    for p in platforms:
+        cand = [b for b in bonds if p not in b["carriers"] and (b["is_ipo"] or p not in IPO_ONLY_PLATFORMS)]
+        for b in cand:
+            rows.append({"Not listed on": p, **{k: v for k, v in b.items() if k not in ("key", "issuer_key", "carriers", "is_ipo")},
+                         f"Issuer already on this platform?": "Yes (other bonds)" if b["issuer_key"] in issuers_on[p] else "No"})
+        summary.append({
+            "Platform": p,
+            "Bonds listed here": sum(1 for b in bonds if p in b["carriers"]),
+            "Bonds NOT listed here (sold elsewhere)": len(cand),
+            "…issuer already on this platform": sum(1 for b in cand if b["issuer_key"] in issuers_on[p]),
+            "…issuer not on this platform at all": sum(1 for b in cand if b["issuer_key"] not in issuers_on[p]),
+            "Missing bonds sold on 3+ platforms": sum(1 for b in cand if b["# platforms"] >= 3),
+            "Missing public issues (NCD IPOs)": sum(1 for b in cand if b["is_ipo"]),
+        })
+    out = pd.DataFrame(rows)
+    if not out.empty:
+        out = out.sort_values(["Not listed on", "# platforms", "Best yield %"], ascending=[True, False, False],
+                              na_position="last")
+    return pd.DataFrame(summary), out, bonds
+
+
+def _to_date(v):
+    """Platforms write dates differently (2029-09-24, 24/09/2029, 12-Oct-2028 …) – make them real dates."""
+    import datetime as _dt
+    s = str(v or "").strip()
+    if not s or s.lower() == "nan":
+        return None
+    if len(s) > 10 and s[4] == "-" and s[10] in "T ":
+        s = s[:10]                                    # 2028-06-12T00:00:00 -> 2028-06-12
+    for fmt in ("%Y-%m-%d", "%d/%m/%Y", "%d-%b-%Y", "%d %b %Y", "%d-%m-%Y", "%d %B %Y", "%d-%B-%Y"):
+        try:
+            return _dt.datetime.strptime(s, fmt).date()
+        except ValueError:
+            continue
+    return None
+
+
+NOT_COMPARED_TEXT = ("Wint Wealth (needs a one-time login: run_tracker.bat --login wint); IDBI Capital, Liquid Loans, "
+                     "Capri Global, FinStars (no public bond list); Bondbazaar, Aspero, InCred Money, Finzace and the "
+                     "stock brokers (Zerodha, Angel One, ICICI Direct, HDFC Sky, Kotak, Nuvama …) show bonds only after login. "
+                     "Groww's bonds come from Aspero/Yubi and Upstox's from IndiaBonds, so those two partly mirror them.")
+
+
+def write_missing_bonds(date, df, platforms, status_df=None):
+    """Easy-to-use workbook: START HERE sheet + one sheet per platform listing the bonds it does NOT have."""
+    import shutil
+    from openpyxl import Workbook
+    from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
+    from openpyxl.utils import get_column_letter
+    from openpyxl.worksheet.page import PageMargins
+
+    summary, miss, bond_list = missing_bonds(df, platforms)
+    scan_day = _to_date(date)
+    scan_txt = scan_day.strftime("%d %b %Y") if scan_day else date
+
+    NAVY, WHITE = "1F3864", "FFFFFF"
+    RED_BG, YEL_BG, GREY = "FCE4D6", "FFF2CC", "F2F2F2"
+    title_font = Font(size=18, bold=True, color=NAVY)
+    h2 = Font(size=13, bold=True, color=NAVY)
+    hdr_font = Font(bold=True, color=WHITE)
+    hdr_fill = PatternFill("solid", fgColor=NAVY)
+    red = PatternFill("solid", fgColor=RED_BG)
+    yel = PatternFill("solid", fgColor=YEL_BG)
+    grey = PatternFill("solid", fgColor=GREY)
+    link_font = Font(color="0563C1", underline="single", bold=True)
+    thin = Side(style="thin", color="D9D9D9")
+    box = Border(left=thin, right=thin, top=thin, bottom=thin)
+    wrap = Alignment(wrap_text=True, vertical="top")
+    INR = '[>=10000000]##\\,##\\,##\\,##0;[>=100000]##\\,##\\,##0;##,##0'
+    PCT = '0.00"%"'
+
+    from openpyxl.worksheet.hyperlink import Hyperlink
+
+    def _jump(cell, sheet):            # a link to another sheet of this workbook
+        cell.hyperlink = Hyperlink(ref=cell.coordinate, location=f"'{sheet}'!A1", display=str(cell.value))
+
+    def sheet_name(p, used):
+        n = p.replace("(", "").replace(")", "").replace("TheFixedIncome", "").strip()
+        n = ("Not on " + n)[:31]
+        while n in used:
+            n = n[:28] + "_2"
+        used.add(n)
+        return n
+
+    wb = Workbook()
+    start = wb.active
+    start.title = "START HERE"
+    used = {"START HERE"}
+    names = {p: sheet_name(p, used) for p in platforms}
+
+    # ------------------------------------------------------------------ START HERE
+    ws = start
+    ws.sheet_view.showGridLines = False
+    ws.column_dimensions["A"].width = 3
+    for col, w in zip("BCDEFGH", (30, 16, 20, 24, 22, 22, 16)):
+        ws.column_dimensions[col].width = w
+    r = 2
+    ws.cell(r, 2, "Bonds NOT listed on each platform").font = title_font
+    r += 1
+    ws.cell(r, 2, f"Data from the scan on {scan_txt}.  This file is re-made every morning – "
+                  "save a copy (File > Save As) if you want to write notes in it.").font = Font(italic=True, color="595959")
+    r += 2
+    ws.cell(r, 2, "What this file answers").font = h2
+    r += 1
+    ws.cell(r, 2, "For each platform: which bonds (NCDs) are sold on OTHER platforms but are NOT available on it.")
+    r += 2
+    ws.cell(r, 2, "How to use it – 3 steps").font = h2
+    for line in ("1.  In the table below, click the blue  'Open list →'  next to a platform.",
+                 "2.  You get its list of missing bonds. Bonds sold on the most platforms are at the top.",
+                 "3.  Row colours:  RED = the company is not on that platform at all (best lead).  "
+                 "YELLOW = the company is there, but not this bond.",
+                 "     To go back, click  '← Back to START HERE'  at the top of any list."):
+        r += 1
+        ws.cell(r, 2, line)
+    wide = sorted([b for b in bond_list if b["# platforms"] >= MIN_WIDE],
+                  key=lambda b: (-b["# platforms"], -(b["Best yield %"] or 0), b["Issuer"]))
+    star = PatternFill("solid", fgColor="E2EFDA")
+    r += 2
+    ws.cell(r, 2, "QUICK ANSWER – bonds on MOST platforms that some platforms are missing").font = h2
+    r += 1
+    c = ws.cell(r, 2, f"{len(wide)} bonds are sold on {MIN_WIDE} or more of the {len(platforms)} platforms. "
+                      "See which platforms don't have them:")
+    r += 1
+    for txt, target in (("Open grid (✓ / ✗ for every platform) →", "Most-listed bonds"),
+                        ("Open list grouped by platform →", "Most-listed by platform")):
+        c = ws.cell(r, 2, txt)
+        _jump(c, target)
+        c.font, c.fill = link_font, star
+        for i in range(3, 6):
+            ws.cell(r, i).fill = star
+        r += 1
+    r += 1
+    ws.cell(r, 2, "Platforms").font = h2
+    r += 1
+    heads = ["Platform", "Bonds it sells", "Bonds it is MISSING", "…company not there at all (red)",
+             "…company there, other bonds (yellow)", f"…of the most-listed bonds ({MIN_WIDE}+ platforms)", ""]
+    for i, h in enumerate(heads):
+        c = ws.cell(r, 2 + i, h)
+        c.font, c.fill, c.alignment, c.border = hdr_font, hdr_fill, Alignment(wrap_text=True, vertical="center"), box
+    ws.row_dimensions[r].height = 32
+    for _, s in summary.iterrows():
+        r += 1
+        vals = [s["Platform"], s["Bonds listed here"], s["Bonds NOT listed here (sold elsewhere)"],
+                s["…issuer not on this platform at all"], s["…issuer already on this platform"],
+                sum(1 for b in wide if s["Platform"] not in b["carriers"]
+                    and (b["is_ipo"] or s["Platform"] not in IPO_ONLY_PLATFORMS))]
+        for i, v in enumerate(vals):
+            c = ws.cell(r, 2 + i, v)
+            c.border = box
+            if i == 3:
+                c.fill = red
+            if i == 4:
+                c.fill = yel
+            if i == 5:
+                c.fill = star
+        c = ws.cell(r, 8, "Open list →")
+        _jump(c, names[s['Platform']])
+        c.font, c.border = link_font, box
+    r += 1
+    c = ws.cell(r, 2, "All platforms in one list")
+    c.border = box
+    for i in range(3, 8):
+        ws.cell(r, i).border = box
+    c = ws.cell(r, 8, "Open list →")
+    _jump(c, "All platforms together")
+    c.font, c.border = link_font, box
+
+    r += 2
+    ws.cell(r, 2, "Words used in the lists").font = h2
+    for term, meaning in (
+            ("Company (issuer)", "The company borrowing the money, e.g. Muthoot Fincorp."),
+            ("Bond ID (ISIN)", "The unique 12-character code of one bond. One company can have many bonds."),
+            ("Public issue (NCD IPO)", "A new bond issue open for applications; it gets its ISIN after allotment."),
+            ("Return per year (yield %)", "Highest yield shown for this bond on any platform."),
+            ("Interest rate (coupon %)", "The interest the bond pays on its face value."),
+            ("Repays on (maturity)", "The date the bond pays back the money."),
+            ("Credit rating", "Agency opinion of safety: AAA safest, then AA, A, BBB … lower = riskier."),
+            ("Minimum investment (₹)", "Smallest amount you can buy on the platform that sells it."),
+    ):
+        r += 1
+        ws.cell(r, 2, term).font = Font(bold=True)
+        ws.cell(r, 3, meaning)
+    r += 2
+    ws.cell(r, 2, "Good to know").font = h2
+    for line in ("Government securities (G-Secs, state loans, T-bills) are left out – they are not NCDs.",
+                 "Phillip Capital only sells public NCD issues, so it is only checked for those.",
+                 "Not compared: " + NOT_COMPARED_TEXT,
+                 "Platforms add and sell out bonds during the day; this is a snapshot taken at the time of the scan."):
+        r += 1
+        ws.cell(r, 2, "•  " + line)
+
+    # ------------------------------------------------------------------ most-listed bonds
+    green_ok = PatternFill("solid", fgColor="C6EFCE")
+    red_x = PatternFill("solid", fgColor="FFC7CE")
+    band = PatternFill("solid", fgColor="D9E1F2")
+
+    def bond_id(b):
+        return b["ISIN"] or "Public issue (no ISIN yet)"
+
+    def applies(b, p):          # Phillip Capital is only checked for public issues
+        return b["is_ipo"] or p not in IPO_ONLY_PLATFORMS
+
+    # grid: one row per bond, one column per platform
+    ws = wb.create_sheet("Most-listed bonds")
+    used.add("Most-listed bonds")
+    ws.sheet_view.showGridLines = False
+    ws.cell(1, 1, f"Bonds sold on {MIN_WIDE}+ platforms – and which platforms DON'T have them   (scan {scan_txt})"
+            ).font = Font(size=14, bold=True, color=NAVY)
+    back = ws.cell(2, 1, "← Back to START HERE")
+    _jump(back, "START HERE")
+    back.font = link_font
+    ws.cell(2, 4, "✓ = platform sells it").fill = green_ok
+    ws.cell(2, 6, "✗ MISSING = platform does not sell it").fill = red_x
+    ws.cell(2, 9, "n/a = platform only sells public issues").fill = grey
+    fixed = [("#", 5), ("Company (issuer)", 30), ("Bond ID (ISIN)", 16), ("Repays on", 12),
+             ("Yield %", 8), ("Credit rating", 16), ("Sold on how many platforms", 10)]
+    H = 4
+    for i, (h, w) in enumerate(fixed, start=1):
+        ws.column_dimensions[get_column_letter(i)].width = w
+    for j, p in enumerate(platforms):
+        ws.column_dimensions[get_column_letter(len(fixed) + 1 + j)].width = 10
+    ws.column_dimensions[get_column_letter(len(fixed) + len(platforms) + 1)].width = 45
+    heads = [h for h, _ in fixed] + list(platforms) + ["MISSING ON"]
+    for i, h in enumerate(heads, start=1):
+        c = ws.cell(H, i, h)
+        c.font, c.fill, c.border = hdr_font, hdr_fill, box
+        c.alignment = Alignment(wrap_text=True, vertical="center", horizontal="center")
+    ws.row_dimensions[H].height = 60
+    for n, b in enumerate(wide, start=1):
+        rr = H + n
+        mat = _to_date(b["Maturity"])
+        vals = [n, b["Issuer"], bond_id(b), mat or (b["Maturity"] or ""), b["Best yield %"] if b["Best yield %"] is not None else "",
+                b["Rating"], f"{b['# platforms']} of {len(platforms)}"]
+        for i, v in enumerate(vals, start=1):
+            c = ws.cell(rr, i, v)
+            c.border = box
+            c.alignment = Alignment(vertical="center", wrap_text=(i == 2))
+        if mat:
+            ws.cell(rr, 4).number_format = "dd-mmm-yyyy"
+        if b["Best yield %"] is not None:
+            ws.cell(rr, 5).number_format = PCT
+        missing_on = []
+        for j, p in enumerate(platforms):
+            c = ws.cell(rr, len(fixed) + 1 + j)
+            c.border, c.alignment = box, Alignment(horizontal="center", vertical="center")
+            if p in b["carriers"]:
+                c.value, c.fill = "✓", green_ok
+            elif not applies(b, p):
+                c.value, c.fill = "n/a", grey
+            else:
+                c.value, c.fill, c.font = "✗ MISSING", red_x, Font(bold=True, color="9C0006")
+                missing_on.append(p)
+        c = ws.cell(rr, len(heads), ", ".join(missing_on))
+        c.border, c.alignment, c.font = box, Alignment(wrap_text=True, vertical="center"), Font(bold=True, color="9C0006")
+    ws.auto_filter.ref = f"A{H}:{get_column_letter(len(heads))}{H + max(len(wide), 1)}"
+    ws.freeze_panes = ws.cell(H + 1, 4)
+    ws.print_title_rows = f"{H}:{H}"
+    ws.page_setup.orientation = "landscape"
+    ws.page_setup.fitToWidth, ws.page_setup.fitToHeight = 1, 0
+    ws.sheet_properties.pageSetUpPr.fitToPage = True
+
+    # list grouped by platform
+    ws = wb.create_sheet("Most-listed by platform")
+    used.add("Most-listed by platform")
+    ws.sheet_view.showGridLines = False
+    ws.cell(1, 1, f"For each platform: bonds sold on {MIN_WIDE}+ other platforms that it does NOT have   (scan {scan_txt})"
+            ).font = Font(size=14, bold=True, color=NAVY)
+    back = ws.cell(2, 1, "← Back to START HERE")
+    _jump(back, "START HERE")
+    back.font = link_font
+    ws.cell(2, 4, "RED row = company not on this platform at all").fill = red
+    ws.cell(2, 7, "YELLOW row = company is there, but not this bond").fill = yel
+    gcols = [("#", 5), ("Company (issuer)", 34), ("Bond ID (ISIN)", 18), ("Repays on", 12), ("Yield %", 8),
+             ("Credit rating", 18), ("Sold on how many platforms", 10), ("Sold on these platforms", 50),
+             ("Is the company on this platform?", 16), ("Bond page", 9)]
+    for i, (h, w) in enumerate(gcols, start=1):
+        ws.column_dimensions[get_column_letter(i)].width = w
+    issuers_on = {p: set(df.loc[df["platform"] == p, "issuer_key"]) for p in platforms}
+    per = sorted(platforms, key=lambda p: -sum(1 for b in wide if p not in b["carriers"] and applies(b, p)))
+    rr = 3
+    for p in per:
+        gap = [b for b in wide if p not in b["carriers"] and applies(b, p)]
+        rr += 2
+        c = ws.cell(rr, 1, f"{p}  –  missing {len(gap)} of the {len(wide)} most-listed bonds")
+        c.font = Font(size=12, bold=True, color=NAVY)
+        for i in range(1, len(gcols) + 1):
+            ws.cell(rr, i).fill = band
+        if not gap:
+            rr += 1
+            ws.cell(rr, 2, "Has all of them ✓").font = Font(color="006100", bold=True)
+            continue
+        rr += 1
+        for i, (h, _) in enumerate(gcols, start=1):
+            c = ws.cell(rr, i, h)
+            c.font, c.fill, c.border = hdr_font, hdr_fill, box
+            c.alignment = Alignment(wrap_text=True, vertical="center", horizontal="center")
+        ws.row_dimensions[rr].height = 32
+        for n, b in enumerate(gap, start=1):
+            rr += 1
+            absent = b["issuer_key"] not in issuers_on[p]
+            fill = red if absent else yel
+            mat = _to_date(b["Maturity"])
+            vals = [n, b["Issuer"], bond_id(b), mat or (b["Maturity"] or ""),
+                    b["Best yield %"] if b["Best yield %"] is not None else "", b["Rating"],
+                    b["# platforms"], b["Available on"], "No" if absent else "Yes – other bonds", ""]
+            for i, v in enumerate(vals, start=1):
+                c = ws.cell(rr, i, v)
+                c.border, c.fill = box, fill
+                c.alignment = Alignment(vertical="top", wrap_text=i in (2, 8))
+            if mat:
+                ws.cell(rr, 4).number_format = "dd-mmm-yyyy"
+            if b["Best yield %"] is not None:
+                ws.cell(rr, 5).number_format = PCT
+            if str(b["Link"]).startswith("http"):
+                c = ws.cell(rr, 10, "open")
+                c.hyperlink, c.font = b["Link"], Font(color="0563C1", underline="single")
+    ws.freeze_panes = "A3"
+    ws.page_setup.orientation = "landscape"
+    ws.page_setup.fitToWidth, ws.page_setup.fitToHeight = 1, 0
+    ws.sheet_properties.pageSetUpPr.fitToPage = True
+
+    # ------------------------------------------------------------------ list sheets
+    cols = [  # (header, source column, width, number format)
+        ("#", None, 5, None),
+        ("Company (issuer)", "Issuer", 34, None),
+        ("Bond ID (ISIN)", "ISIN", 15, None),
+        ("Kind of bond", "Bond type", 18, None),
+        ("Repays on (maturity)", "Maturity", 13, "dd-mmm-yyyy"),
+        ("Return per year (yield %)", "Best yield %", 11, PCT),
+        ("Interest rate (coupon %)", "Coupon %", 11, PCT),
+        ("Credit rating", "Rating", 20, None),
+        ("Minimum investment (₹)", "Min investment ₹", 13, INR),
+        ("Sold on these platforms", "Available on", 38, None),
+        ("No. of platforms selling it", "# platforms", 10, "0"),
+        ("Is the company on this platform?", "Issuer already on this platform?", 16, None),
+        ("Bond page", "Link", 9, None),
+    ]
+
+    def list_sheet(title, heading, rows, extra_first=None):
+        ws = wb.create_sheet(title)
+        ws.sheet_view.showGridLines = False
+        allcols = ([extra_first] if extra_first else []) + cols
+        ws.cell(1, 1, heading).font = Font(size=14, bold=True, color=NAVY)
+        back = ws.cell(2, 1, "← Back to START HERE")
+        _jump(back, "START HERE")
+        back.font = link_font
+        ws.cell(2, 4, "RED row = company not on this platform at all").fill = red
+        ws.cell(2, 7, "YELLOW row = company is there, but not this bond").fill = yel
+        ws.cell(3, 1, "Tip: use the ▼ arrows in the blue header row to filter or sort.  "
+                      "Bonds sold on the most platforms are at the top.").font = Font(italic=True, color="595959")
+        H = 4
+        for i, (h, _, w, _) in enumerate(allcols, start=1):
+            c = ws.cell(H, i, h)
+            c.font, c.fill, c.border = hdr_font, hdr_fill, box
+            c.alignment = Alignment(wrap_text=True, vertical="center", horizontal="center")
+            ws.column_dimensions[get_column_letter(i)].width = w
+        ws.row_dimensions[H].height = 45
+        for n, (_, rec) in enumerate(rows.iterrows(), start=1):
+            rr = H + n
+            absent = str(rec.get("Issuer already on this platform?", "")).startswith("No")
+            fill = red if absent else yel
+            for i, (h, src, _, fmt) in enumerate(allcols, start=1):
+                if src is None:
+                    v = n
+                elif src == "Maturity":
+                    v = _to_date(rec.get(src)) or (rec.get(src) or "")
+                elif src == "Issuer already on this platform?":
+                    v = "No" if absent else "Yes – other bonds"
+                else:
+                    v = rec.get(src)
+                    if v is None or (isinstance(v, float) and pd.isna(v)):
+                        v = ""
+                c = ws.cell(rr, i, v)
+                c.border, c.fill = box, fill
+                c.alignment = wrap if src in ("Available on", "Issuer", "Rating") else Alignment(vertical="top")
+                if fmt and v != "":
+                    c.number_format = fmt
+                if src == "Link":
+                    url = str(rec.get("Link") or "")
+                    if url.startswith("http"):
+                        c.value, c.hyperlink, c.font = "open", url, Font(color="0563C1", underline="single")
+                    else:
+                        c.value = ""
+        last = H + max(len(rows), 1)
+        if len(rows) == 0:
+            ws.cell(H + 1, 1, "Nothing missing – this platform has every bond the others sell.").fill = grey
+        ws.auto_filter.ref = f"A{H}:{get_column_letter(len(allcols))}{last}"
+        ws.freeze_panes = ws.cell(H + 1, 3 if not extra_first else 4)
+        ws.print_title_rows = f"{H}:{H}"
+        ws.page_setup.orientation = "landscape"
+        ws.page_setup.fitToWidth, ws.page_setup.fitToHeight = 1, 0
+        ws.sheet_properties.pageSetUpPr.fitToPage = True
+        ws.page_margins = PageMargins(left=0.3, right=0.3, top=0.4, bottom=0.4)
+        return ws
+
+    for p in platforms:
+        part = miss[miss["Not listed on"] == p] if not miss.empty else miss
+        extra = " (it only sells public NCD issues, so only those are checked)" if p in IPO_ONLY_PLATFORMS else ""
+        list_sheet(names[p], f"Bonds NOT on {p} – {len(part)} bonds sold elsewhere{extra}   (scan {scan_txt})", part)
+    list_sheet("All platforms together", f"All missing bonds, every platform – {len(miss)} rows   (scan {scan_txt})",
+               miss, extra_first=("Missing on", "Not listed on", 22, None))
+
+    wb.active = 0
+    path = writable(REPORTS / f"NCD_Missing_Bonds_{date}.xlsx")
+    wb.save(path)
+    latest = REPORTS / "NCD_Missing_Bonds_LATEST.xlsx"
+    try:
+        shutil.copyfile(path, latest)
+    except PermissionError:
+        print(f"  note: {latest.name} is open in Excel – close it to get today's copy next time")
+    return path
+
+
 def build(date=None, status_df=None):
     REPORTS.mkdir(exist_ok=True)
     date, df = load(date)
@@ -412,7 +860,12 @@ def build(date=None, status_df=None):
         watch.append({"name": name, "on": sorted(set(hit["platform"]))})
     x = write_excel(date, platforms, issuers, overview, isins, bonds, status_df)
     h = write_html(date, platforms, issuers, overview, isins, bonds, not_scanned, watch)
-    print(f"Analysis page: {h}\nAnalysis workbook: {x}")
+    m = write_missing_bonds(date, df, platforms, status_df)
+    print(f"Analysis page: {h}\nAnalysis workbook: {x}\nMissing bonds workbook: {m}")
+    import leads                      # lead workbook for the consultancy: reports/NCD_Leads.xlsx
+    lp, st = leads.write(date, df, platforms)
+    print(f"LEAD WORKBOOK: {lp}  ({st['bonds']} bonds, {st['issuers']} companies, {st['leads']} open leads, "
+          f"{st['high']} HIGH priority)")
     return h, x
 
 

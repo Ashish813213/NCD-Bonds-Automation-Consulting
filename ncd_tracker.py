@@ -429,6 +429,117 @@ def _pick_name(o, rx):
     return None
 
 
+def _slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", str(s).lower()).strip("-")
+
+
+def _ms_to_date(ms):
+    try:
+        return dt.datetime.fromtimestamp(int(ms) / 1000, dt.timezone(dt.timedelta(hours=5, minutes=30))).date().isoformat()
+    except (TypeError, ValueError, OSError):
+        return None
+
+
+def indiabonds():
+    hdr = {"Origin": "https://www.indiabonds.com", "Referer": "https://www.indiabonds.com/explore/"}
+    out, page = [], 1
+    while page <= 20:
+        d = get("https://prod-api.indiabonds.com/api/v3/web/bond-list/", headers=hdr,
+                params={"page_no": page, "page_size": 500, "sort_by": "yield_high_to_low",
+                        "tag_name": "All Bonds"}).json()
+        for b in d.get("bond_list") or []:
+            out.append(row(b.get("issuer_name") or b.get("issuer"), b.get("isin"), b.get("type_of_bond"),
+                           kind=b.get("type_of_bond") or "Bond", rating=b.get("rating_combined"),
+                           yld=b.get("yield_value"), coupon=b.get("coupon_rate"), maturity=b.get("maturity_date"),
+                           min_inv=b.get("price"), payout=(b.get("frequency") or "").title() or None,
+                           url=b.get("url") if str(b.get("url", "")).startswith("http") else None))
+        if not (d.get("page_details") or {}).get("next"):
+            break
+        page += 1
+    return out
+
+
+def upstox():
+    """Upstox's NCD shelf (supplied by IndiaBonds)."""
+    out, page = [], 0
+    while page < 20:
+        d = get("https://service.upstox.com/gbsec-r/open/indiabonds/v1/bonds/all",
+                params={"page": page, "pageSize": 100}).json()
+        items = (d.get("data") or {}).get("bonds") or []
+        for b in items:
+            out.append(row(b.get("issuerName"), b.get("isin"), None, rating=b.get("creditRating"),
+                           yld=b.get("yieldRaw"), maturity=_ms_to_date(b.get("maturityCallDate")),
+                           min_inv=b.get("minInvestment"),
+                           url=f"https://upstox.com/ncd/{_slug(b.get('issuerName'))}/{b.get('isin')}/"))
+        if len(items) < 100:
+            break
+        page += 1
+    return out
+
+
+def bondscanner():
+    d = get("https://loom.bondscanner.com/v1/issuer/ipc", params={"size": 1000, "bond_type": "ALL_BONDS"}).json()
+    out = []
+    for b in ((d.get("data") or {}).get("data")) or []:
+        if str(b.get("state")).upper() != "LIVE" or b.get("isSoldout"):
+            continue
+        is_ipo = bool(b.get("ipoId"))
+        out.append(row(b.get("issuerName"), b.get("isin"), b.get("issuerName"),
+                       kind="Public Issue (NCD IPO)" if is_ipo else "Bond", rating=b.get("ratings"),
+                       yld=b.get("yield"), maturity=str(b.get("maturityDate") or "")[:10] or None,
+                       min_inv=b.get("minInvestmentAmount"), payout=b.get("payoutFrequency"),
+                       url=f"https://bondscanner.com/deal-details/{b.get('isin')}/{b.get('id')}"))
+    return out
+
+
+def groww():
+    """Groww's bond shelf (supplied by Aspero/Yubi) + its open NCD public issues."""
+    out = []
+    r = get("https://groww.in/bonds/corporate-bonds", headers={"Accept": "text/html"})
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', r.text, re.S)
+    if not m:
+        raise RuntimeError("Groww page layout changed (no __NEXT_DATA__)")
+    pp = json.loads(m.group(1)).get("props", {}).get("pageProps", {})
+    for b in pp.get("bonds") or []:
+        out.append(row(b.get("name"), b.get("isin"), b.get("name"), rating=b.get("rating"),
+                       yld=b.get("yieldPercentage"), tenure=f"{b.get('tenure')}M" if b.get("tenure") else None,
+                       min_inv=b.get("minInvestmentAmount"), payout=b.get("payoutType"),
+                       url=f"https://groww.in/bonds/{b.get('searchId')}" if b.get("searchId") else None))
+    extra = " (more bonds exist than Groww's page shows)" if pp.get("hasNext") else None
+    if extra and out:
+        out[0]["notes"] = extra
+    r = get("https://groww.in/bonds/ipo", headers={"Accept": "text/html"})
+    for slug in sorted(set(re.findall(r'href="/bonds/ipo/([a-z0-9-]+)"', r.text))):
+        if "ncd" not in slug:          # skip menu links such as /bonds/ipo/closed
+            continue
+        name = re.sub(r"-(tranche-[a-z0-9]+-)?ncd-.*$", "", slug).replace("-", " ").title()
+        out.append(row(name, None, "Public issue", kind="Public Issue (NCD IPO)",
+                       url=f"https://groww.in/bonds/ipo/{slug}"))
+    return out
+
+
+def altifi():
+    """Altifi renders its bond cards server-side; read them from the page."""
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b = p.chromium.launch(headless=True)
+        pg = b.new_page(user_agent=UA)
+        pg.goto("https://altifi.ai/bonds/corporate-bonds", wait_until="networkidle", timeout=90000)
+        pg.wait_for_timeout(1500)
+        links = pg.eval_on_selector_all("a[href*='/bonds/corporate-bonds/']", "els => els.map(e => e.href)")
+        b.close()
+    out, seen = [], set()
+    for h in links:
+        m = re.search(r"/bonds/corporate-bonds/([a-z0-9-]+)/(IN[A-Z0-9]{10})", h)
+        if not m or m.group(2) in seen:
+            continue
+        seen.add(m.group(2))
+        out.append(row(m.group(1).replace("-", " ").title(), m.group(2), None, url=h))
+    if not out:
+        raise RuntimeError("No bonds found on Altifi's page (layout may have changed)")
+    return out
+
+
 class NeedsLogin(Exception):
     pass
 
@@ -475,6 +586,12 @@ PLATFORMS = {
                      "https://www.liquiloans.com/"),
     "Golden Pi": (golden_pi, "https://goldenpi.com/corporate-bonds"),
     "SMEST": (smest, "https://smest.in/explore-bonds"),
+    # added 11-Dec-2026
+    "IndiaBonds": (indiabonds, "https://www.indiabonds.com/explore/"),
+    "Upstox": (upstox, "https://upstox.com/ncd/explore/"),
+    "BondScanner": (bondscanner, "https://bondscanner.com/"),
+    "Groww": (groww, "https://groww.in/bonds/corporate-bonds"),
+    "Altifi": (altifi, "https://altifi.ai/bonds/corporate-bonds"),
     "Capri Global": (page_watch("Capri Global", "https://www.capriloans.in/investors/",
                                 "Capri Global is a lender/NCD issuer, not a bond platform – also tracked as a watched issuer."),
                      "https://www.capriloans.in/investors/"),
@@ -509,7 +626,8 @@ def clean_name(name):
     s = re.sub(r"\s*\(P\).*$", "", s)                                    # "(P) Call :"
     s = re.sub(r"\s+Call\s*:?.*$", "", s, flags=re.I)
     s = re.sub(rf"\s+\d{{1,2}}[\s/-]*{MONTHS}[\s/-]*\d{{2,4}}.*$", "", s, flags=re.I)  # trailing dates
-    return re.sub(r"\s+", " ", s).strip()
+    s = re.sub(rf"\s+{MONTHS}\.?\s*['’`]?\s?\d{{2,4}}$", "", s, flags=re.I)              # "Sep '29", "Aug ’29"
+    return re.sub(r"\s+", " ", s).strip(" .")
 
 
 def _display_score(n):
@@ -673,13 +791,20 @@ def run(only=None):
 
     # ---------------- diff against history ----------------
     today_pairs = df.groupby(["issuer_key", "platform"]).size().to_dict()
-    new_overall, new_on_platform = [], []
+    # A platform scanned for the very first time is a baseline: its whole shelf is not "news".
+    known_platforms = {p for h in history.values() for p in h.get("platforms", {})}
+    new_platforms = (ok_platforms - known_platforms) if history else set()
+    if new_platforms:
+        print(f"  first scan (baseline) of: {', '.join(sorted(new_platforms))}")
+    new_overall, new_on_platform, baseline_new = [], [], []
     for (k, p), n in today_pairs.items():
         h = history.get(k)
         if h is None:
-            if k not in new_overall:
-                new_overall.append(k)
-        elif p not in h.get("platforms", {}):
+            k_plats = {pp for (kk, pp) in today_pairs if kk == k}
+            target = baseline_new if k_plats <= new_platforms else new_overall
+            if k not in target:
+                target.append(k)
+        elif p not in h.get("platforms", {}) and p not in new_platforms:
             new_on_platform.append((k, p))
 
     dropped = []
@@ -721,6 +846,12 @@ def run(only=None):
     for k in new_overall:
         new_rows.append({"Issuer": df.loc[df["issuer_key"] == k, "issuer_name"].iloc[0],
                          "Change": "NEW ISSUER – never seen before" if not first_run else "baseline (first run)",
+                         "Listed on": platforms_of(k), "# platforms": df.loc[df["issuer_key"] == k, "platform"].nunique(),
+                         "Best yield %": best_yield(k), "Rating": ratings_of(k),
+                         "ISIN prefix": k if not k.startswith("NAME:") else ""})
+    for k in baseline_new:
+        new_rows.append({"Issuer": df.loc[df["issuer_key"] == k, "issuer_name"].iloc[0],
+                         "Change": f"Only on newly added platform ({platforms_of(k)}) – first scan, baseline",
                          "Listed on": platforms_of(k), "# platforms": df.loc[df["issuer_key"] == k, "platform"].nunique(),
                          "Best yield %": best_yield(k), "Rating": ratings_of(k),
                          "ISIN prefix": k if not k.startswith("NAME:") else ""})

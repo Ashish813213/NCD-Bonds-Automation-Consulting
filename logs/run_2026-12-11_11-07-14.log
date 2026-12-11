@@ -1,0 +1,116 @@
+﻿===== started 12/11/2026 11:07:14
+Scanning NCD platforms – 2026-12-11
+  ✓ Jiraaf                         18 bonds
+  ✓ Tippsons (TheFixedIncome)     102 bonds
+  ✓ Stable Money                  118 bonds
+  ✓ BondsIndia (Digifinn)          86 bonds
+  ✓ GRIP                           73 bonds
+  – IDBI Capital                 No public live-bond list on IDBI Capital's site. (watching https://idbicapital.com/ipo-distribution.html for changes)
+  ✓ Phillip Capital                 2 bonds
+  ! Wint Wealth                  Not logged in yet – run:  python ncd_tracker.py --login wint
+  – Liquid Loans                 LiquiLoans (P2P) has paused new transactions since 16-Aug-2024. (watching https://www.liquiloans.com/ for changes)
+  ✓ Golden Pi                      55 bonds
+  ✓ SMEST                          72 bonds
+  – Capri Global                 Capri Global is a lender/NCD issuer, not a bond platform – also tracked as a watched issuer. (watching https://www.capriloans.in/investors/ for changes)
+  – FinStars                     FinStars Capital is an NCD issuer, not a bond platform – tracked as a watched issuer across all platforms.
+
+Report: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Report_2026-12-11.xlsx
+
+NCD platform scan – 2026-12-11
+========================================
+Platforms scanned OK: 8/13   |   active bonds: 526   |   distinct issuers: 159
+
+NEW ISSUERS (never seen before): 2
+  * REGENCY FINCORP LIMITED  —  on Jiraaf  (best yield 14.5, Infomerics Rating BBB)
+  * SHRI RAM FINANCE CORPORATION PRIVATE LIMITED  —  on Stable Money  (best yield 9.6, ACUITE A (Stable))
+
+Existing issuers newly listed on another platform: 9
+  * Annapurna Finance Private Limited  —  Newly listed on Tippsons (TheFixedIncome)
+  * Andhra Pradesh State Beverages Corporation Limited  —  Newly listed on Tippsons (TheFixedIncome)
+  * LAXMI INDIA FINANCE LIMITED  —  Newly listed on Stable Money
+  * Edelweiss Financial Services Limited  —  Newly listed on SMEST
+  * Muthoot Mercantile Limited  —  Newly listed on GRIP
+  * Navi Finserv Limited  —  Newly listed on GRIP
+  * Satin Creditcare Network Limited  —  Newly listed on BondsIndia (Digifinn)
+  * Earlysalary Services Private Limited  —  Newly listed on BondsIndia (Digifinn)
+  * Vivriti Capital Private Limited  —  Newly listed on BondsIndia (Digifinn)
+
+Issuers that dropped off a platform: 55
+  * Reliance Industries Limited  —  gone from SMEST
+  * B.N. Agritech Limited  —  gone from GRIP
+  * Rural Electrification Corporation Limited  —  gone from SMEST
+  * L and T Finance Limited  —  gone from SMEST
+  * Godrej Housing Finance Limited  —  gone from SMEST
+  * Godrej Finance Limited  —  gone from SMEST
+  * ASK Financial Holdings Private Limited  —  gone from SMEST
+  * Tata Capital Housing Finance Limited  —  gone from SMEST
+  * Satin Finserv Limited  —  gone from Jiraaf
+  * Choice Finserv Private Limited  —  gone from SMEST
+  * Indian Railway Finance Corporation Limited  —  gone from SMEST
+  * Krazybee Services Private Limited  —  gone from SMEST
+  * Akara Capital Advisors Private Limited  —  gone from BondsIndia (Digifinn)
+  * Namdev Finvest Limited  —  gone from SMEST
+  * NATIONAL BANK FOR FINANCING INFRASTRUCTURE AND DEVELOPMENT  —  gone from Tippsons (TheFixedIncome)
+  * Andhra Pradesh State Beverages Corporation Limited  —  gone from SMEST
+  * Keertana Finserv Private Limited  —  gone from SMEST
+  * Unigold Finance  —  gone from GRIP
+  * Cholamandalam Investment And Finance Company Limited  —  gone from SMEST
+  * Power Finance Corporation Limited  —  gone from SMEST
+  * Marwadi Shares and Finance Limited  —  gone from Jiraaf
+  * Hinduja Leyland Finance Limited  —  gone from SMEST
+  * Sammaan Capital Limited  —  gone from SMEST
+  * Mahanagar Telephone Nigam Limited  —  gone from SMEST
+  * STL Networks Limited  —  gone from SMEST
+  * Namra Finance Limited  —  gone from SMEST
+  * Jio Credit Limited  —  gone from SMEST
+  * Baja Finance Limited Co  —  gone from SMEST
+  * Muthoot Capital Services Limited  —  gone from GRIP
+  * Magma General Insurance Limited  —  gone from SMEST
+  * MAS Financial Services Limited  —  gone from SMEST
+  * Profectus Capital Private Limited  —  gone from SMEST
+  * IIFL Samasta Finance Limited  —  gone from Golden Pi
+  * Belstar Microfinance Limited  —  gone from SMEST
+  * Poonawalla Fincorp Limited  —  gone from SMEST
+  * Manappuram Finance Limited  —  gone from SMEST
+  * Nido Home Finance Limited  —  gone from BondsIndia (Digifinn)
+  * Nido Home Finance Limited  —  gone from SMEST
+  * Nido Home Finance Limited  —  gone from Tippsons (TheFixedIncome)
+  * Credila Financial Services Limited  —  gone from SMEST
+  * Kerala Infrastructure Investment Fund Board  —  gone from SMEST
+  * Aditya Birla Capital Limited  —  gone from SMEST
+  * Finkurve Financial Services Limited  —  gone from Stable Money
+  * Utkarsh Small Finance Bank Limited  —  gone from SMEST
+  * ESAF Small Finance Bank Limited  —  gone from SMEST
+  * IKF Finance Limited  —  gone from Jiraaf
+  * IKF Finance Limited  —  gone from SMEST
+  * Muthoot Housing Finance Company Limited  —  gone from SMEST
+  * Midland Microfin Limited  —  gone from Golden Pi
+  * Midland Microfin Limited  —  gone from GRIP
+  * Indostar Capital Finance Limited  —  gone from SMEST
+  * National Highways Authority Of India  —  gone from SMEST
+  * Hero FinCorp Limited  —  gone from Tippsons (TheFixedIncome)
+  * Mufin Green Finance Limited  —  gone from GRIP
+  * ZANSKAR SECURITIES PRIVATE LIMITED  —  gone from Jiraaf
+
+Platform status:
+  Jiraaf                       OK                   18 bonds  
+  Tippsons (TheFixedIncome)    OK                  102 bonds  
+  Stable Money                 OK                  118 bonds  
+  BondsIndia (Digifinn)        OK                   86 bonds  
+  GRIP                         OK                   73 bonds  
+  IDBI Capital                 NO PUBLIC LISTING     0 bonds  No public live-bond list on IDBI Capital's site. (watching https://idbicapital.com/ipo-distribution.html for changes)
+  Phillip Capital              OK                    2 bonds  
+  Wint Wealth                  LOGIN NEEDED          0 bonds  Not logged in yet – run:  python ncd_tracker.py --login wint
+  Liquid Loans                 NO PUBLIC LISTING     0 bonds  LiquiLoans (P2P) has paused new transactions since 16-Aug-2024. (watching https://www.liquiloans.com/ for changes)
+  Golden Pi                    OK                   55 bonds  
+  SMEST                        OK                   72 bonds  
+  Capri Global                 NO PUBLIC LISTING     0 bonds  Capri Global is a lender/NCD issuer, not a bond platform – also tracked as a watched issuer. (watching https://www.capriloans.in/investors/ for changes)
+  FinStars                     NO PUBLIC LISTING     0 bonds  FinStars Capital is an NCD issuer, not a bond platform – tracked as a watched issuer across all platforms.
+
+Watched issuers:
+  Capri Global         GRIP, SMEST, Tippsons (TheFixedIncome)
+  FinStars             not listed anywhere today
+  Finstars Capital     not listed anywhere today
+Analysis page: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Analysis_2026-12-11.html
+Analysis workbook: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Bonds_by_Platform_2026-12-11.xlsx
+===== finished 12/11/2026 11:07:35  exit code 0
