@@ -202,7 +202,7 @@
    "Stable Money": {
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
-    "active": true
+    "active": false
    }
   },
   "last_seen": "2026-12-12"
@@ -4280,7 +4280,7 @@
    "Groww": {
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-12",
-    "active": true
+    "active": false
    },
    "EZBond (NSE trades)": {
     "first_seen": "2026-12-12",
@@ -6047,7 +6047,7 @@
    "Stable Money": {
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-12",
-    "active": false
+    "active": true
    },
    "EZBond (NSE trades)": {
     "first_seen": "2026-12-12",
@@ -6621,7 +6621,7 @@
    "GRIP": {
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
-    "active": true
+    "active": false
    },
    "Altifi": {
     "first_seen": "2026-12-12",

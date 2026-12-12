@@ -16010,15 +16010,6 @@
   "Next follow-up": "",
   "Notes": ""
  },
- "INE01XO|Altifi": {
-  "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
-  "Status": "New",
-  "company": "IFL Finance Limited",
-  "Owner": "",
-  "Next follow-up": "",
-  "Notes": ""
- },
  "INE01XO|BondScanner": {
   "first_seen": "2026-12-12",
   "last_seen": "2026-12-12",
@@ -16366,15 +16357,6 @@
   "last_seen": "2026-12-12",
   "Status": "New",
   "company": "IFL Finance Limited",
-  "Owner": "",
-  "Next follow-up": "",
-  "Notes": ""
- },
- "UNTAPPED|INE08E8": {
-  "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
-  "Status": "New",
-  "company": "Shri Ram Finance Corporation Private Limited",
   "Owner": "",
   "Next follow-up": "",
   "Notes": ""
@@ -17521,5 +17503,77 @@
   "Owner": "",
   "Next follow-up": "",
   "Notes": ""
+ },
+ "INE516Y|Groww": {
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "Status": "New",
+  "company": "Piramal Finance Limited"
+ },
+ "INE08E8|Altifi": {
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "Status": "New",
+  "company": "SHRI RAM FINANCE CORPORATION PRIVATE LIMITED"
+ },
+ "INE08E8|BondScanner": {
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "Status": "New",
+  "company": "SHRI RAM FINANCE CORPORATION PRIVATE LIMITED"
+ },
+ "INE08E8|BondsIndia (Digifinn)": {
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "Status": "New",
+  "company": "SHRI RAM FINANCE CORPORATION PRIVATE LIMITED"
+ },
+ "INE08E8|GRIP": {
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "Status": "New",
+  "company": "SHRI RAM FINANCE CORPORATION PRIVATE LIMITED"
+ },
+ "INE08E8|Golden Pi": {
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "Status": "New",
+  "company": "SHRI RAM FINANCE CORPORATION PRIVATE LIMITED"
+ },
+ "INE08E8|Groww": {
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "Status": "New",
+  "company": "SHRI RAM FINANCE CORPORATION PRIVATE LIMITED"
+ },
+ "INE08E8|IndiaBonds": {
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "Status": "New",
+  "company": "SHRI RAM FINANCE CORPORATION PRIVATE LIMITED"
+ },
+ "INE08E8|Jiraaf": {
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "Status": "New",
+  "company": "SHRI RAM FINANCE CORPORATION PRIVATE LIMITED"
+ },
+ "INE08E8|SMEST": {
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "Status": "New",
+  "company": "SHRI RAM FINANCE CORPORATION PRIVATE LIMITED"
+ },
+ "INE08E8|Tippsons (TheFixedIncome)": {
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "Status": "New",
+  "company": "SHRI RAM FINANCE CORPORATION PRIVATE LIMITED"
+ },
+ "INE08E8|Upstox": {
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "Status": "New",
+  "company": "SHRI RAM FINANCE CORPORATION PRIVATE LIMITED"
  }
 }

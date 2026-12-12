@@ -546,25 +546,53 @@ def write(date, df, platforms, ref=None):
 
     # ---------------------------------------------------------------- All Bonds (grid)
     ws = allb
-    ws.cell(1, 1, f"All live bonds – {len(bonds)} bonds, ✓ = platform sells it, ✗ = missing   (scan {day_txt})").font = Font(size=14, bold=True, color=NAVY)
+    ref_isins = set(ref_c["isin"]) if ref_c is not None else set()
+    exch_only = []                       # listed on the exchange, but no scanned platform sells it
+    if ref_c is not None:
+        for isin, g in ref_c.groupby("isin"):
+            if isin in sold_isins:
+                continue
+            k = g["issuer_key"].iloc[0]
+            ys = g["yield_pct"].dropna()
+            exch_only.append({"Issuer": issuers[k]["name"] if k in issuers else _nice_name(g["issuer_name"].iloc[0]),
+                              "ISIN": isin, "Maturity": g["maturity"].iloc[0],
+                              "Best yield %": None if ys.empty else round(float(ys.max()), 2),
+                              "Rating": _rating_short(g["rating"].iloc[0]), "Min investment ₹": None,
+                              "# platforms": 0, "carriers": [], "is_ipo": False,
+                              "untapped": k not in issuers})
+        exch_only.sort(key=lambda b: (b["untapped"], b["Issuer"], b["ISIN"]))
+    total = len(bonds) + len(exch_only)
+    ws.cell(1, 1, f"All bonds – {total} bonds: {len(bonds)} sold on the platforms + {len(exch_only)} listed on the "
+                  f"exchange that NO platform sells   (scan {day_txt})").font = Font(size=14, bold=True, color=NAVY)
     back(ws)
-    ws.cell(3, 1, "n/a = that platform does not sell this kind of bond (e.g. public issues).  "
-                  "Government securities are not included.").font = muted
+    ws.cell(3, 1, "✓ = platform sells it, ✗ = missing, n/a = that platform does not sell this kind of bond.  "
+                  "Use the ▼ filter on 'Where it is sold' to see one group.  Government securities are not included.").font = muted
     fixed = ["#", "Company (issuer)", "Bond ID (ISIN)", "Repays on", "Yield %", "Credit rating", "Min. investment (₹)",
-             "Sold on (how many)"]
-    fw = [5, 30, 16, 12, 8, 16, 12, 9]
+             "Sold on (how many)", "Where it is sold", "Listed on exchange (EZBond)"]
+    fw = [6, 30, 16, 12, 8, 12, 12, 9, 24, 10]
     H = 5
     header(ws, H, fixed + list(platforms) + ["Missing on"], fw + [9] * len(platforms) + [40])
-    blist = sorted(bonds, key=lambda b: (-b["# platforms"], b["Issuer"], b["ISIN"]))
+    blist = sorted(bonds, key=lambda b: (-b["# platforms"], b["Issuer"], b["ISIN"])) + exch_only
+    grey_x = F("F8E0E3")
     for n, b in enumerate(blist, start=1):
         r = H + n
         mat = _to_date(b["Maturity"])
+        if b["# platforms"]:
+            where = "On the platforms"
+        elif b.get("untapped"):
+            where = "Exchange only – untapped company"
+        else:
+            where = "Exchange only – company on platforms"
         vals = [n, b["Issuer"], _bond_label(b), mat or (b["Maturity"] or ""),
                 b["Best yield %"] if b["Best yield %"] is not None else "", b["Rating"],
-                b["Min investment ₹"] if b["Min investment ₹"] is not None else "", b["# platforms"]]
+                b["Min investment ₹"] if b["Min investment ₹"] is not None else "", b["# platforms"], where,
+                "✓" if b["ISIN"] in ref_isins else ""]
         for k, v in enumerate(vals, start=1):
             c = ws.cell(r, k, v)
             c.border = box
+        ws.cell(r, 10).alignment = Alignment(horizontal="center")
+        if not b["# platforms"]:
+            ws.cell(r, 9).fill = newco_fill if b.get("untapped") else addb_fill
         if mat:
             ws.cell(r, 4).number_format = "dd-mmm-yyyy"
         if b["Best yield %"] is not None:
@@ -580,9 +608,10 @@ def write(date, df, platforms, ref=None):
             elif not applies(b, p):
                 c.value, c.fill = "n/a", na_fill
             else:
-                c.value, c.fill = "✗", x_fill
+                c.value, c.fill = "✗", (x_fill if b["# platforms"] else grey_x)
                 miss.append(p)
-        ws.cell(r, len(fixed) + len(platforms) + 1, ", ".join(miss)).border = box
+        ws.cell(r, len(fixed) + len(platforms) + 1,
+                ", ".join(miss) if b["# platforms"] else "all platforms").border = box
     ws.auto_filter.ref = f"A{H}:{get_column_letter(len(fixed) + len(platforms) + 1)}{H + max(len(blist), 1)}"
     ws.freeze_panes = ws.cell(H + 1, 4)
     landscape(ws)
@@ -595,7 +624,7 @@ def write(date, df, platforms, ref=None):
     ws.cell(2, 2, "Bond Placement Leads").font = title
     ws.cell(3, 2, f"Scan of {len(platforms)} bond platforms on {day_txt}.  Goal: find bonds that platforms are "
                   "missing and place them there.").font = muted
-    tiles = [("Live bonds (total)", len(bonds)), ("Bond-issuing companies", len(issuers)),
+    tiles = [("Live bonds sold on the platforms", len(bonds)), ("Bond-issuing companies", len(issuers)),
              ("Platforms compared", len(platforms)), ("Open leads", len(leads)), ("HIGH-priority leads", n_high)]
     r = 5
     for k, (lab, val) in enumerate(tiles):
@@ -605,7 +634,9 @@ def write(date, df, platforms, ref=None):
         c.font = Font(size=22, bold=True, color=NAVY)
         c.alignment = Alignment(horizontal="left")
         ws.cell(r + 1, col, lab).font = Font(color="595959")
-    ws.cell(r + 2, 2, f"Bonds = corporate bonds/NCDs incl. open public issues; {govt} government securities "
+    ws.cell(r + 2, 2, (f"Plus {len(exch_only)} bonds listed on the exchange that NO platform sells "
+                       f"(all {total} are in 'All Bonds').  " if exch_only else "") +
+                      f"Bonds = corporate bonds/NCDs incl. open public issues; {govt} government securities "
                       f"(G-Sec, state loans, T-bills) are not counted.  {n_newco} of the leads are companies "
                       "that a platform does not have at all.").font = muted
     if unt is not None:
@@ -688,7 +719,8 @@ def write(date, df, platforms, ref=None):
         ("3.", "Untapped Companies", "– companies with listed bonds that NO platform sells yet (exchange data). "
                                      "Bring them to the platforms as new clients. Same blue columns."),
         ("4.", "Leads by Platform", "– the same leads grouped per platform, ready to send to that platform."),
-        ("5.", "All Bonds", "– every bond with ✓ / ✗ for each platform."),
+        ("5.", "All Bonds", "– every bond: those the platforms sell AND the exchange-listed ones no platform sells, "
+                            "with ✓ / ✗ for each platform."),
     ]
     for num, sheet, txt in steps:
         r += 1
