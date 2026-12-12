@@ -397,6 +397,15 @@ def write_html(date, platforms, issuers, overview, isins, bonds, not_scanned, wa
 
 MIN_WIDE = 4                                # "present on most sites" = sold on at least this many platforms
 IPO_ONLY_PLATFORMS = {"Phillip Capital"}   # only distributes public NCD issues – compared on those alone
+# Sources that are NOT places to sell bonds (market/trade data). Kept out of every platform comparison;
+# used only to find companies with listed bonds that no selling platform carries ("Untapped Companies").
+REFERENCE_PLATFORMS = {"EZBond (NSE trades)"}
+
+
+def split_reference(df):
+    """(selling-platform rows, reference-source rows)."""
+    ref = df["platform"].isin(REFERENCE_PLATFORMS)
+    return df[~ref].copy(), df[ref].copy()
 
 
 def missing_bonds(df, platforms):
@@ -459,6 +468,7 @@ def _to_date(v):
         return None
     if len(s) > 10 and s[4] == "-" and s[10] in "T ":
         s = s[:10]                                    # 2028-06-12T00:00:00 -> 2028-06-12
+    s = s.replace("Sept ", "Sep ")                    # 30 Sept 2029
     for fmt in ("%Y-%m-%d", "%d/%m/%Y", "%d-%b-%Y", "%d %b %Y", "%d-%m-%Y", "%d %B %Y", "%d-%B-%Y"):
         try:
             return _dt.datetime.strptime(s, fmt).date()
@@ -470,7 +480,8 @@ def _to_date(v):
 NOT_COMPARED_TEXT = ("Wint Wealth (needs a one-time login: run_tracker.bat --login wint); IDBI Capital, Liquid Loans, "
                      "Capri Global, FinStars (no public bond list); Bondbazaar, Aspero, InCred Money, Finzace and the "
                      "stock brokers (Zerodha, Angel One, ICICI Direct, HDFC Sky, Kotak, Nuvama …) show bonds only after login. "
-                     "Groww's bonds come from Aspero/Yubi and Upstox's from IndiaBonds, so those two partly mirror them.")
+                     "Groww's bonds come from Aspero/Yubi and Upstox's from IndiaBonds, so those two partly mirror them. "
+                     "EZBond is exchange trade data, not a place to sell bonds – used only for the 'Untapped Companies' list.")
 
 
 def write_missing_bonds(date, df, platforms, status_df=None):
@@ -846,11 +857,12 @@ def write_missing_bonds(date, df, platforms, status_df=None):
 def build(date=None, status_df=None):
     REPORTS.mkdir(exist_ok=True)
     date, df = load(date)
+    df, ref = split_reference(df)
     platforms, issuers, overview, isins, bonds = tables(df)
     not_scanned = {}
     if status_df is not None:
         for _, r in status_df.iterrows():
-            if r["status"] != "OK":
+            if r["status"] != "OK" and r["platform"] not in REFERENCE_PLATFORMS:
                 not_scanned[r["platform"]] = NOT_SCANNED_NOTES.get(r["platform"], r["note"])
     else:
         not_scanned = {k: v for k, v in NOT_SCANNED_NOTES.items() if k not in platforms}
@@ -863,9 +875,9 @@ def build(date=None, status_df=None):
     m = write_missing_bonds(date, df, platforms, status_df)
     print(f"Analysis page: {h}\nAnalysis workbook: {x}\nMissing bonds workbook: {m}")
     import leads                      # lead workbook for the consultancy: reports/NCD_Leads.xlsx
-    lp, st = leads.write(date, df, platforms)
+    lp, st = leads.write(date, df, platforms, ref)
     print(f"LEAD WORKBOOK: {lp}  ({st['bonds']} bonds, {st['issuers']} companies, {st['leads']} open leads, "
-          f"{st['high']} HIGH priority)")
+          f"{st['high']} HIGH priority, {st['untapped']} untapped companies)")
     return h, x
 
 

@@ -1,0 +1,64 @@
+﻿===== started 12/12/2026 11:47:36
+Scanning NCD platforms – 2026-12-12
+  ✓ Jiraaf                         18 bonds
+  ✓ Tippsons (TheFixedIncome)     103 bonds
+  ✓ Stable Money                  105 bonds
+  ✓ BondsIndia (Digifinn)          78 bonds
+  ✓ GRIP                           75 bonds
+  – IDBI Capital                 No public live-bond list on IDBI Capital's site. (watching https://idbicapital.com/ipo-distribution.html for changes)
+  ✓ Phillip Capital                 1 bonds
+  ! Wint Wealth                  Not logged in yet – run:  python ncd_tracker.py --login wint
+  – Liquid Loans                 LiquiLoans (P2P) has paused new transactions since 16-Aug-2024. (watching https://www.liquiloans.com/ for changes)
+  ✓ Golden Pi                      58 bonds
+  ✓ SMEST                         172 bonds
+  ✓ IndiaBonds                    164 bonds
+  ✓ Upstox                        100 bonds
+  ✓ BondScanner                   127 bonds
+  ✓ Groww                          29 bonds
+  ✓ Altifi                         42 bonds
+  ✓ EZBond (NSE trades)          1662 bonds
+  – Capri Global                 Capri Global is a lender/NCD issuer, not a bond platform – also tracked as a watched issuer. (watching https://www.capriloans.in/investors/ for changes)
+  – FinStars                     FinStars Capital is an NCD issuer, not a bond platform – tracked as a watched issuer across all platforms.
+
+Report: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Report_2026-12-12.xlsx
+
+NCD platform scan – 2026-12-12
+========================================
+Platforms scanned OK: 14/19   |   active bonds: 2734   |   distinct issuers: 319
+
+NEW ISSUERS (never seen before): 0
+
+Existing issuers newly listed on another platform: 0
+
+Issuers that dropped off a platform: 0
+
+Platform status:
+  Jiraaf                       OK                   18 bonds  
+  Tippsons (TheFixedIncome)    OK                  103 bonds  
+  Stable Money                 OK                  105 bonds  
+  BondsIndia (Digifinn)        OK                   78 bonds  
+  GRIP                         OK                   75 bonds  
+  IDBI Capital                 NO PUBLIC LISTING     0 bonds  No public live-bond list on IDBI Capital's site. (watching https://idbicapital.com/ipo-distribution.html for changes)
+  Phillip Capital              OK                    1 bonds  
+  Wint Wealth                  LOGIN NEEDED          0 bonds  Not logged in yet – run:  python ncd_tracker.py --login wint
+  Liquid Loans                 NO PUBLIC LISTING     0 bonds  LiquiLoans (P2P) has paused new transactions since 16-Aug-2024. (watching https://www.liquiloans.com/ for changes)
+  Golden Pi                    OK                   58 bonds  
+  SMEST                        OK                  172 bonds  
+  IndiaBonds                   OK                  164 bonds  
+  Upstox                       OK                  100 bonds  
+  BondScanner                  OK                  127 bonds  
+  Groww                        OK                   29 bonds  
+  Altifi                       OK                   42 bonds  
+  EZBond (NSE trades)          OK                 1662 bonds  
+  Capri Global                 NO PUBLIC LISTING     0 bonds  Capri Global is a lender/NCD issuer, not a bond platform – also tracked as a watched issuer. (watching https://www.capriloans.in/investors/ for changes)
+  FinStars                     NO PUBLIC LISTING     0 bonds  FinStars Capital is an NCD issuer, not a bond platform – tracked as a watched issuer across all platforms.
+
+Watched issuers:
+  Capri Global         Altifi, BondScanner, EZBond (NSE trades), GRIP, SMEST, Tippsons (TheFixedIncome)
+  FinStars             EZBond (NSE trades)
+  Finstars Capital     EZBond (NSE trades)
+Analysis page: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Analysis_2026-12-12.html
+Analysis workbook: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Bonds_by_Platform_2026-12-12.xlsx
+Missing bonds workbook: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Missing_Bonds_2026-12-12.xlsx
+LEAD WORKBOOK: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Leads.xlsx  (478 bonds, 162 companies, 1819 open leads, 340 HIGH priority, 128 untapped companies)
+===== finished 12/12/2026 11:49:31  exit code 0

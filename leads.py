@@ -4,8 +4,11 @@ Lead workbook for bond placement – reports/NCD_Leads.xlsx
 A *lead* = one bond-issuing company x one platform where some of its live bonds are NOT listed.
 The consultancy pitches the company's bonds to that platform (or the platform to the company).
 
-The file is permanent: every run refreshes the data but KEEPS what you typed in the Lead Tracker
-(Status, Owner, Next follow-up, Notes). That is also saved in data/leads_state.json as a backup.
+An *untapped company* = a company whose bonds are listed/traded on the exchange (EZBond trade data)
+but that NONE of the selling platforms carries – a brand-new client to bring to every platform.
+
+The file is permanent: every run refreshes the data but KEEPS what you typed in the Lead Tracker and
+Untapped Companies sheets (Status, Owner, Next follow-up, Notes). Backup: data/leads_state.json.
 
     python leads.py              # rebuild from the latest snapshot
     python leads.py 2026-12-11   # rebuild from a given day
@@ -42,6 +45,11 @@ def _priority(n_present):
 
 
 _RATING_RANK = {"AAA": 1, "AA": 2, "A": 3, "BBB": 4, "BB": 5, "B": 6}
+UNT = "UNTAPPED|"                  # state-key prefix for Untapped Companies rows
+EDIT_SHEETS = ("Lead Tracker", "Untapped Companies")
+FIT_RULES = {"HIGH": "rated A or BBB – the kind of company the platforms sell most (9–14% NCDs)",
+             "MEDIUM": "rated AA – platforms sell these too, at lower yields",
+             "LOW": "AAA (big corporates / PSUs that raise from institutions), below BBB, or unrated"}
 
 
 def _rating_rank(r):
@@ -99,6 +107,98 @@ def compute(df, platforms):
     return bonds, issuers, leads, ipo_platforms, ipo_only, applies
 
 
+_KEEP_CAPS = {"HDFC", "ICICI", "IIFL", "NABARD", "SIDBI", "NHAI", "NTPC", "IRFC", "IREDA", "HUDCO", "NBFC", "IDFC",
+              "SMFG", "ONGC", "GAIL", "BPCL", "HPCL", "NHPC", "SJVN", "IRCON", "RITES", "LIC", "REC", "PFC", "SBI",
+              "IDBI", "PNB", "NHB", "HDB", "ICL", "SMC", "JM", "DCB", "RBL", "MAS", "TVS", "ITC", "BSE", "NSE", "IFCI",
+              "CSB", "GMR", "DLF", "IRB", "PTC", "IKF", "SBFC", "KKR", "AU", "IDFC", "MLD", "REIT", "INVIT", "LTD",
+              "ESAF", "NIIF", "NCD", "BOB", "UGRO", "IIHFL", "SK", "KLM", "SV", "JSW", "NLC", "RVNL", "SAIL", "BHEL"}
+
+
+def _nice_name(n):
+    """EZBond writes names in CAPITALS – make them readable, keeping known acronyms (REC, PFC, SBI …)."""
+    n = str(n or "").strip()
+    if not n.isupper():
+        return n
+    out = []
+    for w in n.split():
+        core = re.sub(r"[^A-Z&]", "", w)
+        if core in _KEEP_CAPS and core != "LTD" or "&" in core and len(core) <= 3 or any(ch.isdigit() for ch in w):
+            out.append(w)
+        else:
+            out.append(re.sub(r"[A-Z]+", lambda m: m.group(0).capitalize(), w))
+    return " ".join(out).replace(" Of ", " of ").replace(" And ", " and ").replace(" For ", " for ")
+
+
+def _rating_short(r):
+    """'PP-MLD A CRISIL RATINGS DT …' -> 'A';  'AA+' -> 'AA+'."""
+    t = re.sub(r"PP-MLD|MLD", " ", str(r or ""))
+    m = re.search(r"(?<![A-Z])(AAA|AA|A|BBB|BB|B|C|D)([+-])?(?![A-Z])", t)
+    return (m.group(1) + (m.group(2) or "")) if m else str(r or "").strip()
+
+
+def compute_untapped(df, ref):
+    """Companies with exchange-listed corporate bonds (reference data) that no selling platform carries."""
+    if ref is None or ref.empty:
+        return None
+    r = ref[ref["isin"].astype(str).str.startswith("INE")]
+    sell_keys = set(df["issuer_key"])
+    out = []
+    for k, g in r.groupby("issuer_key"):
+        if k in sell_keys:
+            continue
+        ratings = sorted({str(x) for x in g["rating"] if str(x).strip() and str(x) != "nan"}, key=_rating_rank)
+        rating = _rating_short(ratings[0]) if ratings else ""
+        rank = _rating_rank(rating)
+        fit = "HIGH" if rank in (3, 4) else ("MEDIUM" if rank == 2 else "LOW")
+        ys = g["yield_pct"].dropna()
+        cs = g["coupon_pct"].dropna() if "coupon_pct" in g else pd.Series(dtype=float)
+        mats = [d for d in (_to_date(m) for m in g["maturity"]) if d]
+        url = next((u for u in g["url"] if str(u).startswith("http")), "")
+        page = re.sub(r"/bond/(.*)-IN[A-Z0-9]{10}$", r"/issuer/\1", url) if url else ""
+        rng = lambda v: "" if v.empty else (f"{v.min():.2f}%" if v.min() == v.max() else f"{v.min():.2f}–{v.max():.2f}%")  # noqa: E731
+        out.append({"key": UNT + k, "Fit": fit, "Company": _nice_name(g["issuer_name"].iloc[0]),
+                    "Code": "" if str(k).startswith("NAME:") else k, "Listed bonds": int(g["isin"].nunique()),
+                    "Rating": rating, "Best yield %": None if ys.empty else round(float(ys.max()), 2),
+                    "Yield range": rng(ys), "Coupon range": rng(cs),
+                    "Last maturity": max(mats) if mats else None,
+                    "ISINs": ", ".join(sorted(g["isin"].unique())[:8]) + (" …" if g["isin"].nunique() > 8 else ""),
+                    "Link": page})
+    order = {"HIGH": 0, "MEDIUM": 1, "LOW": 2}
+    out.sort(key=lambda u: (order[u["Fit"]], _rating_rank(u["Rating"]), -u["Listed bonds"],
+                            -(u["Best yield %"] or 0), u["Company"]))
+    return out
+
+
+def merge_untapped(state, unt, today, sell_keys):
+    """Same idea as merge_state, for the Untapped Companies sheet (keys 'UNTAPPED|<issuer key>')."""
+    live = {u["key"] for u in unt}
+    for u in unt:
+        st = state.setdefault(u["key"], {})
+        st.setdefault("first_seen", today)
+        st["last_seen"] = today
+        st.pop("closed_on", None)
+        st.setdefault("Status", "New")
+        st["company"] = u["Company"]
+        u.update({c: st.get(c, "") for c in USER_COLS})
+        u["First seen"], u["Open?"] = st["first_seen"], "Open"
+    closed = []
+    for key, st in list(state.items()):
+        if not key.startswith(UNT) or key in live:
+            continue
+        worked = any(str(st.get(c, "")).strip() for c in ("Owner", "Next follow-up", "Notes")) or \
+            st.get("Status", "New") not in ("", "New")
+        if not worked:
+            del state[key]
+            continue
+        st.setdefault("closed_on", today)
+        why = ("now sold on a platform ✓" if key[len(UNT):] in sell_keys else "no longer in the exchange data")
+        closed.append({"key": key, "Fit": "", "Company": st.get("company", key[len(UNT):]), "Code": "",
+                       "Listed bonds": "", "Rating": "", "Best yield %": None, "Yield range": "", "Coupon range": "",
+                       "Last maturity": None, "ISINs": "", "Link": "", **{c: st.get(c, "") for c in USER_COLS},
+                       "First seen": st.get("first_seen", ""), "Open?": f"Closed {st['closed_on']} – {why}"})
+    return closed
+
+
 # --------------------------------------------------------------------------- keep user input
 def _leads_files():
     """NCD_Leads.xlsx plus any copies saved while it was open (NCD_Leads_HHMMSS.xlsx), oldest first."""
@@ -116,10 +216,17 @@ def load_state():
 def _read_edits(f, state):
     try:
         from openpyxl import load_workbook
-        ws = load_workbook(f, data_only=True)["Lead Tracker"]
+        wb = load_workbook(f, data_only=True)
     except Exception as e:  # noqa: BLE001
         print(f"  note: could not read your edits from {f.name} ({e}) – using saved backup")
         return state
+    for name in EDIT_SHEETS:
+        if name in wb.sheetnames:
+            _read_sheet_edits(wb[name], state)
+    return state
+
+
+def _read_sheet_edits(ws, state):
     hdr_row = next((r for r in range(1, 12) if ws.cell(r, 1).value == "#"), None)
     if not hdr_row:
         return state
@@ -151,7 +258,7 @@ def merge_state(state, leads, today):
         l["First seen"], l["Open?"] = s["first_seen"], "Open"
     closed = []
     for key, s in list(state.items()):
-        if key in live:
+        if key in live or key.startswith(UNT):
             continue
         worked = any(str(s.get(u, "")).strip() for u in ("Owner", "Next follow-up", "Notes")) or \
             s.get("Status", "New") not in ("", "New")
@@ -167,13 +274,16 @@ def merge_state(state, leads, today):
                        "Open?": f"Gap closed {s['closed_on']} (bond now listed there, or sold out)"})
     for l in leads:
         state[l["key"]]["company"] = l["Company"]
-    STATE_FILE.parent.mkdir(exist_ok=True)
-    STATE_FILE.write_text(json.dumps(state, indent=1, ensure_ascii=False), "utf-8")
     return closed
 
 
+def save_state(state):
+    STATE_FILE.parent.mkdir(exist_ok=True)
+    STATE_FILE.write_text(json.dumps(state, indent=1, ensure_ascii=False), "utf-8")
+
+
 # --------------------------------------------------------------------------- workbook
-def write(date, df, platforms):
+def write(date, df, platforms, ref=None):
     from openpyxl import Workbook
     from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
     from openpyxl.utils import get_column_letter
@@ -183,6 +293,13 @@ def write(date, df, platforms):
     bonds, issuers, leads, ipo_platforms, ipo_only, applies = compute(df, platforms)
     state = load_state()
     closed = merge_state(state, leads, date)
+    unt = compute_untapped(df, ref)              # None = no exchange data today (EZBond not read)
+    unt_closed = merge_untapped(state, unt, date, set(df["issuer_key"])) if unt is not None else []
+    save_state(state)
+    unt_open = unt or []
+    n_unt_high = sum(1 for u in unt_open if u["Fit"] == "HIGH")
+    ref_c = ref[ref["isin"].astype(str).str.startswith("INE")] if ref is not None and not ref.empty else None
+    sold_isins = {b["ISIN"] for b in bonds if b["ISIN"]}
     day = _to_date(date)
     day_txt = day.strftime("%d %b %Y") if day else date
     govt = int(df.loc[~df["isin"].astype(str).str.startswith("INE") & (df["isin"].astype(str) != ""), "isin"].nunique())
@@ -229,6 +346,7 @@ def write(date, df, platforms):
     summary.title = "Summary"
     companies = wb.create_sheet("Companies (all issuers)")
     tracker = wb.create_sheet("Lead Tracker")
+    untapped = wb.create_sheet("Untapped Companies")
     byplat = wb.create_sheet("Leads by Platform")
     allb = wb.create_sheet("All Bonds")
     for ws in wb.worksheets:
@@ -287,6 +405,61 @@ def write(date, df, platforms):
     ws.print_title_rows = f"{H}:{H}"
     landscape(ws)
 
+    # ---------------------------------------------------------------- Untapped Companies (editable)
+    ws = untapped
+    ws.cell(1, 1, f"Untapped Companies – {len(unt_open)} companies with exchange-listed bonds that NO platform sells "
+                  f"(exchange data from EZBond, scan {day_txt})").font = Font(size=14, bold=True, color=NAVY)
+    back(ws)
+    ws.cell(2, 4, "✍ Fill in the 4 BLUE columns – kept every morning, like the Lead Tracker.").font = Font(bold=True, color="2E75B6")
+    ws.cell(3, 1, "These companies already have listed NCDs/bonds, but none of the scanned platforms carries them: "
+                  "pitch them as NEW clients for every platform.  Start with Fit = HIGH.").font = muted
+    uheads = ["#", "Fit", "Company (issuer)", "Company code (ISIN prefix)", "Listed bonds", "Best credit rating",
+              "Best yield %", "Yield range (last trades)", "Coupon range", "Last maturity", "Bond IDs (ISIN)",
+              "Company page (EZBond)", "Status", "Owner", "Next follow-up", "Notes", "First seen", "Open?", "Lead key"]
+    uw = [5, 9, 34, 12, 8, 14, 8, 16, 14, 12, 40, 18, 14, 14, 12, 34, 11, 14, 4]
+    H = 5
+    header(ws, H, uheads, uw, fills={u: edit_hdr for u in USER_COLS})
+    if unt is None:
+        ws.cell(H + 1, 3, "Exchange data (EZBond) could not be read on this run – the list returns on the next run; "
+                          "your notes are kept.").font = Font(bold=True, color="C00000")
+    dvu = DataValidation(type="list", formula1='"' + ",".join(STATUSES) + '"', allow_blank=True,
+                         promptTitle="Status", prompt="Pick from the list", showDropDown=False)
+    ws.add_data_validation(dvu)
+    urows = unt_open + unt_closed
+    for n, u in enumerate(urows, start=1):
+        r = H + n
+        vals = [n, u["Fit"], u["Company"], u["Code"], u["Listed bonds"], u["Rating"],
+                u["Best yield %"] if u["Best yield %"] is not None else "", u["Yield range"], u["Coupon range"],
+                u["Last maturity"] or "", u["ISINs"], "Open page" if u["Link"] else "",
+                u.get("Status", ""), u.get("Owner", ""), _to_date(u.get("Next follow-up")) or u.get("Next follow-up", ""),
+                u.get("Notes", ""), _to_date(u.get("First seen")) or u.get("First seen", ""), u["Open?"], u["key"]]
+        for i, v in enumerate(vals, start=1):
+            c = ws.cell(r, i, v)
+            c.border = box
+            c.alignment = Alignment(vertical="top", wrap_text=i in (3, 11, 16))
+        if u["Fit"]:
+            ws.cell(r, 2).fill, ws.cell(r, 2).font = pr_fill[u["Fit"]], Font(bold=True)
+        else:
+            for i in range(1, 13):
+                ws.cell(r, i).font = Font(color="808080")
+        if u["Link"]:
+            ws.cell(r, 12).hyperlink = u["Link"]
+            ws.cell(r, 12).font = Font(color="0563C1", underline="single")
+        if u["Best yield %"] is not None:
+            ws.cell(r, 7).number_format = PCT
+        for i in (10, 15, 17):
+            ws.cell(r, i).number_format = "dd-mmm-yyyy"
+        ws.cell(r, 19).font = Font(color="BFBFBF", size=8)
+        for i in (13, 14, 15, 16):
+            ws.cell(r, i).fill = edit_fill
+            ws.cell(r, i).border = Border(left=Side(style="thin", color="2E75B6"), right=Side(style="thin", color="2E75B6"),
+                                          top=thin, bottom=thin)
+    dvu.add(f"M{H + 1}:M{H + max(len(urows), 1) + 500}")
+    ws.auto_filter.ref = f"A{H}:{get_column_letter(len(uheads))}{H + max(len(urows), 1)}"
+    ws.freeze_panes = ws.cell(H + 1, 4)
+    ws.print_title_rows = f"{H}:{H}"
+    landscape(ws)
+
     # ---------------------------------------------------------------- Leads by Platform (read-only view)
     ws = byplat
     ws.cell(1, 1, f"Leads grouped by platform – what to pitch to each platform   (scan {day_txt})").font = Font(size=14, bold=True, color=NAVY)
@@ -338,10 +511,12 @@ def write(date, df, platforms):
     ws.cell(1, 1, f"All bond-issuing companies – {len(issuers)} companies with live bonds   (scan {day_txt})").font = Font(size=14, bold=True, color=NAVY)
     back(ws)
     ws.cell(3, 1, "Companies on the most platforms are at the top – they are the easiest to place on the platforms "
-                  "they are still missing.").font = muted
+                  "they are still missing.  Last 2 columns (exchange data, EZBond): listed bonds of the company that "
+                  "no platform sells yet = more bonds you can offer.").font = muted
     cheads = ["#", "Company (issuer)", "Company code (ISIN prefix)", "Live bonds", "Best yield %", "Credit rating",
-              "On how many platforms", "Present on", "Missing on (how many)", "Missing on", "Lead priority"]
-    cw = [5, 34, 12, 8, 8, 18, 10, 45, 10, 45, 10]
+              "On how many platforms", "Present on", "Missing on (how many)", "Missing on", "Lead priority",
+              "Bonds listed on exchange", "…of which NO platform sells"]
+    cw = [5, 34, 12, 8, 8, 18, 10, 45, 10, 45, 10, 11, 11]
     H = 5
     header(ws, H, cheads, cw)
     clist = sorted(issuers.values(), key=lambda i: (-len(i["present"]), _rating_rank(i["rating"]),
@@ -352,6 +527,11 @@ def write(date, df, platforms):
         vals = [n, i["name"], code, len(i["bonds"]), i["best_yield"] if i["best_yield"] is not None else "",
                 i["rating"], len(i["present"]), ", ".join(i["present"]), len(i["missing"]), ", ".join(i["missing"]),
                 i["priority"] if i["missing"] else "—"]
+        if ref_c is not None:
+            mine = set(ref_c.loc[ref_c["issuer_key"] == i["key"], "isin"])
+            vals += [len(mine) or "", len(mine - sold_isins) or ""]
+        else:
+            vals += ["", ""]
         for k, v in enumerate(vals, start=1):
             c = ws.cell(r, k, v)
             c.border = box
@@ -428,6 +608,11 @@ def write(date, df, platforms):
     ws.cell(r + 2, 2, f"Bonds = corporate bonds/NCDs incl. open public issues; {govt} government securities "
                       f"(G-Sec, state loans, T-bills) are not counted.  {n_newco} of the leads are companies "
                       "that a platform does not have at all.").font = muted
+    if unt is not None:
+        c = ws.cell(r + 3, 2, f"➕ {len(unt_open)} UNTAPPED companies ({n_unt_high} HIGH fit): listed bonds on the exchange, "
+                              "but on NONE of these platforms – new clients to bring to every platform  →")
+        jump(c, "Untapped Companies")
+        c.font = Font(bold=True, color="C55A11", underline="single")
 
     r = 10
     ws.cell(r, 2, "Platform summary – bonds present vs missing").font = h2
@@ -500,8 +685,10 @@ def write(date, df, platforms):
         ("1.", "Companies (all issuers)", "– every company with live bonds, where it is listed and where it is missing."),
         ("2.", "Lead Tracker", "– your work list. One row = one company to pitch to one platform. "
                                "Fill in Status / Owner / Next follow-up / Notes (blue columns)."),
-        ("3.", "Leads by Platform", "– the same leads grouped per platform, ready to send to that platform."),
-        ("4.", "All Bonds", "– every bond with ✓ / ✗ for each platform."),
+        ("3.", "Untapped Companies", "– companies with listed bonds that NO platform sells yet (exchange data). "
+                                     "Bring them to the platforms as new clients. Same blue columns."),
+        ("4.", "Leads by Platform", "– the same leads grouped per platform, ready to send to that platform."),
+        ("5.", "All Bonds", "– every bond with ✓ / ✗ for each platform."),
     ]
     for num, sheet, txt in steps:
         r += 1
@@ -517,6 +704,13 @@ def write(date, df, platforms):
         ws.cell(r, 3, f"means {why}. The more platforms already sell a company's bonds, the easier it is to "
                       "place them on one more." if p == "HIGH" else f"means {why}.")
     r += 1
+    ws.cell(r, 2, "Untapped 'Fit'").font = Font(bold=True)
+    for p, why in FIT_RULES.items():
+        r += 1
+        c = ws.cell(r, 2, p)
+        c.fill, c.font = pr_fill[p], Font(bold=True)
+        ws.cell(r, 3, f"means {why}.")
+    r += 1
     ws.cell(r, 2, "Lead type").font = Font(bold=True)
     c = ws.cell(r, 3, "NEW company for this platform")
     c.fill = newco_fill
@@ -528,6 +722,8 @@ def write(date, df, platforms):
                  "When a gap closes (bond now listed there, or sold out) a lead you worked on stays at the bottom of "
                  "the Lead Tracker marked 'Gap closed'. Untouched leads simply disappear.",
                  "Close this file before 10:00, when the daily run refreshes it.",
+                 "Exchange data (Untapped Companies, last 2 columns of Companies) comes from EZBond, a free NSE/BSE "
+                 "trade-data site. It is NOT a place to sell bonds, so it is never counted as a platform.",
                  "Not compared: " + analysis.NOT_COMPARED_TEXT):
         r += 1
         ws.cell(r, 2, "• " + line)
@@ -549,15 +745,18 @@ def write(date, df, platforms):
     except OSError:
         pass
     return path, {"bonds": len(bonds), "issuers": len(issuers), "leads": len(leads), "high": n_high,
-                  "new_company_leads": n_newco, "closed_kept": len(closed)}
+                  "new_company_leads": n_newco, "closed_kept": len(closed), "untapped": len(unt_open),
+                  "untapped_high": n_unt_high}
 
 
 def build(date=None):
     date, df = analysis.load(date)
+    df, ref = analysis.split_reference(df)
     platforms, *_ = analysis.tables(df)
-    path, stats = write(date, df, platforms)
+    path, stats = write(date, df, platforms, ref)
     print(f"Lead workbook: {path}  ({stats['bonds']} bonds, {stats['issuers']} companies, "
-          f"{stats['leads']} open leads, {stats['high']} HIGH)")
+          f"{stats['leads']} open leads, {stats['high']} HIGH, {stats['untapped']} untapped "
+          f"({stats['untapped_high']} HIGH fit))")
     return path
 
 

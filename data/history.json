@@ -13,31 +13,31 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN10201": {
   "name": "Government of Andhra Pradesh",
@@ -50,21 +50,21 @@
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN13201": {
   "name": "GOVERNMENT OF BIHAR",
@@ -75,11 +75,11 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN14202": {
   "name": "GOVERNMENT OF GOA",
@@ -92,21 +92,21 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN15201": {
   "name": "Government of Gujarat",
@@ -117,11 +117,11 @@
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN19201": {
   "name": "Government of Karnataka",
@@ -129,26 +129,32 @@
   "aliases": [
    "GOVERNMENT OF KARNATAKA",
    "Government of Karnataka",
+   "KARNATAKA STATE GOVERNMENT",
    "Karnataka State Government"
   ],
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Upstox": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN20201": {
   "name": "Government of Kerala",
@@ -159,11 +165,11 @@
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN21201": {
   "name": "GOVERNMENT OF MADHYA PRADESH",
@@ -174,26 +180,32 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN22201": {
   "name": "GOVERNMENT OF MAHARASHTRA",
   "first_seen": "2026-12-07",
   "aliases": [
-   "GOVERNMENT OF MAHARASHTRA"
+   "GOVERNMENT OF MAHARASHTRA",
+   "Government of Maharashtra"
   ],
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Stable Money": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN29201": {
   "name": "Government Of Rajasthan",
@@ -204,11 +216,11 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN31202": {
   "name": "GOVERNMENT OF TAMIL NADU",
@@ -222,21 +234,21 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN33202": {
   "name": "GOVERNMENT OF UTTAR PRADESH",
@@ -250,21 +262,21 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN49202": {
   "name": "Government Of Jammu and Kashmir",
@@ -275,11 +287,11 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE002A": {
   "name": "Reliance Industries Limited",
@@ -291,21 +303,27 @@
   "platforms": {
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-09",
     "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE00DJ": {
   "name": "Tapir Constructions Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "TAPIR CONSTRUCTIONS LIMITED",
    "Tapir Construction Limited",
    "Tapir Constructions",
    "Tapir Constructions Limited"
@@ -318,26 +336,32 @@
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE00XL": {
   "name": "B.N. Agritech Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "B.N. AGRITECH LIMITED",
    "B.N. Agritech",
    "B.N. Agritech Limited",
    "BN Agritech Limited"
@@ -345,7 +369,7 @@
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
@@ -355,36 +379,52 @@
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE01CY": {
   "name": "ICL Fincorp Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "ICL FINCORP LIMITED",
    "ICL Fincorp Limited"
   ],
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE01HV": {
   "name": "Vivriti Capital Private Limited",
@@ -399,61 +439,66 @@
   "platforms": {
    "Jiraaf": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE01YL": {
   "name": "Earlysalary Services Private Limited",
@@ -469,51 +514,56 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE020B": {
   "name": "Rural Electrification Corporation Limited",
@@ -521,31 +571,37 @@
   "aliases": [
    "REC LIMITED",
    "REC Limited",
+   "RURAL ELECTRIFICATION CORPORATION LIMITED",
    "Rural Electrification Corporation Limited"
   ],
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE027E": {
   "name": "L and T Finance Limited",
@@ -564,26 +620,31 @@
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-09",
-    "active": false
+    "last_seen": "2026-12-12",
+    "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE02JD": {
   "name": "Godrej Housing Finance Limited",
@@ -601,26 +662,32 @@
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE02KN": {
   "name": "Godrej Finance Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "GODREJ FINANCE LIMITED",
    "Godrej Finance",
    "Godrej Finance Limited"
   ],
@@ -632,11 +699,16 @@
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE02QA": {
   "name": "ASK Financial Holdings Private Limited",
@@ -648,42 +720,53 @@
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE031A": {
   "name": "Housing and Urban Development Corporation Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "HOUSING AND URBAN DEVELOPMENT CORPORATION LIMITED",
    "Housing And Urban Development Corporation Limited",
    "Housing and Urban Development Corporation Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE033L": {
   "name": "Tata Capital Housing Finance Limited",
@@ -700,26 +783,33 @@
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE03JZ": {
   "name": "Share India Securities Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "SHARE INDIA FINCAP PRIVATE LIMITED",
+   "SHARE INDIA SECURITIES LIMITED",
    "Share India Securities",
    "Share India Securities Limited",
    "Share India Securities Ltd"
@@ -727,26 +817,31 @@
   "platforms": {
    "Jiraaf": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE03K3": {
   "name": "Satin Finserv Limited",
@@ -765,56 +860,72 @@
    },
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-11",
-    "active": true
+    "active": false
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE040A": {
   "name": "Hdfc Bank Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "HDFC BANK LIMITED",
    "Hdfc Bank Limited"
   ],
   "platforms": {
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE046W": {
   "name": "Muthoot Microfin Limited",
@@ -827,71 +938,83 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Altifi": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE049A": {
   "name": "Himatsingka Seide Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "HIMATSINGKA SEIDE LIMITED",
    "Himatsingka Seide Limited"
   ],
   "platforms": {
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE04HY": {
   "name": "Vedika Credit Capital Ltd",
   "first_seen": "2026-12-07",
   "aliases": [
+   "VEDIKA CREDIT CAPITAL LTD",
    "Vedika Credit Capital",
    "Vedika Credit Capital Limited",
    "Vedika Credit Capital Ltd"
@@ -899,7 +1022,7 @@
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
@@ -909,11 +1032,16 @@
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE04Q9": {
   "name": "Dar Credit & Capital Ltd.",
@@ -926,16 +1054,21 @@
   "platforms": {
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Jiraaf": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE04SE": {
   "name": "Choice Finserv Private Limited",
@@ -948,7 +1081,7 @@
   "platforms": {
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
@@ -958,21 +1091,26 @@
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE04UP": {
   "name": "Best Capital Services Limited",
@@ -985,26 +1123,31 @@
   "platforms": {
    "Jiraaf": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE04VS": {
   "name": "OXYZO Financial Services Limited",
@@ -1019,61 +1162,72 @@
   "platforms": {
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Altifi": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE053F": {
   "name": "Indian Railway Finance Corporation Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "INDIAN RAILWAY FINANCE CORPORATION LIMITED",
    "Indian Railway Finance Corporation Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE05F4": {
   "name": "Muthoot Mercantile Limited",
@@ -1085,41 +1239,52 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE06E5": {
   "name": "Hella Infra Market Private Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "HELLA INFRA MARKET LIMITED",
    "Hella Infra Market Private Limited"
   ],
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE06WU": {
   "name": "LAXMI INDIA FINANCE LIMITED",
@@ -1132,51 +1297,62 @@
   "platforms": {
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
-    "active": true
+    "active": false
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Altifi": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE076I": {
   "name": "RDC Concrete (India) Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "RDC CONCRETE(INDIA) LIMITED",
    "RDC Concrete (India) Limited"
   ],
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-08",
     "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE07HK": {
   "name": "Krazybee Services Private Limited",
@@ -1197,12 +1373,12 @@
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
@@ -1212,31 +1388,47 @@
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "GRIP": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE08XP": {
   "name": "Akara Capital Advisors Private Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "AKARA CAPITAL ADVISORS PRIVATE LIMITED",
    "Akara",
    "Akara Capital",
    "Akara Capital Advisors Private Limited"
@@ -1249,12 +1441,12 @@
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
@@ -1264,31 +1456,42 @@
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Altifi": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0A30": {
   "name": "Western Capital Advisors Private Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "WESTERN CAPITAL ADVISORS PRIVATE LIMITED",
    "Western Capital Advisors Private Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0APB": {
   "name": "Mangalam Global Enterprise Limited",
@@ -1300,21 +1503,26 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0B2O": {
   "name": "Prisma Global Limited",
@@ -1326,26 +1534,31 @@
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0BNQ": {
   "name": "Avanti Finance Private Limited",
@@ -1357,16 +1570,21 @@
   "platforms": {
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0BUS": {
   "name": "Indel Money Limited",
@@ -1381,96 +1599,119 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0CYK": {
   "name": "Purple Finance Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "PURPLE FINANCE LIMITED",
    "Purple Finance Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0D8F": {
   "name": "OPG Power Generation Private Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "OPG POWER GENERATION PRIVATE LIMITED",
    "OPG Power Generation Private Limited"
   ],
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-08",
     "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0FWI": {
   "name": "Sindhuja",
   "first_seen": "2026-12-07",
   "aliases": [
+   "SINDHUJA MICROCREDIT PRIVATE LIMITED",
    "Sindhuja"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0GCN": {
   "name": "Adani Airport Holdings Limited",
@@ -1489,31 +1730,36 @@
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0I5X": {
   "name": "Monedo Financial Services Private Limited",
@@ -1526,47 +1772,58 @@
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0IID": {
   "name": "Prachay Capital Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "PRACHAY CAPITAL LIMITED",
    "Prachay Capital",
    "Prachay Capital Limited"
   ],
   "platforms": {
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0IX2": {
   "name": "Namdev Finvest Limited",
@@ -1578,42 +1835,53 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0JZO": {
   "name": "Lucina Land Development Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "LUCINA LAND DEVELOPMENT LIMITED",
    "Lucina Land",
    "Lucina Land Development Limited"
   ],
   "platforms": {
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0KUG": {
   "name": "NATIONAL BANK FOR FINANCING INFRASTRUCTURE AND DEVELOPMENT",
@@ -1626,9 +1894,14 @@
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-09",
     "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
    }
   },
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-12"
  },
  "INE0M23": {
   "name": "Andhra Pradesh State Beverages Corporation Limited",
@@ -1640,140 +1913,179 @@
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
-    "active": true
+    "active": false
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0MEG": {
   "name": "Viviana Power Tech Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "VIVIANA POWER TECH LIMITED",
    "Viviana Power Tech Limited"
   ],
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0MYJ": {
   "name": "Progfin Private Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "PROGFIN PRIVATE LIMITED",
    "Progfin Private Limited",
    "Progfin Private Ltd"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0NES": {
   "name": "Keertana Finserv Private Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "KEERTANA FINSERV LIMITED",
    "Keertana",
    "Keertana Finserv",
    "Keertana Finserv Limited",
+   "Keertana Finserv Ltd",
    "Keertana Finserv Private Limited"
   ],
   "platforms": {
    "Jiraaf": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-09",
-    "active": false
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Groww": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0O7U": {
   "name": "Unigold Finance",
@@ -1786,21 +2098,26 @@
   "platforms": {
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
     "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0ONG": {
   "name": "NTPC GREEN ENERGY LIMITED",
@@ -1811,23 +2128,29 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0P6G": {
   "name": "Hella Infra Market Retail Private Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "HELLA INFRA MARKET RETAIL PRIVATE LIMITED",
    "Hella Infra Market Retail",
    "Hella Infra Market Retail Private Limited"
   ],
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
@@ -1838,77 +2161,106 @@
    "BondScanner": {
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
+    "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0R94": {
   "name": "AVP Infracon Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "AVP INFRACON LIMITED",
    "AVP Infracon Limited",
    "Avp Infracon Limited"
   ],
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0S3G": {
   "name": "Pace Digitek Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "PACE DIGITEK LIMITED",
    "Pace Digitek Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0VOV": {
   "name": "DevX",
   "first_seen": "2026-12-07",
   "aliases": [
+   "DEV ACCELERATOR LIMITED",
    "Dev Accelerator Limited",
    "DevX"
   ],
   "platforms": {
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0Z48": {
   "name": "Cyqure India Private Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "CYQURE INDIA PRIVATE LIMITED",
    "Cyqure India Private Limited"
   ],
   "platforms": {
    "Jiraaf": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE101Q": {
   "name": "Muthoot Mcred Limited",
@@ -1924,77 +2276,93 @@
   "platforms": {
    "Jiraaf": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Upstox": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE103C": {
   "name": "SMC Global Securities Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "SMC GLOBAL SECURITIES LIMITED",
    "SMC Global Securities Limited",
    "Smc Global Securities Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE109C": {
   "name": "Arman Financial Services Limited",
@@ -2007,52 +2375,63 @@
   "platforms": {
    "Jiraaf": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE121A": {
   "name": "Cholamandalam Investment And Finance Company Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "CHOLAMANDALAM INVESTMENT AND FINANCE COMPANY LIMITED",
    "Cholamandalam Investment And Finance Company Limited",
    "Cholamandalam Investment and Finance"
   ],
   "platforms": {
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE134E": {
   "name": "Power Finance Corporation Limited",
@@ -2065,21 +2444,26 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE138I": {
   "name": "Marwadi Shares and Finance Limited",
@@ -2098,7 +2482,7 @@
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
@@ -2108,16 +2492,21 @@
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE146O": {
   "name": "Hinduja Leyland Finance Limited",
@@ -2130,31 +2519,36 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE148I": {
   "name": "Sammaan Capital Limited",
@@ -2167,57 +2561,78 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE14H4": {
   "name": "Finnable Credit Private Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "FINNABLE CREDIT PRIVATE LIMITED",
    "Finnable Credit",
    "Finnable Credit Private Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE153A": {
   "name": "Mahanagar Telephone Nigam Limited",
@@ -2229,21 +2644,27 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE179P": {
   "name": "Dvara Kshetriya Gramin Financial Services Private Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "DVARA KSHETRIYA GRAMIN FINANCIAL SERVICES PRIVATE LIMITED",
    "Dvara",
    "Dvara Kshetriya",
    "Dvara Kshetriya Gramin Financial Services Private Limited"
@@ -2251,26 +2672,31 @@
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE180C": {
   "name": "Capri Global Capital Limited",
@@ -2283,12 +2709,12 @@
   "platforms": {
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
@@ -2298,16 +2724,26 @@
    },
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE1QWF": {
   "name": "GREAVES FINANCE LIMITED",
@@ -2319,7 +2755,7 @@
   "platforms": {
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
@@ -2329,26 +2765,37 @@
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE1VXE": {
   "name": "STL Networks Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "STL NETWORKS LIMITED",
    "STL Networks Limited"
   ],
   "platforms": {
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-09",
-    "active": false
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
    }
   },
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-12"
  },
  "INE210Y": {
   "name": "ITI Gold Loans Limited",
@@ -2360,16 +2807,21 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE229U": {
   "name": "Namra Finance Limited",
@@ -2381,38 +2833,44 @@
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE244B": {
   "name": "Patel Engineering Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "PATEL ENGINEERING LIMITED",
    "Patel Engineering",
    "Patel Engineering Limited"
   ],
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
@@ -2422,26 +2880,37 @@
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE246R": {
   "name": "NIIF Infrastructure Finance Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "NIIF INFRASTRUCTURE FINANCE LIMITED",
    "NIIF Infrastructure Finance Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE261F": {
   "name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT",
@@ -2458,11 +2927,16 @@
    },
    "SMEST": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE282H": {
   "name": "Jio Credit Limited",
@@ -2476,17 +2950,17 @@
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
@@ -2496,26 +2970,31 @@
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE296A": {
   "name": "Baja Finance Limited Co",
@@ -2528,31 +3007,36 @@
   "platforms": {
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE296G": {
   "name": "Muthoot Capital Services Limited",
@@ -2566,51 +3050,57 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-11",
-    "active": true
+    "active": false
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-09",
-    "active": false
+    "last_seen": "2026-12-12",
+    "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE296Q": {
   "name": "Moneyboxx Finance Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "MONEYBOXX FINANCE LIMITED",
    "MoneyBoxx Finance Limited",
    "Moneyboxx",
    "Moneyboxx Finance Limited"
@@ -2618,21 +3108,26 @@
   "platforms": {
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-11",
-    "active": true
+    "active": false
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE2LQA": {
   "name": "SAARATHI FINANCE AND CREDIT PRIVATE LIMITED",
@@ -2646,36 +3141,46 @@
   "platforms": {
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE2T2Q": {
   "name": "Hyderabad Metropolitan Development Authority",
@@ -2687,46 +3192,57 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE2Z09": {
   "name": "Chain-N-Chains Jewels Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "CHAIN-N-CHAINS JEWELS LIMITED",
    "Chain-N-Chains Jewels Limited"
   ],
   "platforms": {
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE306N": {
   "name": "Tata Capital Limited",
@@ -2744,36 +3260,47 @@
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE312X": {
   "name": "Magma General Insurance Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "MAGMA GENERAL INSURANCE LIMITED",
    "Magma General Insurance Limited"
   ],
   "platforms": {
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE321N": {
   "name": "InCred Financial Services Limited",
@@ -2788,46 +3315,51 @@
   "platforms": {
    "Jiraaf": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Altifi": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE342T": {
   "name": "Navi Finserv Limited",
@@ -2841,76 +3373,92 @@
   "platforms": {
    "Jiraaf": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE345H": {
   "name": "Capital India Finance Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "CAPITAL INDIA FINANCE LIMITED",
    "Capital India Finance Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE348L": {
   "name": "MAS Financial Services Limited",
@@ -2932,46 +3480,51 @@
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE363T": {
   "name": "Agriwise Finserv Limited",
@@ -2983,31 +3536,42 @@
   "platforms": {
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE366T": {
   "name": "Light Microfinance Private Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "LIGHT MICROFINANCE PRIVATE LIMITED",
    "Light Microfinance Private Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE377Y": {
   "name": "Bajaj Housing Finance Limited",
@@ -3019,26 +3583,32 @@
   "platforms": {
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE385W": {
   "name": "Dishman Carbogen Amcis Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "DISHMAN CARBOGEN AMCIS LIMITED",
    "Dishman Carbogen",
    "Dishman Carbogen Amcis",
    "Dishman Carbogen Amcis Limited"
@@ -3046,43 +3616,49 @@
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE389Z": {
   "name": "Profectus Capital Private Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "PROFECTUS CAPITAL PRIVATE LIMITED",
    "Profectus Capital",
    "Profectus Capital Private Limited"
   ],
   "platforms": {
    "Jiraaf": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
@@ -3092,37 +3668,48 @@
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
+    "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE401T": {
   "name": "ITI Housing Finance Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "ITI HOUSING FINANCE LIMITED",
    "ITI Housing Finance Limited",
    "Iti Housing Finance Limited"
   ],
   "platforms": {
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE403Q": {
   "name": "Kosamattam Finance Limited",
@@ -3136,51 +3723,61 @@
   "platforms": {
    "Jiraaf": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Groww": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE413U": {
   "name": "IIFL Samasta Finance Limited",
@@ -3194,36 +3791,41 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-09",
-    "active": false
+    "last_seen": "2026-12-12",
+    "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE414G": {
   "name": "Muthoot Finance Limited",
@@ -3241,26 +3843,31 @@
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE420C": {
   "name": "Paisalo Digital Limited",
@@ -3274,41 +3881,46 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE423A": {
   "name": "Adani Enterprises Limited",
@@ -3322,71 +3934,88 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-11",
-    "active": true
+    "active": false
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Phillip Capital": {
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-11",
-    "active": true
+    "active": false
    },
    "Groww": {
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
+    "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE443L": {
   "name": "Belstar Microfinance Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "BELSTAR MICROFINANCE LIMITED",
    "Belstar Microfinance Limited"
   ],
   "platforms": {
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE477L": {
   "name": "IIFL Home Finance Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "IIFL HOME FINANCE LIMITED",
    "IIFL Home Finance Limited"
   ],
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE501X": {
   "name": "Aye Finance Private Limited",
@@ -3401,51 +4030,56 @@
   "platforms": {
    "Jiraaf": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Altifi": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE511C": {
   "name": "Poonawalla Fincorp Limited",
@@ -3463,7 +4097,7 @@
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
@@ -3473,21 +4107,26 @@
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE514Q": {
   "name": "Pahal Financial Services Private Limited",
@@ -3498,7 +4137,7 @@
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
@@ -3507,7 +4146,7 @@
     "active": false
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE515Q": {
   "name": "Annapurna Finance Private Limited",
@@ -3519,16 +4158,26 @@
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
     "active": false
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE516Q": {
   "name": "Asirvad Micro Finance Limited",
@@ -3541,56 +4190,62 @@
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Altifi": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE516Y": {
   "name": "Piramal Finance Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "PIRAMAL CAPITAL & HOUSING FINANCE LIMITED",
    "PIRAMAL FINANCE LIMITED",
    "Piramal Finance",
    "Piramal Finance Limited",
@@ -3599,56 +4254,68 @@
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE519Q": {
   "name": "Au Small Finance Bank Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "AU SMALL FINANCE BANK LIMITED",
    "Au Small Finance Bank Limited"
   ],
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE522D": {
   "name": "Manappuram Finance Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "MANAPPURAM FINANCE LIMITED",
    "Manappuram Finance Limited"
   ],
   "platforms": {
@@ -3656,24 +4323,35 @@
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-09",
     "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
    }
   },
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-12"
  },
  "INE523L": {
   "name": "Nuvama Wealth And Investment Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "NUVAMA WEALTH AND INVESTMENT LIMITED",
    "Nuvama Wealth And Investment Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE530B": {
   "name": "IIFL Finance Limited",
@@ -3686,36 +4364,46 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE530L": {
   "name": "Nido Home Finance Limited",
@@ -3739,9 +4427,14 @@
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
     "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
    }
   },
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-12"
  },
  "INE532F": {
   "name": "Edelweiss Financial Services Limited",
@@ -3753,48 +4446,65 @@
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE537P": {
   "name": "India Infradebt Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "INDIA INFRADEBT LIMITED",
    "India Infradebt Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE539K": {
   "name": "Credila Financial Services Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "CREDILA FINANCIAL SERVICES LIMITED",
    "Credila Financial Services",
    "Credila Financial Services Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
@@ -3804,11 +4514,16 @@
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE540P": {
   "name": "U.P. Power Corporation Limited",
@@ -3821,12 +4536,12 @@
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Tippsons (TheFixedIncome)": {
@@ -3836,42 +4551,53 @@
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE545L": {
   "name": "Mangal Credit and Fincorp Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "MANGAL CREDIT AND FINCORP LIMITED",
    "Mangal Credit and Fincorp",
    "Mangal Credit and Fincorp Limited"
   ],
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE549K": {
   "name": "Muthoot Fincorp Limited",
@@ -3886,56 +4612,66 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Phillip Capital": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE579F": {
   "name": "NASHIK MUNICIPAL CORPORATION",
@@ -3946,16 +4682,17 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE583D": {
   "name": "UGRO Capital Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "UGRO CAPITAL LIMITED",
    "UGRO Capital",
    "UGRO Capital Limited",
    "Ugro"
@@ -3963,41 +4700,46 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Jiraaf": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE604O": {
   "name": "DMI Finance Private Limited",
@@ -4010,41 +4752,51 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE658F": {
   "name": "Kerala Infrastructure Investment Fund Board",
@@ -4057,31 +4809,36 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE674K": {
   "name": "Aditya Birla Capital Limited",
@@ -4098,16 +4855,26 @@
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE721A": {
   "name": "SHRIRAM FINANCE LIMITED",
@@ -4120,14 +4887,20 @@
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-08",
     "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
    }
   },
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-12"
  },
  "INE734I": {
   "name": "Finkurve Financial Services Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "FINKURVE FINANCIAL SERVICES LIMITED",
    "Finkurve Financial Services Limited"
   ],
   "platforms": {
@@ -4135,9 +4908,14 @@
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-09",
     "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
    }
   },
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-12"
  },
  "INE735W": {
   "name": "Utkarsh Small Finance Bank Limited",
@@ -4149,26 +4927,31 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE741K": {
   "name": "CreditAccess Grameen Limited",
@@ -4186,98 +4969,132 @@
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE756I": {
   "name": "HDB Financial Services Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "HDB FINANCIAL SERVICES LIMITED",
    "HDB Financial Services Limited"
   ],
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE760I": {
   "name": "MEGHALAYA ENERGY CORPORATION LIMITED",
   "first_seen": "2026-12-07",
   "aliases": [
    "MEGHALAYA ENERGY CORPORATION LIMITED",
+   "MEGHALAYA ENERGY CORPORATION LTD",
    "Meghalaya Energy Corporation Limited"
   ],
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE786X": {
   "name": "ORANGE RETAIL FINANCE INDIA PRIVATE LIMITED",
   "first_seen": "2026-12-07",
   "aliases": [
    "ORANGE RETAIL FINANCE INDIA PRIVATE LIMITED",
+   "Orange Retail Finance",
    "Orange Retail Finance India Private Limited"
   ],
   "platforms": {
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "BondScanner": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE787H": {
   "name": "India Infrastructure Finance Company Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "INDIA INFRASTRUCTURE FINANCE COMPANY LIMITED",
    "India Infrastructure Finance Company Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE814O": {
   "name": "NeoGrowth Credit Private Limited",
@@ -4285,12 +5102,13 @@
   "aliases": [
    "NEOGROWTH CREDIT PRIVATE LIMITED",
    "NeoGrowth Credit Private Limited",
-   "Neogrowth Credit"
+   "Neogrowth Credit",
+   "Neogrowth Credit Private Limited"
   ],
   "platforms": {
    "Jiraaf": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
@@ -4300,16 +5118,26 @@
    },
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE818W": {
   "name": "ESAF Small Finance Bank Limited",
@@ -4322,46 +5150,57 @@
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE836B": {
   "name": "Satin Creditcare Network Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "SATIN CREDITCARE NETWORK LIMITED",
    "Satin Creditcare Network Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE859C": {
   "name": "IKF Finance Limited",
@@ -4380,36 +5219,46 @@
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE882Z": {
   "name": "Muthoot Housing Finance Company Limited",
@@ -4421,26 +5270,32 @@
   "platforms": {
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE884Q": {
   "name": "Midland Microfin Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "MIDLAND MICROFIN LIMITED",
    "Midland",
    "Midland Microfin Limited"
   ],
@@ -4459,45 +5314,62 @@
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
     "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE891K": {
   "name": "Axis Finance Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "AXIS FINANCE LIMITED",
    "Axis Finance Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE896L": {
   "name": "Indostar Capital Finance Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "INDOSTAR CAPITAL FINANCE LIMITED",
    "IndoStar Capital Finance",
    "Indostar Capital Finance Limited"
   ],
   "platforms": {
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE906B": {
   "name": "National Highways Authority Of India",
@@ -4514,11 +5386,16 @@
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE911L": {
   "name": "Mahaveer Finance",
@@ -4532,7 +5409,7 @@
   "platforms": {
    "Golden Pi": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Stable Money": {
@@ -4542,16 +5419,26 @@
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE912E": {
   "name": "SBI GLOBAL FACTORS LIMITED",
@@ -4562,26 +5449,32 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE916D": {
   "name": "Kotak Mahindra Prime Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "KOTAK MAHINDRA PRIME LIMITED",
    "Kotak Mahindra Prime Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE916Y": {
   "name": "Akme Fintrade (India) Limited",
@@ -4595,59 +5488,71 @@
   "platforms": {
    "Jiraaf": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE918K": {
   "name": "Nuvama Wealth Finance Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "NUVAMA WEALTH FINANCE LIMITED",
    "Nuvama Wealth Finance Limited"
   ],
   "platforms": {
    "BondsIndia (Digifinn)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE926R": {
   "name": "Unifinz Capital India Limited",
   "first_seen": "2026-12-07",
   "aliases": [
    "UNIFINZ CAPITAL INDIA LIMITED",
+   "Unifinz Capital",
    "Unifinz Capital India",
    "Unifinz Capital India Limited"
   ],
   "platforms": {
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
@@ -4658,10 +5563,20 @@
    "BondScanner": {
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
+    "active": false
+   },
+   "Golden Pi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE950O": {
   "name": "Mahindra Rural Housing Finance Limited",
@@ -4678,11 +5593,16 @@
    },
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE957N": {
   "name": "Hero FinCorp Limited",
@@ -4694,37 +5614,49 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
-    "active": false
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE961U": {
   "name": "AlphaGrep Securities Private Limited",
   "first_seen": "2026-12-07",
   "aliases": [
+   "ALPHAGREP SECURITIES PRIVATE LIMITED",
    "AlphaGrep Securities Private Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE996U": {
   "name": "Si Creva Capital Services Pvt Ltd",
   "first_seen": "2026-12-07",
   "aliases": [
    "Kissht (Si Creva)",
+   "SI CREVA CAPITAL SERVICES PRIVATE LIMITED",
    "SI Creva Capital Services",
    "Si Creva Capital Services Private Limited",
    "Si Creva Capital Services Pvt Ltd"
@@ -4732,21 +5664,31 @@
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "GRIP": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE998Y": {
   "name": "Berar Finance Limited",
@@ -4758,31 +5700,41 @@
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN32202": {
   "name": "GOVERNMENT OF TRIPURA",
@@ -4793,11 +5745,11 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN35201": {
   "name": "Government Of Chhattisgarh",
@@ -4808,11 +5760,11 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE08KJ": {
   "name": "Mufin Green Finance Limited",
@@ -4831,9 +5783,14 @@
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
     "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE09B3": {
   "name": "SLICE SMALL FINANCE BANK LIMITED",
@@ -4845,40 +5802,63 @@
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-11",
+    "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0LN1": {
   "name": "Credit Wise Capital Limited",
   "first_seen": "2026-12-08",
   "aliases": [
-   "Credit Wise Capital Limited"
+   "CREDIT WISE CAPITAL PRIVATE LIMITED",
+   "Credit Wise Capital Limited",
+   "Credit Wise Capital Private Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-11",
+    "active": false
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE104W": {
   "name": "Kanakadurga Finance Limited",
   "first_seen": "2026-12-08",
   "aliases": [
+   "KANAKADURGA FINANCE LTD",
    "Kanakadurga Finance Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-11",
+    "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE163N": {
   "name": "ONGC Petro Additions Limited",
@@ -4890,21 +5870,27 @@
   "platforms": {
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "SMEST": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE572J": {
   "name": "Spandana Sphoorty Financial Limited",
   "first_seen": "2026-12-08",
   "aliases": [
+   "SPANDANA SPHOORTY FINANCIAL LIMITED",
    "Spandana Sphoorty",
    "Spandana Sphoorty Financial Limited"
   ],
@@ -4916,31 +5902,48 @@
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE718F": {
   "name": "CSL Finance Limited",
   "first_seen": "2026-12-08",
   "aliases": [
+   "CSL FINANCE LIMITED",
    "CSL Finance Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE861D": {
   "name": "Shalibhadra Finance Limited",
   "first_seen": "2026-12-08",
   "aliases": [
+   "SHALIBHADRA FINANCE LIMITED",
    "Shalibhadra Finance Limited"
   ],
   "platforms": {
@@ -4948,9 +5951,14 @@
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-11",
     "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0TLC": {
   "name": "THE ANDHRA PRADESH MINERAL DEVELOPMENT CORPORATION LIMITED",
@@ -4963,40 +5971,51 @@
    "Tippsons (TheFixedIncome)": {
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-11",
-    "active": true
+    "active": false
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE124N": {
   "name": "SK Finance Limited",
   "first_seen": "2026-12-09",
   "aliases": [
+   "SK FINANCE LIMITED",
    "SK Finance Limited"
   ],
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE1S9F": {
   "name": "ZANSKAR SECURITIES PRIVATE LIMITED",
@@ -5009,9 +6028,14 @@
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
     "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
    }
   },
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-12"
  },
  "INE08E8": {
   "name": "SHRI RAM FINANCE CORPORATION PRIVATE LIMITED",
@@ -5022,11 +6046,16 @@
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE964R": {
   "name": "REGENCY FINCORP LIMITED",
@@ -5038,16 +6067,21 @@
   "platforms": {
    "Jiraaf": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "BondScanner": {
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
+    "active": false
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN13202": {
   "name": "Bihar State Government",
@@ -5059,16 +6093,16 @@
   "platforms": {
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN15202": {
   "name": "Gujarat State Government",
@@ -5080,16 +6114,16 @@
   "platforms": {
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN16202": {
   "name": "Haryana State Government",
@@ -5101,16 +6135,16 @@
   "platforms": {
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN20202": {
   "name": "Kerala State Government",
@@ -5122,16 +6156,16 @@
   "platforms": {
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN21202": {
   "name": "Madhya Pradesh State Government",
@@ -5143,16 +6177,16 @@
   "platforms": {
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN22202": {
   "name": "Maharashtra State Government",
@@ -5164,16 +6198,16 @@
   "platforms": {
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN27202": {
   "name": "Odisha State Government",
@@ -5184,11 +6218,11 @@
   "platforms": {
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN28201": {
   "name": "Punjab State Government",
@@ -5200,16 +6234,16 @@
   "platforms": {
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN29202": {
   "name": "Rajasthan State Government",
@@ -5221,16 +6255,16 @@
   "platforms": {
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN34202": {
   "name": "West Bengal State Government",
@@ -5241,11 +6275,11 @@
   "platforms": {
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN35202": {
   "name": "Chhattisgarh State Government",
@@ -5257,16 +6291,16 @@
   "platforms": {
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "IN45202": {
   "name": "Telangana State Government",
@@ -5278,31 +6312,37 @@
   "platforms": {
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE02YC": {
   "name": "Satin Housing Finance Limited",
   "first_seen": "2026-12-11",
   "aliases": [
+   "SATIN HOUSING FINANCE LIMITED",
    "Satin Housing Finance Limited"
   ],
   "platforms": {
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE0E3P": {
   "name": "Shivalik Small Finance Bank Limited",
@@ -5314,31 +6354,42 @@
   "platforms": {
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE196P": {
   "name": "360 One Portfolio Managers",
   "first_seen": "2026-12-11",
   "aliases": [
+   "360 ONE PORTFOLIO MANAGERS LIMITED",
    "360 One Portfolio Managers"
   ],
   "platforms": {
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE1C32": {
   "name": "Telangana State Industrial Infrastructure Corporation Limited",
@@ -5350,57 +6401,74 @@
   "platforms": {
    "SMEST": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE219X": {
   "name": "Indigrid Infrastructure Trust",
   "first_seen": "2026-12-11",
   "aliases": [
+   "INDIGRID INFRASTRUCTURE TRUST",
    "Indigrid Infrastructure Trust"
   ],
   "platforms": {
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE2O4L": {
   "name": "Yeemak Private Limited",
   "first_seen": "2026-12-11",
   "aliases": [
+   "YEEMAK PRIVATE LIMITED",
    "Yeemak Private Limited",
    "Yeemak Pvt. Ltd"
   ],
   "platforms": {
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE2YB7": {
   "name": "Patna Municipal Corporation",
@@ -5412,58 +6480,75 @@
   "platforms": {
    "IndiaBonds": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Upstox": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE612U": {
   "name": "Electronica Finance Limited",
   "first_seen": "2026-12-11",
   "aliases": [
+   "ELECTRONICA FINANCE LIMITED",
    "Electronica Finance",
    "Electronica Finance Limited"
   ],
   "platforms": {
    "BondScanner": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Altifi": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "INE939X": {
   "name": "Manba Finance Limited",
   "first_seen": "2026-12-11",
   "aliases": [
+   "MANBA FINANCE LIMITED",
    "Manba Finance",
    "Manba Finance Limited"
   ],
   "platforms": {
    "Groww": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    },
    "Altifi": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "NAME:closed": {
   "name": "Closed",
@@ -5489,10 +6574,1807 @@
   "platforms": {
    "Stable Money": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "active": true
    }
   },
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
+ },
+ "IN12202": {
+  "name": "Assam State Government",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "Assam State Government"
+  ],
+  "platforms": {
+   "IndiaBonds": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "IN24202": {
+  "name": "MEGHALAYA STATE GOVERNMENT",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "MEGHALAYA STATE GOVERNMENT"
+  ],
+  "platforms": {
+   "Upstox": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE01XO": {
+  "name": "IFL Finance Limited",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "IFL FINANCE LIMITED",
+   "IFL Finance Limited"
+  ],
+  "platforms": {
+   "GRIP": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "Altifi": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   },
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE00V2": {
+  "name": "JOHN DEERE FINANCIAL INDIA PRIVATE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "JOHN DEERE FINANCIAL INDIA PRIVATE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE016P": {
+  "name": "VISTAAR FINANCIAL SERVICES PRIVATE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "VISTAAR FINANCIAL SERVICES PRIVATE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE018A": {
+  "name": "LARSEN AND TOUBRO LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "LARSEN AND TOUBRO LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE01A2": {
+  "name": "JM FINANCIAL HOME LOANS LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "JM FINANCIAL HOME LOANS LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE01QP": {
+  "name": "ADITYA BIRLA RENEWABLES LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "ADITYA BIRLA RENEWABLES LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE01XX": {
+  "name": "PIPELINE INFRASTRUCTURE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "PIPELINE INFRASTRUCTURE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE027A": {
+  "name": "RASHTRIYA CHEMICALS AND FERTILIZERS LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "RASHTRIYA CHEMICALS AND FERTILIZERS LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE028A": {
+  "name": "BANK OF BARODA",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "BANK OF BARODA"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE02PE": {
+  "name": "JTPM METAL TRADERS LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "JTPM METAL TRADERS LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE03W1": {
+  "name": "ARKA FINCAP LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "ARKA FINCAP LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE0410": {
+  "name": "EMBASSY OFFICE PARKS REIT",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "EMBASSY OFFICE PARKS REIT"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE044A": {
+  "name": "SUN PHARMACEUTICAL INDUSTRIES LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "SUN PHARMACEUTICAL INDUSTRIES LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE062A": {
+  "name": "STATE BANK OF INDIA",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "STATE BANK OF INDIA"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE0655": {
+  "name": "ACHIIEVERS FINANCE INDIA LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "ACHIIEVERS FINANCE INDIA LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE071G": {
+  "name": "ICICI HOME FINANCE COMPANY LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "ICICI HOME FINANCE COMPANY LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE081A": {
+  "name": "TATA STEEL LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "TATA STEEL LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE084A": {
+  "name": "BANK OF INDIA",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "BANK OF INDIA"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE087P": {
+  "name": "AVANSE FINANCIAL SERVICES LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "AVANSE FINANCIAL SERVICES LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE08XA": {
+  "name": "FINSTARS CAPITAL LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "FINSTARS CAPITAL LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE090A": {
+  "name": "ICICI BANK LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "ICICI BANK LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE091A": {
+  "name": "NIRMA LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "NIRMA LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE094A": {
+  "name": "HINDUSTAN PETROLEUM CORPORATION LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "HINDUSTAN PETROLEUM CORPORATION LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE0AD5": {
+  "name": "ASEEM INFRASTRUCTURE FINANCE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "ASEEM INFRASTRUCTURE FINANCE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE0CCU": {
+  "name": "MINDSPACE BUSINESS PARKS REIT",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "MINDSPACE BUSINESS PARKS REIT"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE0D4Z": {
+  "name": "BEST FINANCE CORPORATION LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "BEST FINANCE CORPORATION LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE0DG9": {
+  "name": "RUPEEK CAPITAL PRIVATE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "RUPEEK CAPITAL PRIVATE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE0DZE": {
+  "name": "KISETSU SAISON FINANCE (INDIA) PRIVATE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "KISETSU SAISON FINANCE (INDIA) PRIVATE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE0H7R": {
+  "name": "NATIONAL HIGHWAYS INFRA TRUST",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "NATIONAL HIGHWAYS INFRA TRUST"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE0JYY": {
+  "name": "MANGALAM WORLDWIDE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "MANGALAM WORLDWIDE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE0K0Y": {
+  "name": "MARWADI CHANDARANA INTERMEDIARIES BROKERS PRIVATE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "MARWADI CHANDARANA INTERMEDIARIES BROKERS PRIVATE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE0MT2": {
+  "name": "NJ CAPITAL PRIVATE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "NJ CAPITAL PRIVATE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE0NDH": {
+  "name": "NEXUS SELECT TRUST",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "NEXUS SELECT TRUST"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE0RH7": {
+  "name": "ACHINTYA SECURITIES LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "ACHINTYA SECURITIES LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE0RU3": {
+  "name": "AMBIUM FINSERVE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "AMBIUM FINSERVE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE0YRB": {
+  "name": "ADANI TRANSMISSION STEP-TWO LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "ADANI TRANSMISSION STEP-TWO LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE0Z1N": {
+  "name": "WAGHOLI ESTATES PRIVATE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "WAGHOLI ESTATES PRIVATE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE103A": {
+  "name": "MANGALORE REFINERY AND PETROCHEMICALS LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "MANGALORE REFINERY AND PETROCHEMICALS LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE103D": {
+  "name": "BHARAT SANCHAR NIGAM LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "BHARAT SANCHAR NIGAM LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE115A": {
+  "name": "LIC HOUSING FINANCE LTD",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "LIC HOUSING FINANCE LTD"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE118D": {
+  "name": "NUVOCO VISTAS CORPORATION LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "NUVOCO VISTAS CORPORATION LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE121E": {
+  "name": "JSW ENERGY LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "JSW ENERGY LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE125T": {
+  "name": "VARTHANA FINANCE PRIVATE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "VARTHANA FINANCE PRIVATE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE128S": {
+  "name": "FIVE-STAR BUSINESS FINANCE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "FIVE-STAR BUSINESS FINANCE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE129A": {
+  "name": "GAIL (INDIA) LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "GAIL (INDIA) LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE136S": {
+  "name": "NEOGEN CHEMICALS LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "NEOGEN CHEMICALS LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE13HX": {
+  "name": "KALEIDOFIN CAPITAL PRIVATE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "KALEIDOFIN CAPITAL PRIVATE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE140R": {
+  "name": "SVATANTRA MICROFIN LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "SVATANTRA MICROFIN LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE160A": {
+  "name": "PUNJAB NATIONAL BANK",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "PUNJAB NATIONAL BANK"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE1D4O": {
+  "name": "JUBILANT BEVERAGES LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "JUBILANT BEVERAGES LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE1D4P": {
+  "name": "JUBILANT BEVCO LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "JUBILANT BEVCO LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE202E": {
+  "name": "INDIAN RENEWABLE ENERGY DEVELOPMENT AGENCY LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "INDIAN RENEWABLE ENERGY DEVELOPMENT AGENCY LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE205A": {
+  "name": "VEDANTA ALUMINIUM METAL LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "VEDANTA ALUMINIUM METAL LIMITED",
+   "VEDANTA LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE206D": {
+  "name": "NUCLEAR POWER CORPORATION OF INDIA LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "NUCLEAR POWER CORPORATION OF INDIA LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE213W": {
+  "name": "SMFG INDIA HOME FINANCE COMPANY LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "SMFG INDIA HOME FINANCE COMPANY LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE233A": {
+  "name": "GODREJ INDUSTRIES LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "GODREJ INDUSTRIES LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE238A": {
+  "name": "AXIS BANK LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "AXIS BANK LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE242A": {
+  "name": "INDIAN OIL CORPORATION LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "INDIAN OIL CORPORATION LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE245A": {
+  "name": "THE TATA POWER COMPANY LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "THE TATA POWER COMPANY LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE248U": {
+  "name": "360 ONE PRIME LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "360 ONE PRIME LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE262H": {
+  "name": "PERSISTENT SYSTEMS LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "PERSISTENT SYSTEMS LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE281B": {
+  "name": "LLOYDS METALS AND ENERGY LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "LLOYDS METALS AND ENERGY LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE2C2R": {
+  "name": "PRAVEEN CAPITAL PRIVATE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "PRAVEEN CAPITAL PRIVATE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE2GLH": {
+  "name": "ARUGN TECHNOLOGIES PRIVATE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "ARUGN TECHNOLOGIES PRIVATE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE2GO1": {
+  "name": "VIKABH SECURITIES PRIVATE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "VIKABH SECURITIES PRIVATE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE2UHF": {
+  "name": "MASTER CAPITAL SERVICES LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "MASTER CAPITAL SERVICES LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE316Z": {
+  "name": "GODREJ SEEDS & GENETICS LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "GODREJ SEEDS & GENETICS LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE331A": {
+  "name": "THE RAMCO CEMENTS LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "THE RAMCO CEMENTS LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE338I": {
+  "name": "MOTILAL OSWAL FINANCIAL SERVICES LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "MOTILAL OSWAL FINANCIAL SERVICES LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE381Y": {
+  "name": "INDIAFIRST LIFE INSURANCE COMPANY LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "INDIAFIRST LIFE INSURANCE COMPANY LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE403D": {
+  "name": "BHARTI TELECOM LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "BHARTI TELECOM LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE406M": {
+  "name": "ERIS LIFESCIENCES LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "ERIS LIFESCIENCES LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE448U": {
+  "name": "VERITAS FINANCE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "VERITAS FINANCE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE457A": {
+  "name": "BANK OF MAHARASHTRA",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "BANK OF MAHARASHTRA"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE476A": {
+  "name": "CANARA BANK",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "CANARA BANK"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE477A": {
+  "name": "CAN FIN HOMES LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "CAN FIN HOMES LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE480D": {
+  "name": "NIYOGIN FINTECH LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "NIYOGIN FINTECH LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE481G": {
+  "name": "ULTRATECH CEMENT LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "ULTRATECH CEMENT LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE484J": {
+  "name": "GODREJ PROPERTIES LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "GODREJ PROPERTIES LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE511N": {
+  "name": "AXIS MAX LIFE INSURANCE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "AXIS MAX LIFE INSURANCE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE514E": {
+  "name": "EXPORT IMPORT BANK OF INDIA",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "EXPORT IMPORT BANK OF INDIA"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE528L": {
+  "name": "EAAA INDIA ALTERNATIVES LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "EAAA INDIA ALTERNATIVES LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE546U": {
+  "name": "ADITYA BIRLA HEALTH INSURANCE CO LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "ADITYA BIRLA HEALTH INSURANCE CO LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE556F": {
+  "name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE557F": {
+  "name": "NATIONAL HOUSING BANK",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "NATIONAL HOUSING BANK"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE559N": {
+  "name": "SRG HOUSING FINANCE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "SRG HOUSING FINANCE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE572E": {
+  "name": "PNB HOUSING FINANCE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "PNB HOUSING FINANCE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE605Y": {
+  "name": "AUXILO FINSERVE PRIVATE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "AUXILO FINSERVE PRIVATE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE647U": {
+  "name": "CLEAN MAX ENVIRO ENERGY SOLUTIONS LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "CLEAN MAX ENVIRO ENERGY SOLUTIONS LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE658R": {
+  "name": "MOTILAL OSWAL HOME FINANCE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "MOTILAL OSWAL HOME FINANCE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE660A": {
+  "name": "SUNDARAM FINANCE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "SUNDARAM FINANCE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE667F": {
+  "name": "SUNDARAM HOME FINANCE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "SUNDARAM HOME FINANCE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE681R": {
+  "name": "NIRMAL BANG SECURITIES PRIVATE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "NIRMAL BANG SECURITIES PRIVATE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE685A": {
+  "name": "TORRENT PHARMACEUTICALS LTD",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "TORRENT PHARMACEUTICALS LTD"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE725H": {
+  "name": "TATA PROJECTS LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "TATA PROJECTS LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE726G": {
+  "name": "ICICI LIFE INSURANCE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "ICICI LIFE INSURANCE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE733E": {
+  "name": "NTPC LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "NTPC LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE741X": {
+  "name": "EQUINOX INDIA INFRAESTATE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "EQUINOX INDIA INFRAESTATE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE752E": {
+  "name": "POWER GRID CORPORATION OF INDIA LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "POWER GRID CORPORATION OF INDIA LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE754Y": {
+  "name": "JSW PAINTS LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "JSW PAINTS LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE774D": {
+  "name": "MAHINDRA AND MAHINDRA FINANCIAL SERVICES LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "MAHINDRA AND MAHINDRA FINANCIAL SERVICES LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE776C": {
+  "name": "GMR AIRPORTS LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "GMR AIRPORTS LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE795G": {
+  "name": "HDFC LIFE INSURANCE COMPANY LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "HDFC LIFE INSURANCE COMPANY LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE813H": {
+  "name": "TORRENT POWER LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "TORRENT POWER LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE814H": {
+  "name": "ADANI POWER LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "ADANI POWER LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE831R": {
+  "name": "ADITYA BIRLA HOUSING FINANCE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "ADITYA BIRLA HOUSING FINANCE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE836K": {
+  "name": "EDEL FINANCE COMPANY LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "EDEL FINANCE COMPANY LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE848E": {
+  "name": "NHPC LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "NHPC LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE850M": {
+  "name": "NORTHERN ARC CAPITAL LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "NORTHERN ARC CAPITAL LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE852O": {
+  "name": "APTUS VALUE HOUSING FINANCE INDIA LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "APTUS VALUE HOUSING FINANCE INDIA LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE861G": {
+  "name": "FOOD CORPORATION OF INDIA",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "FOOD CORPORATION OF INDIA"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE883F": {
+  "name": "AADHAR HOUSING FINANCE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "AADHAR HOUSING FINANCE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE905Y": {
+  "name": "KOTAK INFRASTRUCTURE DEBT FUND LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "KOTAK INFRASTRUCTURE DEBT FUND LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE936D": {
+  "name": "JAMNAGAR UTILITIES & POWER PRIVATE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "JAMNAGAR UTILITIES & POWER PRIVATE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE956L": {
+  "name": "MONEYWISE FINANCIAL SERVICES PRIVATE LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "MONEYWISE FINANCIAL SERVICES PRIVATE LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE975F": {
+  "name": "KOTAK MAHINDRA INVESTMENTS LIMITED",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "KOTAK MAHINDRA INVESTMENTS LIMITED"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
+ },
+ "INE999H": {
+  "name": "LOKHANDWALA KATARIA CONSTRUCTION PRIVATE LTD",
+  "first_seen": "2026-12-12",
+  "aliases": [
+   "LOKHANDWALA KATARIA CONSTRUCTION PRIVATE LTD"
+  ],
+  "platforms": {
+   "EZBond (NSE trades)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "active": true
+   }
+  },
+  "last_seen": "2026-12-12"
  }
 }

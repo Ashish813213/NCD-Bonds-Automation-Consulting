@@ -98,9 +98,18 @@ def fnum(x):
         return None
 
 
+_CTRL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")   # characters Excel refuses to store
+
+
+def _clean(v):
+    return re.sub(r"\s{2,}", " ", _CTRL.sub(" ", v)).strip() if isinstance(v, str) else v
+
+
 def row(issuer, isin=None, name=None, kind="Secondary", rating=None, yld=None,
         coupon=None, maturity=None, tenure=None, min_inv=None, payout=None,
         status="LIVE", url=None, extra=None):
+    issuer, isin, name, kind, rating, maturity, tenure, payout, extra = map(
+        _clean, (issuer, isin, name, kind, rating, maturity, tenure, payout, extra))
     return {
         "issuer": (issuer or "").strip(),
         "isin": (isin or "").strip().upper() or None,
@@ -519,24 +528,89 @@ def groww():
 
 
 def altifi():
-    """Altifi renders its bond cards server-side; read them from the page."""
-    from playwright.sync_api import sync_playwright
-    with sync_playwright() as p:
-        b = p.chromium.launch(headless=True)
-        pg = b.new_page(user_agent=UA)
-        pg.goto("https://altifi.ai/bonds/corporate-bonds", wait_until="networkidle", timeout=90000)
-        pg.wait_for_timeout(1500)
-        links = pg.eval_on_selector_all("a[href*='/bonds/corporate-bonds/']", "els => els.map(e => e.href)")
-        b.close()
+    """Altifi (Northern Arc) renders bond cards server-side, 9 per page: walk ?page=1,2,...
+    until a page brings no new ISIN (past the end it repeats the last page)."""
     out, seen = [], set()
-    for h in links:
-        m = re.search(r"/bonds/corporate-bonds/([a-z0-9-]+)/(IN[A-Z0-9]{10})", h)
-        if not m or m.group(2) in seen:
-            continue
-        seen.add(m.group(2))
-        out.append(row(m.group(1).replace("-", " ").title(), m.group(2), None, url=h))
+    for page in range(1, 31):
+        r = get("https://altifi.ai/bonds/corporate-bonds", params={"page": page},
+                headers={"Accept": "text/html"})
+        soup = BeautifulSoup(r.text, "html.parser")
+        fresh = 0
+        for a in soup.select("a[href*='/bonds/corporate-bonds/']"):
+            m = re.search(r"/bonds/corporate-bonds/([a-z0-9-]+)/(IN[A-Z0-9]{10})", a.get("href", ""))
+            if not m or m.group(2) in seen:
+                continue
+            seen.add(m.group(2))
+            fresh += 1
+            card = a.parent.parent if a.parent is not None and a.parent.parent is not None else a
+            parts = card.get_text("|", strip=True).split("|")
+
+            def after(label):
+                for i, t in enumerate(parts[:-1]):
+                    if t.lower() == label:
+                        return parts[i + 1]
+                return None
+            # card text: <logo letter> | <security> | <rating> | <company> | YTM | ...
+            name_txt = a.get_text(strip=True)
+            k = parts.index(name_txt) if name_txt in parts else -1
+            rating = parts[k - 1] if k > 0 and re.fullmatch(r"(AAA|AA|A|BBB|BB|B|C|D)[+-]?", parts[k - 1]) else None
+            tenure = after("tenure")
+            out.append(row(a.get_text(strip=True) or m.group(1).replace("-", " ").title(), m.group(2), None,
+                           rating=rating, yld=after("ytm"),
+                           tenure=tenure.replace(" Months", "M") if tenure else None,
+                           payout=after("principal repayment"),
+                           url="https://altifi.ai" + a["href"] if a["href"].startswith("/") else a["href"]))
+        if not fresh:
+            break
     if not out:
         raise RuntimeError("No bonds found on Altifi's page (layout may have changed)")
+    return out
+
+
+def ezbond():
+    """EZBond: an NSE/BSE trade-data site (NOT a selling platform – it says so itself).
+    Its public 'Issuers A-Z' page links every company with listed bonds; each company page has a
+    plain table: Issue | ISIN | Coupon | Rating | Latest yield | Maturity."""
+    from concurrent.futures import ThreadPoolExecutor
+    idx = BeautifulSoup(get("https://ezbond.in/issuers", headers={"Accept": "text/html"}).text, "html.parser")
+    slugs = sorted({a["href"].split("/issuer/")[1] for a in idx.select("a[href^='/issuer/']")})
+    if not slugs:
+        raise RuntimeError("EZBond issuer list is empty (layout may have changed)")
+
+    def one(slug):
+        url = f"https://ezbond.in/issuer/{slug}"
+        try:
+            soup = BeautifulSoup(get(url, headers={"Accept": "text/html"}).text, "html.parser")
+        except Exception:  # noqa: BLE001
+            return slug, None
+        h1 = soup.find("h1")
+        issuer = re.sub(r"\s+Bonds\s*&\s*NCDs\s*$", "", h1.get_text(" ", strip=True)) if h1 else slug.replace("-", " ")
+        rows = []
+        for tr in soup.select("tr"):
+            cells = [c.get_text(" ", strip=True) for c in tr.find_all("td")]
+            isin = next((c for c in cells if ISIN_RE.match(c)), None)
+            if not isin or len(cells) < 6:
+                continue
+            i = cells.index(isin)
+            rest = cells[i + 1:] + [None] * 4
+            rating = re.search(r"(?<![A-Z])(AAA|AA|A|BBB|BB|B|C|D)([+-])?(?![A-Z])",
+                               re.sub(r"PP-MLD|MLD", " ", rest[1] or ""))
+            rows.append(row(issuer, isin, cells[i - 1] if i else None, kind="Listed bond (trade data)",
+                            rating=(rating.group(1) + (rating.group(2) or "")) if rating else rest[1], yld=rest[2], coupon=rest[0],
+                            maturity=rest[3], url=f"https://ezbond.in/bond/{slug}-{isin}"))
+        return slug, rows
+
+    out, failed = [], []
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        for slug, rows in ex.map(one, slugs):
+            if rows is None:
+                failed.append(slug)
+            else:
+                out.extend(rows)
+    if not out:
+        raise RuntimeError("No bonds read from EZBond issuer pages (layout may have changed)")
+    if failed:
+        out[0]["notes"] = f"{len(failed)} of {len(slugs)} EZBond issuer pages could not be read"
     return out
 
 
@@ -592,6 +666,8 @@ PLATFORMS = {
     "BondScanner": (bondscanner, "https://bondscanner.com/"),
     "Groww": (groww, "https://groww.in/bonds/corporate-bonds"),
     "Altifi": (altifi, "https://altifi.ai/bonds/corporate-bonds"),
+    # added 12-Dec-2026 – market-data reference (NSE RFQ trades), not a place to sell bonds
+    "EZBond (NSE trades)": (ezbond, "https://ezbond.in/bonds"),
     "Capri Global": (page_watch("Capri Global", "https://www.capriloans.in/investors/",
                                 "Capri Global is a lender/NCD issuer, not a bond platform – also tracked as a watched issuer."),
                      "https://www.capriloans.in/investors/"),
