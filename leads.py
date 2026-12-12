@@ -161,7 +161,7 @@ def compute_untapped(df, ref):
                     "Rating": rating, "Best yield %": None if ys.empty else round(float(ys.max()), 2),
                     "Yield range": rng(ys), "Coupon range": rng(cs),
                     "Last maturity": max(mats) if mats else None,
-                    "ISINs": ", ".join(sorted(g["isin"].unique())[:8]) + (" …" if g["isin"].nunique() > 8 else ""),
+                    "ISINs": ", ".join(sorted(g["isin"].unique())),
                     "Link": page})
     order = {"HIGH": 0, "MEDIUM": 1, "LOW": 2}
     out.sort(key=lambda u: (order[u["Fit"]], _rating_rank(u["Rating"]), -u["Listed bonds"],
