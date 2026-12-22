@@ -1,0 +1,184 @@
+﻿===== started 12/14/2026 09:51:46
+Scanning NCD platforms – 2026-12-14
+  ✓ Jiraaf                         16 bonds
+  ✓ Tippsons (TheFixedIncome)       0 bonds
+  ✓ Stable Money                   86 bonds
+  ✓ BondsIndia (Digifinn)          77 bonds
+  ✓ GRIP                           65 bonds
+  – IDBI Capital                 No public live-bond list on IDBI Capital's site. (watching https://idbicapital.com/ipo-distribution.html for changes)
+  ✓ Phillip Capital                 1 bonds
+  ! Wint Wealth                  Not logged in yet – run:  python ncd_tracker.py --login wint
+  – Liquid Loans                 LiquiLoans (P2P) has paused new transactions since 16-Aug-2024. (watching https://www.liquiloans.com/ for changes)
+  ✓ Golden Pi                      58 bonds
+  ✓ SMEST                          45 bonds
+  ✓ IndiaBonds                    156 bonds
+  ✓ Upstox                        100 bonds
+  ✓ BondScanner                   126 bonds
+  ✓ Groww                          27 bonds
+  ✓ Altifi                         42 bonds
+  ✓ EZBond (NSE trades)          1646 bonds
+  – Capri Global                 Capri Global is a lender/NCD issuer, not a bond platform – also tracked as a watched issuer. (watching https://www.capriloans.in/investors/ for changes)
+  – FinStars                     FinStars Capital is an NCD issuer, not a bond platform – tracked as a watched issuer across all platforms.
+
+Report: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Report_2026-12-14.xlsx
+
+NCD platform scan – 2026-12-14
+========================================
+Platforms scanned OK: 14/19   |   active bonds: 2445   |   distinct issuers: 308
+
+NEW ISSUERS (never seen before): 0
+
+Existing issuers newly listed on another platform: 2
+  * Assam State Government  —  Newly listed on Upstox
+  * True Credits Private Limited  —  Newly listed on Golden Pi
+
+Issuers that dropped off a platform: 118
+  * Government Of India  —  gone from Tippsons (TheFixedIncome)
+  * GOVERNMENT OF BIHAR  —  gone from Tippsons (TheFixedIncome)
+  * GOVERNMENT OF GOA  —  gone from Tippsons (TheFixedIncome)
+  * Government of Karnataka  —  gone from Tippsons (TheFixedIncome)
+  * GOVERNMENT OF MADHYA PRADESH  —  gone from Tippsons (TheFixedIncome)
+  * GOVERNMENT OF MAHARASHTRA  —  gone from Tippsons (TheFixedIncome)
+  * Government Of Rajasthan  —  gone from Tippsons (TheFixedIncome)
+  * GOVERNMENT OF TAMIL NADU  —  gone from Tippsons (TheFixedIncome)
+  * GOVERNMENT OF UTTAR PRADESH  —  gone from Tippsons (TheFixedIncome)
+  * Government Of Jammu and Kashmir  —  gone from Tippsons (TheFixedIncome)
+  * Tapir Constructions Limited  —  gone from SMEST
+  * Vivriti Capital Private Limited  —  gone from Tippsons (TheFixedIncome)
+  * Earlysalary Services Private Limited  —  gone from Tippsons (TheFixedIncome)
+  * Earlysalary Services Private Limited  —  gone from SMEST
+  * Rural Electrification Corporation Limited  —  gone from Tippsons (TheFixedIncome)
+  * Rural Electrification Corporation Limited  —  gone from SMEST
+  * L and T Finance Limited  —  gone from SMEST
+  * Tata Capital Housing Finance Limited  —  gone from SMEST
+  * Satin Finserv Limited  —  gone from Tippsons (TheFixedIncome)
+  * Muthoot Microfin Limited  —  gone from Tippsons (TheFixedIncome)
+  * Muthoot Microfin Limited  —  gone from SMEST
+  * Dar Credit & Capital Ltd.  —  gone from Jiraaf
+  * Choice Finserv Private Limited  —  gone from SMEST
+  * OXYZO Financial Services Limited  —  gone from Tippsons (TheFixedIncome)
+  * Indian Railway Finance Corporation Limited  —  gone from SMEST
+  * Muthoot Mercantile Limited  —  gone from Tippsons (TheFixedIncome)
+  * Krazybee Services Private Limited  —  gone from SMEST
+  * Mangalam Global Enterprise Limited  —  gone from Tippsons (TheFixedIncome)
+  * Indel Money Limited  —  gone from Tippsons (TheFixedIncome)
+  * Indel Money Limited  —  gone from SMEST
+  * Adani Airport Holdings Limited  —  gone from SMEST
+  * Monedo Financial Services Private Limited  —  gone from BondsIndia (Digifinn)
+  * Namdev Finvest Limited  —  gone from Tippsons (TheFixedIncome)
+  * Namdev Finvest Limited  —  gone from SMEST
+  * Lucina Land Development Limited  —  gone from SMEST
+  * Andhra Pradesh State Beverages Corporation Limited  —  gone from SMEST
+  * Keertana Finserv Private Limited  —  gone from SMEST
+  * Keertana Finserv Private Limited  —  gone from Groww
+  * Unigold Finance  —  gone from Golden Pi
+  * Unigold Finance  —  gone from Stable Money
+  * NTPC GREEN ENERGY LIMITED  —  gone from Tippsons (TheFixedIncome)
+  * DevX  —  gone from GRIP
+  * Muthoot Mcred Limited  —  gone from Tippsons (TheFixedIncome)
+  * Muthoot Mcred Limited  —  gone from SMEST
+  * Arman Financial Services Limited  —  gone from Stable Money
+  * Cholamandalam Investment And Finance Company Limited  —  gone from SMEST
+  * Power Finance Corporation Limited  —  gone from Tippsons (TheFixedIncome)
+  * Power Finance Corporation Limited  —  gone from SMEST
+  * Hinduja Leyland Finance Limited  —  gone from Tippsons (TheFixedIncome)
+  * Hinduja Leyland Finance Limited  —  gone from SMEST
+  * Sammaan Capital Limited  —  gone from Tippsons (TheFixedIncome)
+  * Sammaan Capital Limited  —  gone from SMEST
+  * Mahanagar Telephone Nigam Limited  —  gone from Tippsons (TheFixedIncome)
+  * Mahanagar Telephone Nigam Limited  —  gone from SMEST
+  * Capri Global Capital Limited  —  gone from SMEST
+  * Capri Global Capital Limited  —  gone from Tippsons (TheFixedIncome)
+  * STL Networks Limited  —  gone from SMEST
+  * ITI Gold Loans Limited  —  gone from Tippsons (TheFixedIncome)
+  * Namra Finance Limited  —  gone from SMEST
+  * NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT  —  gone from SMEST
+  * Baja Finance Limited Co  —  gone from SMEST
+  * Muthoot Capital Services Limited  —  gone from Tippsons (TheFixedIncome)
+  * Muthoot Capital Services Limited  —  gone from SMEST
+  * Hyderabad Metropolitan Development Authority  —  gone from Tippsons (TheFixedIncome)
+  * Tata Capital Limited  —  gone from SMEST
+  * Magma General Insurance Limited  —  gone from SMEST
+  * InCred Financial Services Limited  —  gone from Jiraaf
+  * InCred Financial Services Limited  —  gone from SMEST
+  * InCred Financial Services Limited  —  gone from Tippsons (TheFixedIncome)
+  * Navi Finserv Limited  —  gone from Tippsons (TheFixedIncome)
+  * MAS Financial Services Limited  —  gone from SMEST
+  * Bajaj Housing Finance Limited  —  gone from SMEST
+  * Kosamattam Finance Limited  —  gone from Tippsons (TheFixedIncome)
+  * IIFL Samasta Finance Limited  —  gone from Tippsons (TheFixedIncome)
+  * Muthoot Finance Limited  —  gone from SMEST
+  * Muthoot Finance Limited  —  gone from IndiaBonds
+  * Muthoot Finance Limited  —  gone from Upstox
+  * Paisalo Digital Limited  —  gone from Tippsons (TheFixedIncome)
+  * Adani Enterprises Limited  —  gone from Tippsons (TheFixedIncome)
+  * Belstar Microfinance Limited  —  gone from SMEST
+  * Aye Finance Private Limited  —  gone from Tippsons (TheFixedIncome)
+  * Aye Finance Private Limited  —  gone from SMEST
+  * IIFL Finance Limited  —  gone from Tippsons (TheFixedIncome)
+  * IIFL Finance Limited  —  gone from SMEST
+  * Edelweiss Financial Services Limited  —  gone from Tippsons (TheFixedIncome)
+  * U.P. Power Corporation Limited  —  gone from SMEST
+  * Muthoot Fincorp Limited  —  gone from Tippsons (TheFixedIncome)
+  * NASHIK MUNICIPAL CORPORATION  —  gone from Tippsons (TheFixedIncome)
+  * UGRO Capital Limited  —  gone from Tippsons (TheFixedIncome)
+  * DMI Finance Private Limited  —  gone from Tippsons (TheFixedIncome)
+  * Kerala Infrastructure Investment Fund Board  —  gone from Tippsons (TheFixedIncome)
+  * Kerala Infrastructure Investment Fund Board  —  gone from SMEST
+  * Aditya Birla Capital Limited  —  gone from SMEST
+  * Utkarsh Small Finance Bank Limited  —  gone from Tippsons (TheFixedIncome)
+  * Utkarsh Small Finance Bank Limited  —  gone from SMEST
+  * CreditAccess Grameen Limited  —  gone from SMEST
+  * MEGHALAYA ENERGY CORPORATION LIMITED  —  gone from Tippsons (TheFixedIncome)
+  * MEGHALAYA ENERGY CORPORATION LIMITED  —  gone from SMEST
+  * ESAF Small Finance Bank Limited  —  gone from SMEST
+  * IKF Finance Limited  —  gone from SMEST
+  * Muthoot Housing Finance Company Limited  —  gone from SMEST
+  * Indostar Capital Finance Limited  —  gone from SMEST
+  * National Highways Authority Of India  —  gone from SMEST
+  * SBI GLOBAL FACTORS LIMITED  —  gone from Tippsons (TheFixedIncome)
+  * Akme Fintrade (India) Limited  —  gone from Tippsons (TheFixedIncome)
+  * Hero FinCorp Limited  —  gone from Tippsons (TheFixedIncome)
+  * Hero FinCorp Limited  —  gone from SMEST
+  * Si Creva Capital Services Pvt Ltd  —  gone from GRIP
+  * Berar Finance Limited  —  gone from SMEST
+  * GOVERNMENT OF TRIPURA  —  gone from Tippsons (TheFixedIncome)
+  * Government Of Chhattisgarh  —  gone from Tippsons (TheFixedIncome)
+  * ONGC Petro Additions Limited  —  gone from Tippsons (TheFixedIncome)
+  * ONGC Petro Additions Limited  —  gone from SMEST
+  * CSL Finance Limited  —  gone from Stable Money
+  * SHRI RAM FINANCE CORPORATION PRIVATE LIMITED  —  gone from Stable Money
+  * West Bengal State Government  —  gone from IndiaBonds
+  * Telangana State Industrial Infrastructure Corporation Limited  —  gone from SMEST
+  * MEGHALAYA STATE GOVERNMENT  —  gone from Upstox
+
+Platform status:
+  Jiraaf                       OK                   16 bonds  
+  Tippsons (TheFixedIncome)    OK                    0 bonds  
+  Stable Money                 OK                   86 bonds  
+  BondsIndia (Digifinn)        OK                   77 bonds  
+  GRIP                         OK                   65 bonds  
+  IDBI Capital                 NO PUBLIC LISTING     0 bonds  No public live-bond list on IDBI Capital's site. (watching https://idbicapital.com/ipo-distribution.html for changes)
+  Phillip Capital              OK                    1 bonds  
+  Wint Wealth                  LOGIN NEEDED          0 bonds  Not logged in yet – run:  python ncd_tracker.py --login wint
+  Liquid Loans                 NO PUBLIC LISTING     0 bonds  LiquiLoans (P2P) has paused new transactions since 16-Aug-2024. (watching https://www.liquiloans.com/ for changes)
+  Golden Pi                    OK                   58 bonds  
+  SMEST                        OK                   45 bonds  
+  IndiaBonds                   OK                  156 bonds  
+  Upstox                       OK                  100 bonds  
+  BondScanner                  OK                  126 bonds  
+  Groww                        OK                   27 bonds  
+  Altifi                       OK                   42 bonds  
+  EZBond (NSE trades)          OK                 1646 bonds  
+  Capri Global                 NO PUBLIC LISTING     0 bonds  Capri Global is a lender/NCD issuer, not a bond platform – also tracked as a watched issuer. (watching https://www.capriloans.in/investors/ for changes)
+  FinStars                     NO PUBLIC LISTING     0 bonds  FinStars Capital is an NCD issuer, not a bond platform – tracked as a watched issuer across all platforms.
+
+Watched issuers:
+  Capri Global         Altifi, BondScanner, EZBond (NSE trades), GRIP
+  FinStars             EZBond (NSE trades)
+  Finstars Capital     EZBond (NSE trades)
+Analysis page: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Analysis_2026-12-14.html
+Analysis workbook: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Bonds_by_Platform_2026-12-14.xlsx
+Missing bonds workbook: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Missing_Bonds_2026-12-14.xlsx
+LEAD WORKBOOK: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Leads.xlsx  (383 bonds, 146 companies, 1491 open leads, 232 HIGH priority, 142 untapped companies)
+===== finished 12/14/2026 09:53:56  exit code 0

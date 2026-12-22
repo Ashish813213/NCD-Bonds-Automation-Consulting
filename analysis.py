@@ -878,6 +878,13 @@ def build(date=None, status_df=None):
     lp, st = leads.write(date, df, platforms, ref)
     print(f"LEAD WORKBOOK: {lp}  ({st['bonds']} bonds, {st['issuers']} companies, {st['leads']} open leads, "
           f"{st['high']} HIGH priority, {st['untapped']} untapped companies)")
+    try:                              # master database + daily "only what's new" file
+        import master
+        master.run(date, pd.read_csv(SNAP / f"{date}.csv", dtype={"isin": str}), status_df)
+    except Exception as e:  # noqa: BLE001
+        import traceback
+        print(f"Master database step failed: {e}")
+        traceback.print_exc(limit=4)
     return h, x
 
 

@@ -1,0 +1,86 @@
+NCD platform scan – 2026-12-19
+========================================
+Platforms scanned OK: 14/19   |   active bonds: 2633   |   distinct issuers: 316
+
+NEW ISSUERS (never seen before): 6
+  * DABUR INDIA LIMITED  —  on EZBond (NSE trades)  (best yield 7.8, AAA)
+  * MANKIND PHARMA LIMITED  —  on EZBond (NSE trades)  (best yield 8.9, AA+)
+  * TOYOTA FINANCIAL SERVICES INDIA LIMITED  —  on EZBond (NSE trades)  (best yield 8.6, AAA)
+  * UNION BANK OF INDIA  —  on EZBond (NSE trades)  (best yield 7.93, AAA)
+  * Vikran Engineering Limited  —  on Golden Pi  (best yield 13.0, IND BBB+)
+  * Uttarakhand State Government  —  on IndiaBonds, Upstox  (best yield 7.95, Sovereign)
+
+Existing issuers newly listed on another platform: 23
+  * Odisha State Government  —  Newly listed on Upstox
+  * West Bengal State Government  —  Newly listed on Upstox
+  * MAHINDRA AND MAHINDRA FINANCIAL SERVICES LIMITED  —  Newly listed on Upstox
+  * Adani Enterprises Limited  —  Newly listed on Upstox
+  * Tata Capital Limited  —  Newly listed on Upstox
+  * REGENCY FINCORP LIMITED  —  Newly listed on SMEST
+  * NATIONAL HOUSING BANK  —  Newly listed on IndiaBonds
+  * MAHINDRA AND MAHINDRA FINANCIAL SERVICES LIMITED  —  Newly listed on IndiaBonds
+  * Adani Enterprises Limited  —  Newly listed on IndiaBonds
+  * Tata Capital Limited  —  Newly listed on IndiaBonds
+  * OPG Power Generation Private Limited  —  Newly listed on Groww
+  * ORANGE RETAIL FINANCE INDIA PRIVATE LIMITED  —  Newly listed on Golden Pi
+  * Monedo Financial Services Private Limited  —  Newly listed on Golden Pi
+  * NASHIK MUNICIPAL CORPORATION  —  Newly listed on EZBond (NSE trades)
+  * Bengaluru North City Corporation  —  Newly listed on EZBond (NSE trades)
+  * Adani Airport Holdings Limited  —  Newly listed on BondsIndia (Digifinn)
+  * Mahanagar Telephone Nigam Limited  —  Newly listed on BondScanner
+  * Namdev Finvest Limited  —  Newly listed on BondScanner
+  * Reliance Industries Limited  —  Newly listed on BondScanner
+  * True Credits Private Limited  —  Newly listed on BondScanner
+  * Aditya Birla Capital Limited  —  Newly listed on BondScanner
+  * OPG Power Generation Private Limited  —  Newly listed on BondScanner
+  * Poonawalla Fincorp Limited  —  Newly listed on BondScanner
+
+Issuers that dropped off a platform: 22
+  * Share India Securities Limited  —  gone from Jiraaf
+  * Andhra Pradesh State Beverages Corporation Limited  —  gone from IndiaBonds
+  * Andhra Pradesh State Beverages Corporation Limited  —  gone from Upstox
+  * Arman Financial Services Limited  —  gone from GRIP
+  * Hinduja Leyland Finance Limited  —  gone from BondsIndia (Digifinn)
+  * Muthoot Capital Services Limited  —  gone from GRIP
+  * Dishman Carbogen Amcis Limited  —  gone from Golden Pi
+  * IIFL Samasta Finance Limited  —  gone from Altifi
+  * Poonawalla Fincorp Limited  —  gone from Groww
+  * Asirvad Micro Finance Limited  —  gone from Altifi
+  * Muthoot Fincorp Limited  —  gone from BondsIndia (Digifinn)
+  * Muthoot Fincorp Limited  —  gone from Phillip Capital
+  * Muthoot Fincorp Limited  —  gone from Upstox
+  * ESAF Small Finance Bank Limited  —  gone from BondsIndia (Digifinn)
+  * IKF Finance Limited  —  gone from Groww
+  * Midland Microfin Limited  —  gone from BondsIndia (Digifinn)
+  * Si Creva Capital Services Pvt Ltd  —  gone from BondScanner
+  * Spandana Sphoorty Financial Limited  —  gone from BondScanner
+  * VISTAAR FINANCIAL SERVICES PRIVATE LIMITED  —  gone from Jiraaf
+  * MOTILAL OSWAL FINANCIAL SERVICES LIMITED  —  gone from Stable Money
+  * Delhi Government State Government  —  gone from IndiaBonds
+  * Delhi Government State Government  —  gone from Upstox
+
+Platform status:
+  Jiraaf                       OK                   19 bonds  
+  Tippsons (TheFixedIncome)    OK                    0 bonds  
+  Stable Money                 OK                  130 bonds  
+  BondsIndia (Digifinn)        OK                   72 bonds  
+  GRIP                         OK                   61 bonds  
+  IDBI Capital                 NO PUBLIC LISTING     0 bonds  No public live-bond list on IDBI Capital's site. (watching https://idbicapital.com/ipo-distribution.html for changes)
+  Phillip Capital              OK                    0 bonds  
+  Wint Wealth                  ERROR                 0 bonds  RuntimeError: Logged in page loaded but no bond data found (site layout may have changed)
+  Liquid Loans                 NO PUBLIC LISTING     0 bonds  LiquiLoans (P2P) has paused new transactions since 16-Aug-2024. (watching https://www.liquiloans.com/ for changes)
+  Golden Pi                    OK                   41 bonds  
+  SMEST                        OK                  158 bonds  
+  IndiaBonds                   OK                  164 bonds  
+  Upstox                       OK                  100 bonds  
+  BondScanner                  OK                  132 bonds  
+  Groww                        OK                   22 bonds  
+  Altifi                       OK                   41 bonds  
+  EZBond (NSE trades)          OK                 1693 bonds  
+  Capri Global                 NO PUBLIC LISTING     0 bonds  Capri Global is a lender/NCD issuer, not a bond platform – also tracked as a watched issuer. (watching https://www.capriloans.in/investors/ for changes)
+  FinStars                     NO PUBLIC LISTING     0 bonds  FinStars Capital is an NCD issuer, not a bond platform – tracked as a watched issuer across all platforms.
+
+Watched issuers:
+  Capri Global         Altifi, BondScanner, EZBond (NSE trades), GRIP, SMEST, Stable Money
+  FinStars             EZBond (NSE trades)
+  Finstars Capital     EZBond (NSE trades)

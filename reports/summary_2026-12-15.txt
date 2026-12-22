@@ -1,0 +1,77 @@
+NCD platform scan – 2026-12-15
+========================================
+Platforms scanned OK: 14/19   |   active bonds: 2566   |   distinct issuers: 307
+
+NEW ISSUERS (never seen before): 3
+  * NOMURA FIXED INCOME SECURITIES LIMITED  —  on EZBond (NSE trades)  (best yield 9.0, AAA)
+  * SMFG INDIA CREDIT COMPANY LIMITED  —  on EZBond (NSE trades)  (best yield 8.51, AAA)
+  * Bengaluru North City Corporation  —  on IndiaBonds, Upstox  (best yield 8.5, CARE AA+)
+
+Existing issuers newly listed on another platform: 13
+  * Indigrid Infrastructure Trust  —  Newly listed on Upstox
+  * STL Networks Limited  —  Newly listed on Stable Money
+  * Namdev Finvest Limited  —  Newly listed on Stable Money
+  * Tata Capital Limited  —  Newly listed on Stable Money
+  * Baja Finance Limited Co  —  Newly listed on Stable Money
+  * MAHINDRA AND MAHINDRA FINANCIAL SERVICES LIMITED  —  Newly listed on SMEST
+  * Mahindra Rural Housing Finance Limited  —  Newly listed on SMEST
+  * Piramal Finance Limited  —  Newly listed on SMEST
+  * Indian Railway Finance Corporation Limited  —  Newly listed on IndiaBonds
+  * Edelweiss Financial Services Limited  —  Newly listed on Groww
+  * IIFL Samasta Finance Limited  —  Newly listed on GRIP
+  * True Credits Private Limited  —  Newly listed on EZBond (NSE trades)
+  * IIFL Samasta Finance Limited  —  Newly listed on Altifi
+
+Issuers that dropped off a platform: 26
+  * Earlysalary Services Private Limited  —  gone from BondsIndia (Digifinn)
+  * Share India Securities Limited  —  gone from GRIP
+  * Best Capital Services Limited  —  gone from Golden Pi
+  * Indian Railway Finance Corporation Limited  —  gone from Golden Pi
+  * RDC Concrete (India) Limited  —  gone from BondsIndia (Digifinn)
+  * Monedo Financial Services Private Limited  —  gone from GRIP
+  * Muthoot Mcred Limited  —  gone from BondsIndia (Digifinn)
+  * Arman Financial Services Limited  —  gone from IndiaBonds
+  * Arman Financial Services Limited  —  gone from Upstox
+  * Baja Finance Limited Co  —  gone from IndiaBonds
+  * Baja Finance Limited Co  —  gone from Upstox
+  * Tata Capital Limited  —  gone from BondsIndia (Digifinn)
+  * MAS Financial Services Limited  —  gone from GRIP
+  * ITI Housing Finance Limited  —  gone from Groww
+  * Kosamattam Finance Limited  —  gone from Groww
+  * IIFL Samasta Finance Limited  —  gone from BondsIndia (Digifinn)
+  * IIFL Samasta Finance Limited  —  gone from Golden Pi
+  * IIFL Samasta Finance Limited  —  gone from SMEST
+  * Paisalo Digital Limited  —  gone from BondsIndia (Digifinn)
+  * Paisalo Digital Limited  —  gone from Golden Pi
+  * Paisalo Digital Limited  —  gone from Groww
+  * MEGHALAYA ENERGY CORPORATION LIMITED  —  gone from EZBond (NSE trades)
+  * Satin Creditcare Network Limited  —  gone from BondsIndia (Digifinn)
+  * Kerala State Government  —  gone from IndiaBonds
+  * Kerala State Government  —  gone from Upstox
+  * TATA STEEL LIMITED  —  gone from EZBond (NSE trades)
+
+Platform status:
+  Jiraaf                       OK                   16 bonds  
+  Tippsons (TheFixedIncome)    OK                    0 bonds  
+  Stable Money                 OK                  120 bonds  
+  BondsIndia (Digifinn)        OK                   64 bonds  
+  GRIP                         OK                   68 bonds  
+  IDBI Capital                 NO PUBLIC LISTING     0 bonds  No public live-bond list on IDBI Capital's site. (watching https://idbicapital.com/ipo-distribution.html for changes)
+  Phillip Capital              OK                    1 bonds  
+  Wint Wealth                  LOGIN NEEDED          0 bonds  Not logged in yet – run:  python ncd_tracker.py --login wint
+  Liquid Loans                 NO PUBLIC LISTING     0 bonds  LiquiLoans (P2P) has paused new transactions since 16-Aug-2024. (watching https://www.liquiloans.com/ for changes)
+  Golden Pi                    OK                   52 bonds  
+  SMEST                        OK                  163 bonds  
+  IndiaBonds                   OK                  147 bonds  
+  Upstox                       OK                  100 bonds  
+  BondScanner                  OK                  126 bonds  
+  Groww                        OK                   25 bonds  
+  Altifi                       OK                   42 bonds  
+  EZBond (NSE trades)          OK                 1642 bonds  
+  Capri Global                 NO PUBLIC LISTING     0 bonds  Capri Global is a lender/NCD issuer, not a bond platform – also tracked as a watched issuer. (watching https://www.capriloans.in/investors/ for changes)
+  FinStars                     NO PUBLIC LISTING     0 bonds  FinStars Capital is an NCD issuer, not a bond platform – tracked as a watched issuer across all platforms.
+
+Watched issuers:
+  Capri Global         Altifi, BondScanner, EZBond (NSE trades), GRIP, SMEST
+  FinStars             EZBond (NSE trades)
+  Finstars Capital     EZBond (NSE trades)

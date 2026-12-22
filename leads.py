@@ -132,7 +132,7 @@ def _nice_name(n):
 def _rating_short(r):
     """'PP-MLD A CRISIL RATINGS DT …' -> 'A';  'AA+' -> 'AA+'."""
     t = re.sub(r"PP-MLD|MLD", " ", str(r or ""))
-    m = re.search(r"(?<![A-Z])(AAA|AA|A|BBB|BB|B|C|D)([+-])?(?![A-Z])", t)
+    m = re.search(r"(?<![A-Za-z])(AAA|AA|A|BBB|BB|B|C|D)([+-])?(?![A-Za-z])", t)
     return (m.group(1) + (m.group(2) or "")) if m else str(r or "").strip()
 
 
