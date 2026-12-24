@@ -1,0 +1,109 @@
+﻿===== started 12/22/2026 15:03:33
+Scanning NCD platforms – 2026-12-22
+  ✓ Jiraaf                         18 bonds
+  ✓ Tippsons (TheFixedIncome)       0 bonds
+  ✓ Stable Money                  142 bonds
+  ✓ BondsIndia (Digifinn)          70 bonds
+  ✓ GRIP                           68 bonds
+  – IDBI Capital                 No public live-bond list on IDBI Capital's site. (watching https://idbicapital.com/ipo-distribution.html for changes)
+  ✓ Phillip Capital                 0 bonds
+  ✗ Wint Wealth                  ERROR Logged in page loaded but no bond data found (site layout may have changed)
+Traceback (most recent call last):
+  File "C:\Users\ERCA\Desktop\NCD bonds\ncd_tracker.py", line 1158, in run
+    got = fn()
+  File "C:\Users\ERCA\Desktop\NCD bonds\ncd_tracker.py", line 394, in wint_wealth
+    raise RuntimeError("Logged in page loaded but no bond data found (site layout may have changed)")
+RuntimeError: Logged in page loaded but no bond data found (site layout may have changed)
+  – Liquid Loans                 LiquiLoans (P2P) has paused new transactions since 16-Aug-2024. (watching https://www.liquiloans.com/ for changes)
+  ✓ Golden Pi                      34 bonds
+  ✓ SMEST                         184 bonds
+  ✓ IndiaBonds                    164 bonds
+  ✓ Upstox                        100 bonds
+  ✓ BondScanner                   129 bonds
+  ✓ Groww                          22 bonds
+  ✓ Altifi                         42 bonds
+  ✓ BondsKart (JM Financial)       62 bonds
+  ✓ Aspero                         45 bonds
+  ✓ Equirize                       53 bonds
+  ✓ PB Money                       54 bonds
+  ✓ MeraDhan (Bondnest)            43 bonds
+  ✓ Motilal Oswal                  25 bonds
+  ✓ MyBond                         24 bonds
+  ✓ Bonds Partners                 33 bonds
+  ✓ Chola Securities               13 bonds
+  ✓ BondSmart                      12 bonds
+  ✓ BondVue                        12 bonds
+  ✓ InCred Money (Biddeasy)        10 bonds
+  ✓ Allvest                         4 bonds
+  ✗ EZBond (NSE trades)          ERROR 403 Client Error: Forbidden for url: https://ezbond.in/issuers
+Traceback (most recent call last):
+  File "C:\Users\ERCA\Desktop\NCD bonds\ncd_tracker.py", line 1158, in run
+    got = fn()
+  File "C:\Users\ERCA\Desktop\NCD bonds\ncd_tracker.py", line 575, in ezbond
+    idx = BeautifulSoup(get("https://ezbond.in/issuers", headers={"Accept": "text/html"}).text, "html.parser")
+                        ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://ezbond.in/issuers
+  – Capri Global                 Capri Global is a lender/NCD issuer, not a bond platform – also tracked as a watched issuer. (watching https://www.capriloans.in/investors/ for changes)
+  – FinStars                     FinStars Capital is an NCD issuer, not a bond platform – tracked as a watched issuer across all platforms.
+  first scan (baseline) of: Allvest, Aspero, BondSmart, BondVue, Bonds Partners, BondsKart (JM Financial), Chola Securities, Equirize, InCred Money (Biddeasy), MeraDhan (Bondnest), Motilal Oswal, MyBond, PB Money
+
+Report: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Report_2026-12-22.xlsx
+
+NCD platform scan – 2026-12-22
+========================================
+Platforms scanned OK: 26/32   |   active bonds: 1363   |   distinct issuers: 194
+
+NEW ISSUERS (never seen before): 0
+
+Existing issuers newly listed on another platform: 1
+  * Paisalo Digital Limited  —  Newly listed on Altifi
+
+Issuers that dropped off a platform: 1
+  * SHRI RAM FINANCE CORPORATION PRIVATE LIMITED  —  gone from Stable Money
+
+Platform status:
+  Jiraaf                       OK                   18 bonds  
+  Tippsons (TheFixedIncome)    OK                    0 bonds  
+  Stable Money                 OK                  142 bonds  
+  BondsIndia (Digifinn)        OK                   70 bonds  
+  GRIP                         OK                   68 bonds  
+  IDBI Capital                 NO PUBLIC LISTING     0 bonds  No public live-bond list on IDBI Capital's site. (watching https://idbicapital.com/ipo-distribution.html for changes)
+  Phillip Capital              OK                    0 bonds  
+  Wint Wealth                  ERROR                 0 bonds  RuntimeError: Logged in page loaded but no bond data found (site layout may have changed)
+  Liquid Loans                 NO PUBLIC LISTING     0 bonds  LiquiLoans (P2P) has paused new transactions since 16-Aug-2024. (watching https://www.liquiloans.com/ for changes)
+  Golden Pi                    OK                   34 bonds  
+  SMEST                        OK                  184 bonds  
+  IndiaBonds                   OK                  164 bonds  
+  Upstox                       OK                  100 bonds  
+  BondScanner                  OK                  129 bonds  
+  Groww                        OK                   22 bonds  
+  Altifi                       OK                   42 bonds  
+  BondsKart (JM Financial)     OK                   62 bonds  
+  Aspero                       OK                   45 bonds  
+  Equirize                     OK                   53 bonds  
+  PB Money                     OK                   54 bonds  
+  MeraDhan (Bondnest)          OK                   43 bonds  
+  Motilal Oswal                OK                   25 bonds  
+  MyBond                       OK                   24 bonds  
+  Bonds Partners               OK                   33 bonds  
+  Chola Securities             OK                   13 bonds  
+  BondSmart                    OK                   12 bonds  
+  BondVue                      OK                   12 bonds  
+  InCred Money (Biddeasy)      OK                   10 bonds  
+  Allvest                      OK                    4 bonds  
+  EZBond (NSE trades)          ERROR                 0 bonds  HTTPError: 403 Client Error: Forbidden for url: https://ezbond.in/issuers
+  Capri Global                 NO PUBLIC LISTING     0 bonds  Capri Global is a lender/NCD issuer, not a bond platform – also tracked as a watched issuer. (watching https://www.capriloans.in/investors/ for changes)
+  FinStars                     NO PUBLIC LISTING     0 bonds  FinStars Capital is an NCD issuer, not a bond platform – tracked as a watched issuer across all platforms.
+
+Watched issuers:
+  Capri Global         Altifi, Aspero, BondScanner, Bonds Partners, BondsKart (JM Financial), Equirize, GRIP, MyBond, SMEST
+  FinStars             Bonds Partners
+  Finstars Capital     Bonds Partners
+Analysis page: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Analysis_2026-12-22.html
+Analysis workbook: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Bonds_by_Platform_2026-12-22.xlsx
+Missing bonds workbook: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Missing_Bonds_2026-12-22.xlsx
+LEAD WORKBOOK: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Leads.xlsx  (578 bonds, 174 companies, 4022 open leads, 1251 HIGH priority, 0 untapped companies)
+BOND PLATFORMS: 61 on SEBI's lists, 0 change(s) today, 0 active ones not checked yet
+MASTER DB: C:\Users\ERCA\Desktop\NCD bonds\reports\NCD_Master_DB.xlsx  (300 companies, 1882 corporate bonds in total)
+DAILY NEW: C:\Users\ERCA\Desktop\NCD bonds\reports\daily\NCD_Daily_2026-12-22.xlsx  (0 new issuers, 31 new bonds, 7 companies on a new platform, 13 left a platform, 0 new on exchange only)
+===== finished 12/22/2026 15:08:48  exit code 0

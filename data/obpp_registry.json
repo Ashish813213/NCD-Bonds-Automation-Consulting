@@ -1,0 +1,1156 @@
+{
+ "entries": {
+  "bondbazaar securities": {
+   "name": "Bondbazaar Securities Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 15-Mar-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000303236"
+    },
+    "BSE": {
+     "status": "Active since 10-Mar-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000303236"
+    }
+   },
+   "websites": [
+    "bondbazaar.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "fourdegreewater services": {
+   "name": "Fourdegreewater Services Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 16-Aug-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000313632"
+    }
+   },
+   "websites": [
+    "wintwealth.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "goldenpi securities": {
+   "name": "Goldenpi Securities Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 31-Dec-2025",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000310732"
+    },
+    "BSE": {
+     "status": "Active since 19-Apr-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000310732"
+    }
+   },
+   "websites": [
+    "goldenpi.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "grip broking": {
+   "name": "Grip Broking Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 29-Aug-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000312836"
+    }
+   },
+   "websites": [
+    "gripinvest.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "icici securities": {
+   "name": "ICICI Securities Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 21-Apr-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000183631"
+    },
+    "BSE": {
+     "status": "Active since 15-Feb-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000183631"
+    }
+   },
+   "websites": [
+    "icicidirect.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "india bond": {
+   "name": "India Bond Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 25-Apr-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000311637"
+    },
+    "BSE": {
+     "status": "Active since 05-Apr-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000311637"
+    }
+   },
+   "websites": [
+    "indiabonds.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "jiraaf platform": {
+   "name": "Jiraaf Platform Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 12-Dec-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000315538"
+    },
+    "BSE": {
+     "status": "Active since 16-Dec-2025",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000315538"
+    }
+   },
+   "websites": [
+    "jiraaf.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "jm financial services": {
+   "name": "JM Financial Services Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 02-Mar-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000195834"
+    },
+    "BSE": {
+     "status": "Active since 15-Feb-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000195834"
+    }
+   },
+   "websites": [
+    "bondskart.com",
+    "jmfinancialservices.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "launchpad fintech": {
+   "name": "Launchpad Fintech Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 05-Jun-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000296636"
+    },
+    "BSE": {
+     "status": "Active since 15-Feb-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000296636"
+    }
+   },
+   "websites": [
+    "bondsindia.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "motilal oswal financial": {
+   "name": "Motilal Oswal Financial Services Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 16-Oct-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000158836"
+    },
+    "BSE": {
+     "status": "Active since 10-Jan-2024",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000158836"
+    }
+   },
+   "websites": [
+    "bonds.motilaloswal.com",
+    "motilaloswal.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "stable broking": {
+   "name": "Stable Broking Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 20-Mar-2024",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000314637"
+    },
+    "BSE": {
+     "status": "Inactive – Voluntary Closure of Business in OBPP w.e.f 27.11.2025",
+     "active": false,
+     "enabled": true,
+     "reg": "INZ000314637"
+    }
+   },
+   "websites": [
+    "stablebonds.in",
+    "stablemoney.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "trust securities services": {
+   "name": "Trust Securities Services Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 29-Apr-2024",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000158031"
+    },
+    "BSE": {
+     "status": "Active since 10-Mar-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000158031"
+    }
+   },
+   "websites": [
+    "trustgroup.in",
+    "trustsecurities.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "zephyr financial publishers": {
+   "name": "Zephyr Financial Publishers  Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 22-Nov-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000313336"
+    }
+   },
+   "websites": [
+    "inrbonds.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "aspero markets": {
+   "name": "Aspero Markets Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 08-Oct-2024",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000310534"
+    },
+    "BSE": {
+     "status": "Active since 28-Mar-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000310534"
+    }
+   },
+   "websites": [
+    "aspero.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "raise securities": {
+   "name": "Raise Securities Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 02-Aug-2024",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000006031"
+    },
+    "BSE": {
+     "status": "Active since 25-Sep-2024",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000006031"
+    }
+   },
+   "websites": [
+    "dhan.co"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "fingeek digital": {
+   "name": "Fingeek Digital Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 05-Dec-2024",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000318033"
+    }
+   },
+   "websites": [
+    "bondvue.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "oro financial consultants": {
+   "name": "Oro Financial Consultants Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 22-Aug-2024",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000312534"
+    },
+    "BSE": {
+     "status": "Active since 23-Aug-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000312534"
+    }
+   },
+   "websites": [
+    "biddeasy.com",
+    "incredmoney.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "northern arc securities": {
+   "name": "Northern Arc Securities Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 25-Oct-2024",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000318831"
+    },
+    "BSE": {
+     "status": "Active since 30-May-2025",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000318831"
+    }
+   },
+   "websites": [
+    "altifi.ai"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "nj india invest": {
+   "name": "Nj India Invest Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Not enabled yet",
+     "active": false,
+     "enabled": false,
+     "reg": "INZ000213137"
+    },
+    "BSE": {
+     "status": "Active since 10-Jan-2024",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000213137"
+    }
+   },
+   "websites": [
+    "njwealth.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "sustvest broking": {
+   "name": "Sustvest Broking Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 07-Oct-2025",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000320834"
+    }
+   },
+   "websites": [
+    "bondscanner.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "monarch networth capital": {
+   "name": "Monarch Networth Capital Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 02-Apr-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000008037"
+    }
+   },
+   "websites": [
+    "mnclgroup.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "eureka stock share": {
+   "name": "Eureka Stock & Share Broking Services Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 22-Jul-2025",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000169839"
+    }
+   },
+   "websites": [
+    "eurekasec.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "liquibonds india": {
+   "name": "Liquibonds India Pvt Ltd",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 12-Sep-2025",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000327831"
+    }
+   },
+   "websites": [
+    "liquibonds.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "equirize securities": {
+   "name": "Equirize Securities Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 07-Oct-2025",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000323730"
+    },
+    "BSE": {
+     "status": "Active since 06-Jun-2025",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000323730"
+    }
+   },
+   "websites": [
+    "equirize.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "groww invest tech": {
+   "name": "Groww Invest Tech Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 07-Nov-2025",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000301838"
+    },
+    "BSE": {
+     "status": "Active since 09-Jul-2025",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000301838"
+    }
+   },
+   "websites": [
+    "groww.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "sunrise global fintech": {
+   "name": "Sunrise Global Fintech Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 07-Nov-2025",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000329235"
+    }
+   },
+   "websites": [
+    "bondspartners.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "altinvest credit platform": {
+   "name": "Altinvest Credit Platform Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 09-Feb-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000330339"
+    }
+   },
+   "websites": [
+    "altcredit.ai"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "bondnest capital india": {
+   "name": "Bondnest Capital India Securities Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 26-Dec-2025",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000330234"
+    },
+    "BSE": {
+     "status": "Active since 30-Jun-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000330234"
+    }
+   },
+   "websites": [
+    "meradhan.co"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "cholamandalam securities": {
+   "name": "Cholamandalam Securities Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 22-Jan-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000168236"
+    }
+   },
+   "websites": [
+    "cholasecurities.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "rr equity brokers": {
+   "name": "RR Equity Brokers Pvt. Ltd.",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 24-Mar-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000270435"
+    }
+   },
+   "websites": [
+    "mybond.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "allvest securities": {
+   "name": "Allvest Securities Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 08-Jun-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000330839"
+    }
+   },
+   "websites": [
+    "allvest.co"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "dbfs securities": {
+   "name": "DBFS Securities Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 09-Jun-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000178534"
+    }
+   },
+   "websites": [
+    "dbfsindia.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "pb marketing and": {
+   "name": "PB Marketing and Consulting Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 22-Jun-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000333532"
+    }
+   },
+   "websites": [
+    "pbmoney.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "swastika investmart": {
+   "name": "Swastika Investmart Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 09-Sep-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000192732"
+    }
+   },
+   "websites": [
+    "swastika.co.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "pune e stock": {
+   "name": "Pune E Stock Broking Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 23-Jun-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000161438"
+    }
+   },
+   "websites": [
+    "pesb.co.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "wealthyin broking": {
+   "name": "Wealthyin Broking Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 24-Jul-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000308532"
+    }
+   },
+   "websites": [
+    "wealthy.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "zerodha broking": {
+   "name": "Zerodha Broking Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Not enabled yet",
+     "active": false,
+     "enabled": false,
+     "reg": "INZ000031633"
+    }
+   },
+   "websites": [
+    "zerodha.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "angel one": {
+   "name": "Angel One Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 14-Jul-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000161534"
+    },
+    "BSE": {
+     "status": "Active since 16-Jul-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000161534"
+    }
+   },
+   "websites": [
+    "angelone.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "alankit imaginations": {
+   "name": "Alankit Imaginations Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 14-Jul-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000028539"
+    }
+   },
+   "websites": [
+    "alankit.co.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "techwealth capital services": {
+   "name": "Techwealth Capital Services Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 17-Sep-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000312335"
+    },
+    "BSE": {
+     "status": "Active since 23-Aug-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000312335"
+    }
+   },
+   "websites": [
+    "thefixedincome.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "capri global securities": {
+   "name": "Capri Global Securities Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Not enabled yet",
+     "active": false,
+     "enabled": false,
+     "reg": "INZ000335631"
+    }
+   },
+   "websites": [
+    "capribonds.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "prudent corporate advisory": {
+   "name": "Prudent Corporate Advisory Services Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 07-Oct-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000293634"
+    },
+    "BSE": {
+     "status": "Active since 14-May-2024",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000293634"
+    }
+   },
+   "websites": [
+    "fundzbazar.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "upstox securities": {
+   "name": "Upstox Securities Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Enabled 08-Oct-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000315837"
+    },
+    "BSE": {
+     "status": "Active since 25-Sep-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000315837"
+    }
+   },
+   "websites": [
+    "upstox.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "finvasia securities": {
+   "name": "Finvasia Securities Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Not enabled yet",
+     "active": false,
+     "enabled": false,
+     "reg": "INZ000176037"
+    }
+   },
+   "websites": [
+    "shoonya.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "master capital services": {
+   "name": "Master Capital Services Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "NSE": {
+     "status": "Not enabled yet",
+     "active": false,
+     "enabled": false,
+     "reg": "INZ000210539"
+    }
+   },
+   "websites": [
+    "mastertrust.co.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "iifl capital services": {
+   "name": "Iifl Capital Services Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "BSE": {
+     "status": "Active since 26-Jul-2024",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000164132"
+    }
+   },
+   "websites": [
+    "indiainfoline.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "centrum broking": {
+   "name": "Centrum Broking Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "BSE": {
+     "status": "Inactive – Voluntary Closure of Business in OBPP w.e.f 26.10.2026",
+     "active": false,
+     "enabled": true,
+     "reg": "INZ000205331"
+    }
+   },
+   "websites": [
+    "centrumbroking.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "axis securities": {
+   "name": "Axis Securities Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "BSE": {
+     "status": "Active since 05-Mar-2025",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000161633"
+    }
+   },
+   "websites": [
+    "simplehai.axisdirect.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "kunvarji finstock": {
+   "name": "Kunvarji Finstock Pvt.Ltd.",
+   "first_seen": "2026-12-22",
+   "on": {
+    "BSE": {
+     "status": "Active since 27-Jun-2025",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000180436"
+    }
+   },
+   "websites": [
+    "kunvarji.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "sunrise gilts securities": {
+   "name": "Sunrise Gilts & Securities Pvt. Ltd.",
+   "first_seen": "2026-12-22",
+   "on": {
+    "BSE": {
+     "status": "Inactive – Voluntary Closure of Business in OBPP w.e.f 27.11.2025",
+     "active": false,
+     "enabled": true,
+     "reg": "INZ000025734"
+    }
+   },
+   "websites": [
+    "sunrisegilts.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "5paisa capital": {
+   "name": "5Paisa Capital Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "BSE": {
+     "status": "Active since 14-Jun-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000010231"
+    }
+   },
+   "websites": [
+    "5paisa.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "arham share": {
+   "name": "Arham Share Pvt. Ltd.",
+   "first_seen": "2026-12-22",
+   "on": {
+    "BSE": {
+     "status": "Active since 17-Oct-2025",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000175534"
+    }
+   },
+   "websites": [
+    "arhamshare.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "smest capital": {
+   "name": "Smest Capital Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "BSE": {
+     "status": "Active since 20-Sep-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000302039"
+    }
+   },
+   "websites": [
+    "smest.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "indstocks": {
+   "name": "Indstocks Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "BSE": {
+     "status": "Active since 08-Jun-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000305337"
+    }
+   },
+   "websites": [
+    "indmoney.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "neo wealth management": {
+   "name": "Neo Wealth Management Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "BSE": {
+     "status": "Inactive – Voluntary Closure of Business in OBPP w.e.f 18.12.2024",
+     "active": false,
+     "enabled": true,
+     "reg": "INZ000306537"
+    }
+   },
+   "websites": [
+    "neo-wealth.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "sovereign global markets": {
+   "name": "Sovereign Global Markets Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "BSE": {
+     "status": "Active since 12-Jun-2024",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000309234"
+    }
+   },
+   "websites": [
+    "sovereignglobal.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "dimension financial solutions": {
+   "name": "Dimension Financial Solutions Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "BSE": {
+     "status": "Active since 23-Nov-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000313233"
+    }
+   },
+   "websites": [
+    "dimensiongroup.co.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "safegold digidemat": {
+   "name": "Safegold Digidemat Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "BSE": {
+     "status": "Active since 19-Nov-2023",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000314736"
+    }
+   },
+   "websites": [
+    "prosperbonds.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "dexif security broking": {
+   "name": "Dexif Security Broking Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "BSE": {
+     "status": "Active since 11-Dec-2024",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000320338"
+    }
+   },
+   "websites": [
+    "bondbay.in"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "prachay securities": {
+   "name": "Prachay Securities Private Limited",
+   "first_seen": "2026-12-22",
+   "on": {
+    "BSE": {
+     "status": "Active since 07-Mar-2025",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000320338"
+    }
+   },
+   "websites": [
+    "bondsmart.com"
+   ],
+   "last_seen": "2026-12-24"
+  },
+  "arihant capital markets": {
+   "name": "Arihant Capital Markets Ltd.",
+   "first_seen": "2026-12-22",
+   "on": {
+    "BSE": {
+     "status": "Active since 10-Jul-2026",
+     "active": true,
+     "enabled": true,
+     "reg": "INZ000180939"
+    }
+   },
+   "websites": [
+    "arihantcapital.com"
+   ],
+   "last_seen": "2026-12-24"
+  }
+ },
+ "events": [],
+ "checks": {
+  "2026-12-22": {
+   "ok": [
+    "BSE",
+    "NSE"
+   ],
+   "notes": [],
+   "as_of": {
+    "NSE": "30 November 2026",
+    "BSE": ""
+   },
+   "baseline": false
+  },
+  "2026-12-23": {
+   "ok": [
+    "BSE",
+    "NSE"
+   ],
+   "notes": [],
+   "as_of": {
+    "NSE": "30 November 2026",
+    "BSE": ""
+   },
+   "baseline": false
+  },
+  "2026-12-24": {
+   "ok": [
+    "BSE",
+    "NSE"
+   ],
+   "notes": [],
+   "as_of": {
+    "NSE": "30 November 2026",
+    "BSE": ""
+   },
+   "baseline": false
+  }
+ }
+}

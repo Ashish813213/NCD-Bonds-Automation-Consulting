@@ -427,7 +427,10 @@ PCT, DATE = '0.00"%"', "dd-mmm-yyyy"
 
 
 # --------------------------------------------------------------------------- daily workbook
-def write_daily(con, date, status_df=None):
+PW_ALERT = ("NEW platform registered", "Now ENABLED – can start selling bonds")
+
+
+def write_daily(con, date, status_df=None, pw=None):
     from openpyxl import Workbook
     from openpyxl.worksheet.hyperlink import Hyperlink
     v = today_view(con, date)
@@ -442,11 +445,20 @@ def write_daily(con, date, status_df=None):
     iss_exch = [x for x in v["new_iss"] if x["_exch"]]
     co_moves = [m for m in v["moved"] if m["_newco"]]
     co_gone = [m for m in v["removed"] if m["_left"]]
+    pw = pw or {}
+    pw_today = pw.get("events_today", [])
+    pw_new = [e for e in pw_today if e["type"] in PW_ALERT]
+    for e in pw_today:
+        e["Change"], e["Platform (company)"], e["Website"], e["Detail"] = e["type"], e["name"], e["website"], e["detail"]
+        e["In our daily scan?"] = e.get("coverage", "")
+        e["What to do"] = ("A new place to sell bonds – ask Claude to check it and add it to the daily scan"
+                           if e["type"] in PW_ALERT and e.get("coverage") != "Scanned daily" else "For information")
 
     wb = Workbook()
     ws = wb.active
     ws.title = "Today's Analysis"
-    s_iss, s_b, s_mv, s_sc = (wb.create_sheet(n) for n in ("New Issuers", "New Bonds", "Platform Moves", "Scan Status"))
+    s_iss, s_b, s_mv, s_pf, s_sc = (wb.create_sheet(n) for n in ("New Issuers", "New Bonds", "Platform Moves",
+                                                                  "Bond Platforms", "Scan Status"))
     for w in wb.worksheets:
         w.sheet_view.showGridLines = False
 
@@ -485,14 +497,25 @@ def write_daily(con, date, status_df=None):
     ws["B3"] = health
     ws["B3"].font = Font(bold=True, color="C00000" if (probs or not ez) else "375623")
     ws["B3"].alignment = A(wrap_text=True, vertical="top")
-    ws.merge_cells("B3:L3")
+    ws.merge_cells("B3:M3")
     ws.row_dimensions[3].height = 34
+    if pw.get("ok"):
+        asof = (pw.get("as_of") or {}).get("NSE", "")
+        nc = len(pw.get("not_covered", []))
+        ws["B4"] = (f"Bond platforms (SEBI's official NSE + BSE lists{', NSE list dated ' + asof if asof else ''}): "
+                    + (f"{len(pw_today)} change(s) today – see section 6." if pw_today else "no change today.")
+                    + (f"  {nc} registered platforms are not in the daily scan yet – see 'Bond Platforms'." if nc else ""))
+        ws["B4"].font = Font(bold=bool(pw_new), color="7030A0")
+    else:
+        ws["B4"] = "Bond platforms: SEBI's official lists could not be downloaded today – checked again tomorrow."
+        ws["B4"].font = Font(italic=True, color="808080")
 
     tiles = [("NEW ISSUERS", len(iss_plat), "on the platforms – call them", "New Issuers", "C00000"),
              ("NEW BONDS", len(corp_b), "corporate bonds new to the database", "New Bonds", "C55A11"),
              ("NEW PLATFORM", len(co_moves), "companies that joined another platform", "Platform Moves", "2E75B6"),
              ("LEFT A PLATFORM", len(co_gone), "companies gone from a platform", "Platform Moves", "7F7F7F"),
-             ("NEW ON EXCHANGE", len(iss_exch), "companies with listed bonds, no platform", "New Issuers", "548235")]
+             ("NEW ON EXCHANGE", len(iss_exch), "companies with listed bonds, no platform", "New Issuers", "548235"),
+             ("NEW BOND PLATFORM", len(pw_new), "registered / enabled with SEBI today", "Bond Platforms", "7030A0")]
     col = 2
     for label, n, sub, sheet, colr in tiles:
         for rr, (val, fnt) in enumerate([(label, Font(bold=True, color="FFFFFF", size=10)),
@@ -512,6 +535,10 @@ def write_daily(con, date, status_df=None):
     r = 10
     ws.cell(r, 2, "What to do today").font = Font(size=14, bold=True, color=navy)
     todo = []
+    if pw_new:
+        todo.append(f"NEW BOND PLATFORM{'S' if len(pw_new) != 1 else ''}: "
+                    + "; ".join(f"{e['name']} ({e['website'] or 'no website given'}) – {e['type'].lower()}" for e in pw_new)
+                    + ".  A new place to place bonds – ask Claude to add it to the daily scan (section 6).")
     hi = sum(1 for x in iss_plat if x["Fit"] == "HIGH")
     if iss_plat:
         todo.append(f"Call the {len(iss_plat)} NEW issuer{'s' if len(iss_plat) != 1 else ''} "
@@ -593,8 +620,12 @@ def write_daily(con, date, status_df=None):
     r = section(r, "5.  Companies that LEFT a platform today",
                 co_gone, ["Company", "Platform", "Still on (#)", "Bonds", "Still on", "What happened", "What to do"],
                 sheet="Platform Moves", wrap=("Company", "Bonds", "What to do"))
+    if pw_today:
+        r = section(r, "6.  BOND PLATFORMS – changes in SEBI's official list today",
+                    pw_today, ["Platform (company)", "Change", "Website", "In our daily scan?", "Detail", "What to do"],
+                    sheet="Bond Platforms")
     if iss_base:
-        r = section(r, f"6.  From the first scan of {', '.join(v['first_scan'])} (newly added platform)",
+        r = section(r, f"7.  From the first scan of {', '.join(v['first_scan'])} (newly added platform)",
                     iss_base, ["Company", "Fit", "Rating", "Best yield %", "Appeared on", "Missing on (#)", "What to do", "Link"],
                     sheet="New Issuers", wrap=("Company",))
     if govt_b:
@@ -659,6 +690,34 @@ def write_daily(con, date, status_df=None):
     else:
         w.cell(r, 1, "— none —")
 
+    # ---------------- Bond Platforms
+    w = s_pf
+    w["A1"] = f"Bond platforms registered with SEBI (NSE + BSE lists) – {_day(date)}"
+    w["A1"].font = Font(size=14, bold=True, color=navy)
+    w["A2"] = ("Source: sebi.gov.in/online-bond-platform-providers.html.  Every bond platform in India must be on these "
+               "lists, so a new name here = a new place to place bonds.")
+    w["A2"].font = Font(italic=True, color="595959")
+    r = 4
+    w.cell(r, 1, f"Changes today ({len(pw_today)})").font = Font(size=12, bold=True, color=navy)
+    r += 1
+    if pw_today:
+        r = _table(w, r, pw_today, ["Platform (company)", "Change", "Website", "In our daily scan?", "Detail", "What to do"],
+                   [40, 34, 30, 26, 40, 60], st, filt=False)
+    else:
+        w.cell(r, 1, "— no change today —" if pw.get("ok") else "— lists could not be downloaded today —")
+        r += 1
+    r += 2
+    todo_p = [x for x in pw.get("rows", []) if x["Status"] == "Active" and x["In our daily scan?"] != "Scanned daily"]
+    w.cell(r, 1, f"Registered and active, but NOT in the daily scan ({len(todo_p)})").font = Font(size=12, bold=True, color=navy)
+    r += 1
+    if todo_p:
+        _table(w, r, todo_p, ["Platform (company)", "Website", "NSE", "BSE", "In our daily scan?", "Note"],
+               [40, 34, 30, 26, 30, 60], st, filt=False,
+               fills={"In our daily scan?": lambda val, row: F("FFC7CE") if val == "NOT CHECKED YET"
+                      else (F("FFE699") if val == "CAN BE ADDED" else F("EDEDED"))})
+    for col_, wd in zip("ABCDEF", (40, 34, 30, 26, 30, 60)):
+        w.column_dimensions[col_].width = wd
+
     # ---------------- Scan Status
     w = s_sc
     w["A1"] = f"Scan status – {_day(date)}"
@@ -675,12 +734,12 @@ def write_daily(con, date, status_df=None):
 
     DAILY_DIR.mkdir(parents=True, exist_ok=True)
     out = _save(wb, DAILY_DIR / f"NCD_Daily_{date}.xlsx")
-    return out, {"new_issuers": len(iss_plat), "new_exch": len(iss_exch), "new_bonds": len(corp_b),
+    return out, {"new_platforms": len(pw_new), "new_issuers": len(iss_plat), "new_exch": len(iss_exch), "new_bonds": len(corp_b),
                  "moves": len(co_moves), "left": len(co_gone)}
 
 
 # --------------------------------------------------------------------------- master workbook
-def write_master(con, date):
+def write_master(con, date, pw=None):
     from openpyxl import Workbook
     st = _styles()
     Font, F = st["Font"], st["F"]
@@ -751,7 +810,7 @@ def write_master(con, date):
     wb = Workbook()
     ws = wb.active
     ws.title = "Summary"
-    for n in ("Issuers", "Bonds", "Platform Listings", "Run Log"):
+    for n in ("Issuers", "Bonds", "Platform Listings", "Bond Platforms (SEBI)", "Run Log"):
         wb.create_sheet(n)
     for w in wb.worksheets:
         w.sheet_view.showGridLines = False
@@ -771,6 +830,11 @@ def write_master(con, date):
         ("Government securities (not NCDs)", len(brow) - len(corp_b)),
         ("Days in the database", len(runs)),
     ]
+    if pw and pw.get("rows"):
+        act = [x for x in pw["rows"] if x["Status"] == "Active"]
+        facts += [("Bond platforms registered with SEBI (active)", len(act)),
+                  ("…in our daily scan", sum(1 for x in act if x["In our daily scan?"] == "Scanned daily")),
+                  ("…not checked yet", sum(1 for x in act if x["In our daily scan?"] == "NOT CHECKED YET"))]
     for n, (k, val) in enumerate(facts, 4):
         ws.cell(n, 1, k).font = Font(bold=not k.startswith("…"))
         c = ws.cell(n, 2, val)
@@ -781,6 +845,7 @@ def write_master(con, date):
     for t in ("Issuers – one row per company: where it is sold now, where it has ever been, first/last seen.",
               "Bonds – one row per ISIN (or public issue): rating, coupon, yield, maturity, platforms now.",
               "Platform Listings – one row per bond × platform: when it appeared and when it was removed.",
+              "Bond Platforms (SEBI) – every platform on SEBI's official NSE/BSE lists and whether we scan it.",
               "Run Log – one row per day: platforms read, new companies and new bonds that day.",
               "Today's new items and the analysis are in reports\\daily\\NCD_Daily_<date>.xlsx."):
         r += 1
@@ -803,6 +868,26 @@ def write_master(con, date):
            [15, 36, 22, 13, 13, 20, 7], st, pct, link_col="Link",
            fills={"Status": lambda val, row: None if val == "Live" else F("EDEDED")})
     wb["Platform Listings"].freeze_panes = "C2"
+    PWS = wb["Bond Platforms (SEBI)"]
+    if pw and pw.get("rows"):
+        PWS["A1"] = "Bond platforms on SEBI's official lists (NSE + BSE) – checked every day"
+        PWS["A1"].font = Font(size=14, bold=True, color=navy)
+        nr = _table(PWS, 3, [dict(x, **{"In the list since": _to_date(x["In the list since"])}) for x in pw["rows"]],
+                    ["Platform (company)", "Website", "NSE", "BSE", "Status", "In our daily scan?", "Note", "In the list since"],
+                    [40, 34, 26, 30, 14, 28, 50, 12], st, {"In the list since": DATE},
+                    fills={"In our daily scan?": lambda val, row: (F("C6EFCE") if val == "Scanned daily" else F("FFC7CE")
+                           if val == "NOT CHECKED YET" else F("FFE699") if val == "CAN BE ADDED" else F("EDEDED"))})
+        PWS.cell(nr + 2, 1, "Change history").font = Font(size=12, bold=True, color=navy)
+        hist = [{"Date": _to_date(e["date"]), "Platform (company)": e["name"], "Change": e["type"], "Detail": e["detail"]}
+                for e in pw.get("history", [])]
+        if hist:
+            _table(PWS, nr + 3, hist, ["Date", "Platform (company)", "Change", "Detail"], None, st, {"Date": DATE}, filt=False)
+        else:
+            PWS.cell(nr + 3, 1, "No changes yet (the lists were first recorded on "
+                                f"{_day(min(x['In the list since'] for x in pw['rows']))}).")
+        PWS.freeze_panes = "B4"
+    else:
+        PWS["A1"] = "SEBI's lists could not be downloaded in this run."
     _table(wb["Run Log"], 1, [{"Date": _to_date(x["date"]), "Platforms read": x["scanned"],
                                "Not checked": x["not_checked"], "Partial scan": x["partial"], "Rows": x["rows"],
                                "New companies": x["new_issuers"], "New bonds": x["new_bonds"],
@@ -822,10 +907,23 @@ def run(date, df, status_df=None):
         if status_df is not None:
             scanned = {r["platform"] for _, r in status_df.iterrows() if r["status"] == "OK"}
         update(con, date, df, scanned)
-        daily, ds = write_daily(con, date, status_df)
-        master, ms = write_master(con, date)
+        pw = None
+        try:                                            # SEBI's official list of bond platforms
+            import platform_watch
+            pw = platform_watch.check(date)
+        except Exception as e:  # noqa: BLE001
+            print(f"  platform watch failed: {e}")
+        daily, ds = write_daily(con, date, status_df, pw)
+        master, ms = write_master(con, date, pw)
     finally:
         con.close()
+    if pw:
+        for n in pw["notes"]:
+            print(f"  platform watch: {n}")
+        for e in pw["events_today"]:
+            print(f"  ** BOND PLATFORM {e['type']}: {e['name']} ({e['website']}) {e['detail']}")
+        print(f"BOND PLATFORMS: {len(pw['rows'])} on SEBI's lists, {len(pw['events_today'])} change(s) today, "
+              f"{len(pw['not_covered'])} active ones not checked yet")
     print(f"MASTER DB: {master}  ({ms['issuers']} companies, {ms['bonds']} corporate bonds in total)")
     print(f"DAILY NEW: {daily}  ({ds['new_issuers']} new issuers, {ds['new_bonds']} new bonds, "
           f"{ds['moves']} companies on a new platform, {ds['left']} left a platform, "

@@ -1,28 +1,19 @@
 NCD platform scan – 2026-12-22
 ========================================
-Platforms scanned OK: 13/19   |   active bonds: 973   |   distinct issuers: 183
+Platforms scanned OK: 26/32   |   active bonds: 1363   |   distinct issuers: 194
 
 NEW ISSUERS (never seen before): 0
 
-Existing issuers newly listed on another platform: 0
+Existing issuers newly listed on another platform: 1
+  * Paisalo Digital Limited  —  Newly listed on Altifi
 
-Issuers that dropped off a platform: 11
-  * Government of Gujarat  —  gone from Stable Money
-  * GOVERNMENT OF MAHARASHTRA  —  gone from Stable Money
-  * B.N. Agritech Limited  —  gone from BondsIndia (Digifinn)
-  * Godrej Housing Finance Limited  —  gone from Upstox
-  * LAXMI INDIA FINANCE LIMITED  —  gone from BondScanner
-  * Monedo Financial Services Private Limited  —  gone from BondsIndia (Digifinn)
-  * Pace Digitek Limited  —  gone from Stable Money
-  * Chain-N-Chains Jewels Limited  —  gone from Stable Money
-  * MAS Financial Services Limited  —  gone from BondScanner
-  * Pahal Financial Services Private Limited  —  gone from BondsIndia (Digifinn)
-  * Midland Microfin Limited  —  gone from GRIP
+Issuers that dropped off a platform: 1
+  * SHRI RAM FINANCE CORPORATION PRIVATE LIMITED  —  gone from Stable Money
 
 Platform status:
   Jiraaf                       OK                   18 bonds  
   Tippsons (TheFixedIncome)    OK                    0 bonds  
-  Stable Money                 OK                  141 bonds  
+  Stable Money                 OK                  142 bonds  
   BondsIndia (Digifinn)        OK                   70 bonds  
   GRIP                         OK                   68 bonds  
   IDBI Capital                 NO PUBLIC LISTING     0 bonds  No public live-bond list on IDBI Capital's site. (watching https://idbicapital.com/ipo-distribution.html for changes)
@@ -31,16 +22,29 @@ Platform status:
   Liquid Loans                 NO PUBLIC LISTING     0 bonds  LiquiLoans (P2P) has paused new transactions since 16-Aug-2024. (watching https://www.liquiloans.com/ for changes)
   Golden Pi                    OK                   34 bonds  
   SMEST                        OK                  184 bonds  
-  IndiaBonds                   OK                  166 bonds  
+  IndiaBonds                   OK                  164 bonds  
   Upstox                       OK                  100 bonds  
   BondScanner                  OK                  129 bonds  
   Groww                        OK                   22 bonds  
-  Altifi                       OK                   41 bonds  
+  Altifi                       OK                   42 bonds  
+  BondsKart (JM Financial)     OK                   62 bonds  
+  Aspero                       OK                   45 bonds  
+  Equirize                     OK                   53 bonds  
+  PB Money                     OK                   54 bonds  
+  MeraDhan (Bondnest)          OK                   43 bonds  
+  Motilal Oswal                OK                   25 bonds  
+  MyBond                       OK                   24 bonds  
+  Bonds Partners               OK                   33 bonds  
+  Chola Securities             OK                   13 bonds  
+  BondSmart                    OK                   12 bonds  
+  BondVue                      OK                   12 bonds  
+  InCred Money (Biddeasy)      OK                   10 bonds  
+  Allvest                      OK                    4 bonds  
   EZBond (NSE trades)          ERROR                 0 bonds  HTTPError: 403 Client Error: Forbidden for url: https://ezbond.in/issuers
   Capri Global                 NO PUBLIC LISTING     0 bonds  Capri Global is a lender/NCD issuer, not a bond platform – also tracked as a watched issuer. (watching https://www.capriloans.in/investors/ for changes)
   FinStars                     NO PUBLIC LISTING     0 bonds  FinStars Capital is an NCD issuer, not a bond platform – tracked as a watched issuer across all platforms.
 
 Watched issuers:
-  Capri Global         Altifi, BondScanner, GRIP, SMEST
-  FinStars             not listed anywhere today
-  Finstars Capital     not listed anywhere today
+  Capri Global         Altifi, Aspero, BondScanner, Bonds Partners, BondsKart (JM Financial), Equirize, GRIP, MyBond, SMEST
+  FinStars             Bonds Partners
+  Finstars Capital     Bonds Partners

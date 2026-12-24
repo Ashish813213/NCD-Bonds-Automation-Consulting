@@ -304,41 +304,38 @@ def _issuer_from_security_name(name):
 
 
 def tipsons():
-    """Tipsons Group's bond platform is TheFixedIncome.com"""
-    s = requests.Session()
-    s.headers.update({"User-Agent": UA, "X-Requested-With": "XMLHttpRequest"})
-    s.get("https://www.thefixedincome.com/products", timeout=TIMEOUT)
+    """Tipsons Group's bond platform TheFixedIncome.com (rebuilt as 'Techwealth' in Dec-2026). Its /bonds page
+    loads the full list (~120 bonds, one page) through a Next.js server call that only runs inside a browser,
+    so it is read in a hidden browser; the reply holds a plain JSON line with every bond."""
+    texts = _browser_json("https://www.thefixedincome.com/bonds", "thefixedincome.com/bonds", scrolls=4, wait=8000, raw=True,
+                          until=lambda t: '"isin"' in t and '"success"' in t)
     out, seen = [], set()
-    for page in range(1, 60):
-        r = s.get("https://www.thefixedincome.com/productlistajax", timeout=TIMEOUT,
-                  params={"list_type": "grad", "product_type": 0, "page": page, "search": "", "yieldSort": "",
-                          "url_filter": "", "maturityYearmax": 50})
-        soup = BeautifulSoup(r.text, "html.parser")
-        cards = soup.select("a.bond-select-item[data-isin]")
-        new = 0
-        for a in cards:
-            isin = a.get("data-isin")
-            if isin in seen:
+    for t in texts:
+        for line in t.split("\n"):
+            _, _, v = line.partition(":")
+            if not v.startswith('{"success"'):
                 continue
-            seen.add(isin)
-            new += 1
-            box = a.find_parent(class_="offer-grad-box") or a.parent
-            text = box.get_text(" ", strip=True) if box else ""
-            rating = None
-            m = re.search(r"([A-Za-z() ]+)-\s*((?:AAA|AA|A|BBB|BB|B|C|D)[+-]?(?:\s*\(CE\))?)\b", text)
-            if m:
-                rating = f"{m.group(1).strip()} {m.group(2)}"
-            ym = re.search(r"Yield[^0-9]{0,40}([\d.]+)\s*%", text, re.I)
-            out.append(row(html.unescape(a.get("data-brand") or ""), isin, html.unescape(a.get("data-name") or ""),
-                           kind=a.get("data-category") or "Bond", rating=rating,
-                           yld=ym.group(1) if ym else None, url=a.get("href")))
-        if not cards or new == 0:
-            break
-    # Public NCD issues
-    r = s.get("https://www.thefixedincome.com/bond-ipo", timeout=TIMEOUT)
-    for href in sorted(set(re.findall(r'https://www\.thefixedincome\.com/product/IPO-details/[^"\']+', r.text))):
-        slug = href.rstrip("/").split("/")[-1]
-        out.append(row(slug.replace("-", " ").title(), None, "Public issue", kind="Public Issue (NCD IPO)", url=href))
+            try:
+                lst = ((json.loads(v).get("data") or {}).get("data")) or []
+            except ValueError:
+                continue
+            for o in lst:
+                if not isinstance(o, dict) or not isinstance(o.get("product"), dict):
+                    continue
+                p = o["product"]
+                isin = p.get("isin")
+                if not isin or isin in seen:
+                    continue
+                seen.add(isin)
+                rt = " / ".join(f"{(r.get('agency') or {}).get('agency_name', '')} {r.get('rating', '')}".strip()
+                                for r in (p.get("product_rating") or [])[:2])
+                out.append(row(p.get("issuer_name") or o.get("offer_title"), isin, p.get("security_name"),
+                               kind="Bond", rating=rt or None, yld=o.get("yield"), coupon=p.get("coupon_rate"),
+                               maturity=(p.get("maturity_date") or "").replace("/", "-") or None, tenure=o.get("tenure"),
+                               min_inv=o.get("min_investment_amount"),
+                               url="https://www.thefixedincome.com/bonds"))
+    if not out:
+        raise RuntimeError("TheFixedIncome page loaded but no bond list found (site may have changed)")
     return out
 
 
@@ -387,11 +384,32 @@ def wint_wealth():
             page.wait_for_timeout(700)
         body = page.inner_text("body")
         ctx.close()
-    if "Get OTP" in body and not payloads:
-        raise NeedsLogin("Wint session expired – run:  python ncd_tracker.py --login wint")
-    out = rows_from_any_json(payloads, "https://www.wintwealth.com/bonds/listing/")
+    if "Get OTP" in body or "Login/Signup" in body:
+        raise NeedsLogin("Wint login has expired (page shows 'Get OTP') – run:  python ncd_tracker.py --login wint")
+    # products/all returns {"CURRENT": [...], "COMPLETED": [...sold out], "FULLY_REPAID": [...]}: keep only CURRENT (live)
+    out, seen = [], set()
+    for pl in payloads:
+        if not isinstance(pl, dict):
+            continue
+        data = pl.get("data") if isinstance(pl.get("data"), dict) else pl
+        for b in (data.get("CURRENT") or []) if isinstance(data, dict) else []:
+            if not isinstance(b, dict) or not b.get("isin") or b["isin"] in seen:
+                continue
+            seen.add(b["isin"])
+            ent = b.get("entity") if isinstance(b.get("entity"), dict) else {}
+            issuer = (next((ent[k] for k in ("legalName", "entityLegalName", "name", "entityName") if ent.get(k)), None)
+                      or b.get("entityDisplayName") or b.get("productName"))
+            if b.get("productType") == "GOVERNMENT_BOND_ZERO_COUPON" or str(issuer).upper() == "GOVERNMENT_SECURITY":
+                issuer = b.get("productName") or "Government security"
+            rating = " ".join(filter(None, [b.get("bondRatingAgency"), b.get("bondRating")]))
+            out.append(row(issuer, b["isin"], b.get("productName"), kind=(b.get("productType") or "Bond").replace("_", " ").title(),
+                           rating=rating or None, yld=b.get("targetXirr") or b.get("reportedXirr"), coupon=b.get("couponRate"),
+                           maturity=(b.get("maturityDate") or "")[:10] or None, tenure=b.get("maturityPeriod"),
+                           payout=b.get("interestRepayment"),
+                           url="https://www.wintwealth.com/bonds/listing/",
+                           extra=f"{b.get('percentSubscribed')}% sold" if b.get("percentSubscribed") is not None else None))
     if not out:
-        raise RuntimeError("Logged in page loaded but no bond data found (site layout may have changed)")
+        raise RuntimeError("Logged in page loaded but no live-bond list found (site layout may have changed)")
     return out
 
 
@@ -567,50 +585,458 @@ def altifi():
     return out
 
 
-def ezbond():
-    """EZBond: an NSE/BSE trade-data site (NOT a selling platform – it says so itself).
-    Its public 'Issuers A-Z' page links every company with listed bonds; each company page has a
-    plain table: Issue | ISIN | Coupon | Rating | Latest yield | Maturity."""
-    from concurrent.futures import ThreadPoolExecutor
-    idx = BeautifulSoup(get("https://ezbond.in/issuers", headers={"Accept": "text/html"}).text, "html.parser")
-    slugs = sorted({a["href"].split("/issuer/")[1] for a in idx.select("a[href^='/issuer/']")})
-    if not slugs:
-        raise RuntimeError("EZBond issuer list is empty (layout may have changed)")
+EZ_CACHE = DATA / "ezbond_cache.json"
+EZ_HDR = {"Accept": "text/html", "User-Agent": "NCD-tracker/1.0 (python-requests)"}  # it refuses scripts posing as Chrome
 
-    def one(slug):
-        url = f"https://ezbond.in/issuer/{slug}"
-        try:
-            soup = BeautifulSoup(get(url, headers={"Accept": "text/html"}).text, "html.parser")
-        except Exception:  # noqa: BLE001
-            return slug, None
-        h1 = soup.find("h1")
-        issuer = re.sub(r"\s+Bonds\s*&\s*NCDs\s*$", "", h1.get_text(" ", strip=True)) if h1 else slug.replace("-", " ")
-        rows = []
-        for tr in soup.select("tr"):
-            cells = [c.get_text(" ", strip=True) for c in tr.find_all("td")]
-            isin = next((c for c in cells if ISIN_RE.match(c)), None)
-            if not isin or len(cells) < 6:
+
+def _ez_issuer_page(slug):
+    """One EZBond company page -> list of row() dicts. Returns ('wait', seconds) when EZBond asks us to slow down."""
+    r = _session.get(f"https://ezbond.in/issuer/{slug}", headers=EZ_HDR, timeout=TIMEOUT)
+    if r.status_code == 429:
+        return "wait", int(fnum(r.headers.get("retry-after")) or 60)
+    if r.status_code == 404:
+        return "gone", None
+    r.raise_for_status()
+    soup = BeautifulSoup(r.text, "html.parser")
+    h1 = soup.find("h1")
+    issuer = re.sub(r"\s+Bonds\s*&\s*NCDs\s*$", "", h1.get_text(" ", strip=True)) if h1 else slug.replace("-", " ").title()
+    rows = []
+    for tr in soup.select("tr"):
+        cells = [c.get_text(" ", strip=True) for c in tr.find_all("td")]
+        isin = next((c for c in cells if ISIN_RE.match(c)), None)
+        if not isin or len(cells) < 6:
+            continue
+        i = cells.index(isin)
+        rest = cells[i + 1:] + [None] * 4
+        rating = re.search(r"(?<![A-Z])(AAA|AA|A|BBB|BB|B|C|D)([+-])?(?![A-Z])",
+                           re.sub(r"PP-MLD|MLD", " ", rest[1] or ""))
+        rows.append(row(issuer, isin, cells[i - 1] if i else None, kind="Listed bond (trade data)",
+                        rating=(rating.group(1) + (rating.group(2) or "")) if rating else rest[1], yld=rest[2],
+                        coupon=rest[0], maturity=rest[3], url=f"https://ezbond.in/bond/{slug}-{isin}"))
+    return "ok", rows
+
+
+def ezbond(budget=300):
+    """EZBond: an NSE/BSE trade-data site (NOT a selling platform – it says so itself). Reference source only.
+    * The full bond list (company + ISIN, ~1,700 bonds) comes from its sitemap: ONE request, always complete.
+    * Rating / yield / coupon / maturity come from the company pages. EZBond allows only ~5 pages a minute,
+      so those details are kept in data/ezbond_cache.json and only changed or missing companies are re-read,
+      at EZBond's pace, for at most `budget` seconds a run. The rest are picked up on the next runs."""
+    sm = _session.get("https://ezbond.in/sitemap.xml", headers=EZ_HDR, timeout=TIMEOUT)
+    sm.raise_for_status()
+    bonds = dict((isin, slug) for slug, isin in
+                 re.findall(r"<loc>https://ezbond\.in/bond/([a-z0-9-]+?)-(IN[A-Z0-9]{10})</loc>", sm.text))
+    lastmod = dict(re.findall(r"<loc>https://ezbond\.in/issuer/([a-z0-9-]+)</loc>\s*<lastmod>([^<]+)</lastmod>", sm.text))
+    if not bonds:
+        raise RuntimeError("EZBond sitemap has no bond links (layout may have changed)")
+
+    cache = json.loads(EZ_CACHE.read_text(encoding="utf-8")) if EZ_CACHE.exists() else {}
+    cbonds, cfetched = cache.setdefault("bonds", {}), cache.setdefault("fetched", {})
+    if not cbonds:            # first time: start from the EZBond rows saved in earlier daily snapshots
+        for f in sorted(SNAP.glob("*.csv")):
+            try:
+                d = pd.read_csv(f, dtype={"isin": str})
+            except Exception:  # noqa: BLE001
                 continue
-            i = cells.index(isin)
-            rest = cells[i + 1:] + [None] * 4
-            rating = re.search(r"(?<![A-Z])(AAA|AA|A|BBB|BB|B|C|D)([+-])?(?![A-Z])",
-                               re.sub(r"PP-MLD|MLD", " ", rest[1] or ""))
-            rows.append(row(issuer, isin, cells[i - 1] if i else None, kind="Listed bond (trade data)",
-                            rating=(rating.group(1) + (rating.group(2) or "")) if rating else rest[1], yld=rest[2], coupon=rest[0],
-                            maturity=rest[3], url=f"https://ezbond.in/bond/{slug}-{isin}"))
-        return slug, rows
+            d = d[d["platform"].astype(str).str.startswith("EZBond")]
+            for rec in d.to_dict("records"):
+                rec = {k: (None if isinstance(v, float) and pd.isna(v) else v) for k, v in rec.items()}
+                if rec.get("isin"):
+                    cbonds[rec["isin"]] = {k: rec.get(k) for k in row("x").keys()} | {"notes": None}
+                    m = re.search(r"/bond/([a-z0-9-]+?)-IN[A-Z0-9]{10}", str(rec.get("url") or ""))
+                    if m:
+                        cfetched[m.group(1)] = f.stem
 
-    out, failed = [], []
-    with ThreadPoolExecutor(max_workers=4) as ex:
-        for slug, rows in ex.map(one, slugs):
-            if rows is None:
-                failed.append(slug)
-            else:
-                out.extend(rows)
+    slugs = sorted(set(bonds.values()) | set(lastmod))
+    missing = {s for i, s in bonds.items() if i not in cbonds}
+    def priority(s):          # 0 = has bonds we know nothing about, 1 = page changed since we read it, 2 = oldest read
+        if s in missing:
+            return (0, "")
+        if lastmod.get(s, "")[:10] > cfetched.get(s, ""):
+            return (1, cfetched.get(s, ""))
+        return (2, cfetched.get(s, ""))
+    todo = sorted(slugs, key=priority)
+    todo = [s for s in todo if priority(s)[0] < 2] + [s for s in todo if priority(s)[0] == 2 and
+            cfetched.get(s, "") < (dt.date.today() - dt.timedelta(days=14)).isoformat()]
+
+    end, read, today = time.time() + budget, 0, dt.date.today().isoformat()
+    queue = list(todo)
+    while queue and time.time() < end:
+        slug = queue[0]
+        try:
+            status, val = _ez_issuer_page(slug)
+        except Exception:  # noqa: BLE001
+            queue.pop(0)
+            continue
+        if status == "wait":
+            if time.time() + min(val, 65) >= end:
+                break
+            time.sleep(min(val, 65) + 1)
+            continue
+        queue.pop(0)
+        read += 1
+        cfetched[slug] = today
+        for r in (val or []):
+            cbonds[r["isin"]] = r
+            bonds.setdefault(r["isin"], slug)
+        time.sleep(1)
+    EZ_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
+
+    out, bare = [], 0
+    for isin, slug in sorted(bonds.items()):
+        r = cbonds.get(isin)
+        if r:
+            out.append(dict(r, url=f"https://ezbond.in/bond/{slug}-{isin}", notes=None))
+        else:
+            bare += 1
+            out.append(row(slug.replace("-", " ").title(), isin, kind="Listed bond (trade data)",
+                           url=f"https://ezbond.in/bond/{slug}-{isin}"))
+    note = f"{len(bonds)} bonds from sitemap; {read} company pages refreshed"
+    if queue:
+        note += f"; {len(queue)} left for the next runs (EZBond allows ~5 pages a minute)"
+    if bare:
+        note += f"; {bare} bonds without rating/yield yet"
+    out[0]["notes"] = note
+    return out
+
+
+# --------------------------------------------------------------------------- #
+# Platforms added 22-Dec-2026 (from SEBI's official list of registered bond platforms)
+# --------------------------------------------------------------------------- #
+def _browser_json(url, match, scrolls=12, wait=6000, js=None, raw=False, until=None):
+    """Open the page in a hidden browser (as a visitor would) and return the JSON the page itself loads
+    from addresses containing `match`. Used for sites whose bond list only appears inside a browser."""
+    from playwright.sync_api import sync_playwright
+    got = []
+    with sync_playwright() as p:
+        b = p.chromium.launch(headless=True)
+        pg = b.new_page(user_agent=UA, viewport={"width": 1400, "height": 900})
+
+        def on(r):
+            if match in r.url:
+                try:
+                    got.append(r.text() if raw else r.json())
+                except Exception:  # noqa: BLE001
+                    pass
+        pg.on("response", on)
+        pg.goto(url, wait_until="domcontentloaded", timeout=90000)
+        pg.wait_for_timeout(wait)
+        if js:
+            try:
+                pg.evaluate(js)
+                pg.wait_for_timeout(4000)
+            except Exception:  # noqa: BLE001
+                pass
+        for _ in range(scrolls):
+            pg.mouse.wheel(0, 5000)
+            pg.wait_for_timeout(900)
+        if until:                       # keep waiting (up to ~30 s) for the reply that carries the bond list
+            for _ in range(30):
+                if any(until(g) for g in got):
+                    break
+                pg.wait_for_timeout(1000)
+        b.close()
+    if not got:
+        raise RuntimeError("page loaded but its bond list did not arrive (site may have changed)")
+    return got
+
+
+def _next_data(html_text):
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html_text, re.S)
+    return json.loads(m.group(1)) if m else {}
+
+
+def _rating_txt(cr):
+    if isinstance(cr, list) and cr:
+        cr = cr[0]
+    if isinstance(cr, dict):
+        return " ".join(filter(None, [cr.get("agency_display_name") or cr.get("agency"), cr.get("rating")])).strip()
+    return cr
+
+
+def bondskart():
+    """BondsKart (JM Financial): the sitemap lists every live bond page; each page carries the details."""
+    from concurrent.futures import ThreadPoolExecutor
+    sm = get("https://bondskart.com/sitemap.xml", headers={"Accept": "application/xml"}).text
+    urls = [u for u in re.findall(r"<loc>\s*([^<]+?)\s*</loc>", sm) if "/bonds/" in u or "/issue/" in u]
+
+    def one(u):
+        slug = u.rstrip("/").split("/")[-1]
+        isin = slug.rsplit("_", 1)[-1] if "_" in slug else None
+        isin = isin if isin and ISIN_RE.match(isin.upper()) else None
+        guess = re.sub(r"[-_]", " ", re.sub(r"^.*?-by-", "", slug.rsplit("_", 1)[0])).title()
+        try:
+            sd = (_next_data(get(u, headers={"Accept": "text/html"}).text).get("props", {})
+                  .get("pageProps", {}).get("securityData") or {})
+        except Exception:  # noqa: BLE001
+            sd = {}
+        iss = sd.get("issuer")
+        issuer = (iss.get("name") if isinstance(iss, dict) else iss) or guess
+        cpn = next((v for k, v in sd.items() if "coupon" in k.lower() and isinstance(v, (int, float))), None)
+        ytm = sd.get("ytm")
+        return row(issuer, isin, sd.get("name") or slug,
+                   kind="Public Issue (NCD IPO)" if "/issue/" in u else (sd.get("assetClass") or "Bond"),
+                   rating=_rating_txt(sd.get("creditRatings")), yld=ytm * 100 if isinstance(ytm, (int, float)) and ytm < 1 else ytm,
+                   coupon=cpn * 100 if isinstance(cpn, (int, float)) and cpn < 1 else cpn, maturity=sd.get("maturityDate"),
+                   min_inv=sd.get("minimumInvestment"), payout=sd.get("paymentFrequencyPeriod"), url=u)
+    with ThreadPoolExecutor(4) as ex:
+        return list(ex.map(one, urls))
+
+
+def _nuxt(html_text):
+    """Decode Nuxt 3's __NUXT_DATA__ (a flat list where values point to other indexes)."""
+    m = re.search(r'<script[^>]*id="__NUXT_DATA__"[^>]*>(.*?)</script>', html_text, re.S)
+    if not m:
+        return {}
+    data, memo = json.loads(m.group(1)), {}
+    wrappers = ("Reactive", "ShallowReactive", "Ref", "ShallowRef", "EmptyRef", "Set", "Map", "Date", "Object")
+
+    def res(i):
+        if i in memo:
+            return memo[i]
+        x = data[i]
+        if isinstance(x, list):
+            if x and isinstance(x[0], str) and x[0] in wrappers and len(x) <= 2:
+                memo[i] = res(x[1]) if len(x) > 1 and isinstance(x[1], int) else None
+                return memo[i]
+            out = []
+            memo[i] = out
+            out.extend(res(j) if isinstance(j, int) else j for j in x)
+            return out
+        if isinstance(x, dict):
+            out = {}
+            memo[i] = out
+            for k, v in x.items():
+                out[k] = res(v) if isinstance(v, int) else v
+            return out
+        return x
+    return res(0)
+
+
+def equirize():
+    root = _nuxt(get("https://www.equirize.com/products/explore", headers={"Accept": "text/html"}).text)
+    lst = ((root.get("data") or {}).get("bonds-listings") or {}).get("listings") or []
+    if not lst:
+        raise RuntimeError("bond list not found on the explore page (site may have changed)")
+    out = []
+    for L in lst:
+        ins = L.get("instrument") or {}
+        isin = ins.get("isin")
+        out.append(row(ins.get("issuerName") or ins.get("name"), isin, ins.get("name"), kind=ins.get("category") or "Bond",
+                       rating=ins.get("creditRating"), yld=L.get("listedYield"), maturity=ins.get("maturityDate"),
+                       min_inv=L.get("minInvestment"), payout=ins.get("couponFrequency"),
+                       url=f"https://www.equirize.com/products/bonds/{isin}-{_slug(ins.get('issuerName') or '')}"))
+    return out
+
+
+def incred_money():
+    """InCred Money / Biddeasy (Oro Financial): public bond feed; only 'live' deals are taken."""
+    d = get("https://api.biddeasy.com/orobonds/bonds/?payload1=",
+            headers={"Origin": "https://www.biddeasy.com", "Referer": "https://www.biddeasy.com/"}).json().get("data") or []
+    out = []
+    for b in d:
+        if str(b.get("category")).lower() != "live" or b.get("isActive") is False:
+            continue
+        kind = {"ipo": "Public Issue (NCD IPO)", "mld": "MLD"}.get(str(b.get("productType")).lower(), "Bond")
+        out.append(row(b.get("issuer"), b.get("ISIN"), b.get("displayName") or b.get("productName"), kind=kind,
+                       rating=b.get("rating"), yld=b.get("baseXirr"), coupon=b.get("couponRate"),
+                       maturity=b.get("maturityDate"), min_inv=b.get("minAmt"), payout=b.get("couponType"),
+                       url="https://www.incredmoney.com/"))
+    return out
+
+
+def bondvue():
+    r = get("https://bondvue.com/bondvue_api/api/bond_universe.php", headers={"Referer": "https://bondvue.com/"})
+    d = json.loads(r.content.decode("utf-8-sig")).get("result") or []
+    pick = lambda b, rx: next((v for k, v in b.items() if re.search(rx, k, re.I) and v not in (None, "")), None)  # noqa: E731
+    return [row(b.get("issuer"), b.get("isin"), b.get("plan"), kind="Bond", rating=pick(b, r"rating"),
+                yld=pick(b, r"yield|ytm|xirr"), coupon=pick(b, r"coupon"), maturity=b.get("redemption_date"),
+                min_inv=b.get("face_value"), url="https://bondvue.com/explore_new_ind") for b in d]
+
+
+def allvest():
+    d = post("https://bonds-api.allvest.co/api/v1/bonds/getAllBondsUser", json={},
+             headers={"Origin": "https://www.allvest.co", "Referer": "https://www.allvest.co/"}).json()
+    lst = (d.get("data") or {}).get("data") or []
+    pick = lambda b, rx: next((v for k, v in b.items() if re.search(rx, k, re.I) and v not in (None, "")), None)  # noqa: E731
+    return [row(b.get("name"), b.get("isin"), b.get("bond_short_name"), kind="Bond", rating=pick(b, r"rating"),
+                yld=pick(b, r"yield|ytm|xirr"), coupon=pick(b, r"coupon"), maturity=b.get("maturity_date"),
+                payout=b.get("ip_frequency"), url=f"https://www.allvest.co/new-bond-details/{b.get('isin')}") for b in lst]
+
+
+def bondbazaar():
+    """Bondbazaar: live offers need a login, but its home page carries a public 'Available Bonds' list
+    (PSU, NBFC, tax-free and G-Sec bonds with ISIN, yield, coupon, minimum investment and tenure).
+    Gold bonds (SGB) and bond ETFs are skipped."""
+    soup = BeautifulSoup(get("https://www.bondbazaar.com/", headers={"Accept": "text/html"}).text, "html.parser")
+    out = []
+    for art in soup.find_all("article"):
+        txt = " ".join(art.get_text(" ", strip=True).split())
+        m = re.search(r"ISIN:\s*(IN[A-Z0-9]{10})", txt)
+        h3 = art.find_previous("h3")
+        cat = re.sub(r"\s*Available Bonds\s*$", "", h3.get_text(" ", strip=True)) if h3 else ""
+        if not m or m.group(1).startswith("INF") or cat.upper().startswith("SGB"):
+            continue
+        h4 = art.find("h4")
+        name = h4.get_text(" ", strip=True) if h4 else ""
+        f = lambda lbl: (re.search(lbl + r":\s*([^.]+(?:\.\d+)?)\.", txt) or [None, None])[1]  # noqa: E731
+        mi = f("Minimum investment")
+        out.append(row(name, m.group(1), name, kind=cat or "Bond", yld=f("Yield"), coupon=f("Coupon rate"),
+                       tenure=f("Tenure"), payout=f("Interest payment"),
+                       min_inv=re.sub(r",(\d\d)$", r".\1", mi).replace(",", "") if mi and mi != "NA" else None,
+                       url="https://www.bondbazaar.com/"))
     if not out:
-        raise RuntimeError("No bonds read from EZBond issuer pages (layout may have changed)")
-    if failed:
-        out[0]["notes"] = f"{len(failed)} of {len(slugs)} EZBond issuer pages could not be read"
+        raise RuntimeError("No bonds found in Bondbazaar's home-page list (layout may have changed)")
+    return out
+
+
+def bondsmart():
+    out, page = [], 1
+    while page <= 20:
+        d = get("https://api.bondsmart.com/v1/api/opportunities", params={"page": page, "perPage": 50, "search": ""},
+                headers={"Origin": "https://www.bondsmart.com", "Referer": "https://www.bondsmart.com/"}).json().get("data") or {}
+        for b in d.get("bonds") or []:
+            out.append(row(b.get("issuerName") or b.get("name"), b.get("isin"), b.get("name"),
+                           kind=(b.get("issueType") or "Bond").strip(), rating=" ".join(filter(None, [b.get("ratingAgency"), b.get("rating")])),
+                           yld=b.get("yieldToMaturity"), coupon=b.get("coupenRate"),
+                           maturity=(b.get("dateOfMaturity") or "")[:10] or None, min_inv=b.get("minInvestment"),
+                           payout=b.get("coupenFrequency"), url="https://www.bondsmart.com/"))
+        pg = d.get("pagination") or {}
+        if page >= (pg.get("totalPages") or 1):
+            break
+        page += 1
+    return out
+
+
+def meradhan():
+    """MeraDhan (Bondnest): /bonds/page/N, 9 bonds per page; data sits in the page's embedded payload."""
+    out, seen, page, pages = [], set(), 1, 1
+    while page <= min(pages, 30):
+        t = get(f"https://www.meradhan.co/bonds{'' if page == 1 else f'/page/{page}'}", headers={"Accept": "text/html"}).text
+        t = t.replace('\\"', '"')
+        m = re.search(r'"meta":\{"total":(\d+),"page":\d+,"limit":\d+,"totalPages":(\d+)', t)
+        if m:
+            pages = int(m.group(2))
+        for blk in re.split(r'\{"id":\d+,"isin":', t)[1:]:
+            isin = blk[1:13]
+            if not ISIN_RE.match(isin) or isin in seen:
+                continue
+            g = lambda k: (re.search(rf'"{k}":"([^"]*)"', blk[:6000]) or [None, None])[1]  # noqa: E731
+            name = g("bondName")
+            if not name:
+                continue
+            seen.add(isin)
+            cpn = re.search(r'"couponRate":"?([\d.]+)', blk[:6000])
+            out.append(row(name, isin, g("instrumentName"), kind=g("bondType") or "Bond",
+                           rating=g("creditRating") or g("rating"), coupon=cpn.group(1) if cpn else None,
+                           maturity=(g("maturityDate") or "")[:10] or None,
+                           url=f"https://www.meradhan.co/bonds/detail/{isin}"))
+        page += 1
+    return out
+
+
+def mybond():
+    s = BeautifulSoup(get("https://www.mybond.in/", headers={"Accept": "text/html"}).text, "html.parser")
+    out = []
+    for card in s.select(".investment-card"):
+        img = card.select_one("img[src*='/logo/']")
+        isin = re.search(r"/logo/(IN[A-Z0-9]{10})", img["src"]).group(1) if img else None
+        name = card.select_one(".company-name")
+        txt = card.get_text("|", strip=True)
+        parts = txt.split("|")
+        rating = next((p for p in parts if re.fullmatch(r"(AAA|AA|A|BBB|BB|B|C|D)[+-]?", p)), None)
+        y = re.search(r"\|([\d.]+)\|%\|Yield", txt)
+        c = re.search(r"Interest Rate\|([\d.]+)%", txt)
+        a = card.find_parent("a")
+        out.append(row(name.get_text(strip=True) if name else "", isin, None, kind="Bond", rating=rating,
+                       yld=y.group(1) if y else None, coupon=c.group(1) if c else None,
+                       url="https://www.mybond.in/" + a["href"].lstrip("/") if a and a.get("href") else "https://www.mybond.in/"))
+    return out
+
+
+def chola():
+    """Chola Securities: the /bonds marketplace links each bond's detail page, which states the ISIN."""
+    s = BeautifulSoup(get("https://www.cholasecurities.com/bonds", headers={"Accept": "text/html"}).text, "html.parser")
+    links = sorted({a["href"] for a in s.find_all("a", href=True) if "/bond-details/" in a["href"]})
+    out = []
+    for h in links:
+        u = h if h.startswith("http") else "https://www.cholasecurities.com" + h
+        t = get(u, headers={"Accept": "text/html"}).text
+        m = re.search(r"bd-identity-name'>([^<]+).*?ISIN\s*(IN[A-Z0-9]{10})", t, re.S) or \
+            re.search(r'"identifier":\s*"(IN[A-Z0-9]{10})"', t)
+        if not m:
+            continue
+        issuer, isin = (m.group(1).strip(), m.group(2)) if m.lastindex == 2 else (None, m.group(1))
+        title = BeautifulSoup(t, "html.parser").title
+        if not issuer:
+            issuer = re.sub(r"\s+\d.*$", "", title.get_text(strip=True)) if title else h.split("/")[-2].replace("-", " ").title()
+        y = re.search(r"Yield[^0-9]{0,80}?([\d.]+)\s*%", t)
+        out.append(row(issuer, isin, title.get_text(strip=True)[:120] if title else None, kind="Bond",
+                       yld=y.group(1) if y else None, url=u))
+    return out
+
+
+def aspero():
+    pays = _browser_json("https://www.aspero.in/invest/explore", "bond-listing?page", scrolls=20)
+    out, seen = [], set()
+    for d in pays:
+        for b in d.get("items") or []:
+            if b.get("isin") in seen:
+                continue
+            seen.add(b.get("isin"))
+            out.append(row(b.get("name"), b.get("isin"), b.get("name"), kind=b.get("category") or "Bond",
+                           rating=" ".join(filter(None, [b.get("credit_rating_agency"), b.get("credit_rating")])),
+                           yld=b.get("listed_yield"), coupon=b.get("coupon_rate"), maturity=b.get("maturity_date"),
+                           min_inv=b.get("min_investment"), payout=b.get("interest_payment_frequency"),
+                           url=f"https://www.aspero.in/invest/bond/{_slug(b.get('name'))}/{str(b.get('isin')).lower()}"))
+    return out
+
+
+def motilal_oswal():
+    pays = _browser_json("https://bonds.motilaloswal.com/explore-bonds", "getDIYStocksheet", scrolls=4)
+    out, seen = [], set()
+    for d in pays:
+        for b in d.get("Result") or []:
+            if b.get("isin") in seen:
+                continue
+            seen.add(b.get("isin"))
+            pick = lambda rx: next((v for k, v in b.items() if re.search(rx, k, re.I) and v not in (None, "", "N.A.", 0, 0.0)), None)  # noqa: E731
+            out.append(row(b.get("securityName"), b.get("isin"), b.get("securityName"), kind=b.get("securityType") or "Bond",
+                           rating=pick(r"rating"), yld=pick(r"yield|ytm"), coupon=b.get("couponRate"),
+                           maturity=pick(r"maturity"), min_inv=b.get("faceValue"), payout=b.get("ipFrequency"),
+                           url="https://bonds.motilaloswal.com/explore-bonds"))
+    return out
+
+
+def pb_money():
+    pays = _browser_json("https://www.pbmoney.com/quotes", "discovery/quotes", scrolls=6)
+    out, seen = [], set()
+    for d in pays:
+        for b in ((d.get("response") or {}).get("data") or {}).get("list") or []:
+            if b.get("item_type") != "asset" or b.get("isin") in seen:
+                continue
+            seen.add(b.get("isin"))
+            out.append(row(b.get("partner_name") or b.get("asset_name") or b.get("header"), b.get("isin"), b.get("asset_name"),
+                           kind=b.get("category") or "Bond", rating=b.get("rating"), yld=b.get("pre_tax_yield") or b.get("yield_diff"),
+                           maturity=b.get("maturity_date"), tenure=f"{b.get('tenure')}M" if b.get("tenure") else None,
+                           url="https://www.pbmoney.com/quotes"))
+    return out
+
+
+def bonds_partners():
+    pays = _browser_json("https://www.bondspartners.com/AvailableOffers.aspx", "pagename=availableoffers", scrolls=2,
+                         js="() => { try { jQuery('table.dataTable').DataTable().page.len(500).draw(); } catch (e) {} }")
+    out, seen = [], set()
+    for d in pays:
+        for b in d.get("data") or []:
+            if b.get("ISIN") in seen:
+                continue
+            seen.add(b.get("ISIN"))
+            name = b.get("SecurityName") or ""
+            issuer = re.sub(r"^[\d.]+%\s*", "", re.split(r"\s+\d{1,2}-[A-Z]{3}-\d{4}|\(", name)[0]).strip()
+            out.append(row(issuer, b.get("ISIN"), name, kind="Bond", rating=b.get("Rating"), yld=b.get("Yield"),
+                           coupon=b.get("CouponRate"), maturity=b.get("MaturityDate"), payout=b.get("FrequencyOfInterestText"),
+                           url="https://www.bondspartners.com/AvailableOffers.aspx"))
     return out
 
 
@@ -646,7 +1072,7 @@ TODAY = os.environ.get("NCD_DATE") or dt.date.today().isoformat()  # NCD_DATE on
 # name -> (adapter, website)
 PLATFORMS = {
     "Jiraaf": (jiraaf, "https://www.jiraaf.com/active/opportunities"),
-    "Tippsons (TheFixedIncome)": (tipsons, "https://www.thefixedincome.com/products"),
+    "Tippsons (TheFixedIncome)": (tipsons, "https://www.thefixedincome.com/bonds"),
     "Stable Money": (stable_money, "https://stablebonds.in/"),
     "BondsIndia (Digifinn)": (bondsindia, "https://digifinn.com/bonds"),
     "GRIP": (grip, "https://www.gripinvest.in/bonds/explore"),
@@ -666,6 +1092,22 @@ PLATFORMS = {
     "BondScanner": (bondscanner, "https://bondscanner.com/"),
     "Groww": (groww, "https://groww.in/bonds/corporate-bonds"),
     "Altifi": (altifi, "https://altifi.ai/bonds/corporate-bonds"),
+    # added 22-Dec-2026 – from SEBI's official list of registered bond platforms (platform_watch.py)
+    "BondsKart (JM Financial)": (bondskart, "https://bondskart.com/browse"),
+    "Aspero": (aspero, "https://www.aspero.in/invest/explore"),
+    "Equirize": (equirize, "https://www.equirize.com/products/explore"),
+    "PB Money": (pb_money, "https://www.pbmoney.com/quotes"),
+    "MeraDhan (Bondnest)": (meradhan, "https://www.meradhan.co/bonds"),
+    "Motilal Oswal": (motilal_oswal, "https://bonds.motilaloswal.com/explore-bonds"),
+    "MyBond": (mybond, "https://www.mybond.in/"),
+    "Bonds Partners": (bonds_partners, "https://www.bondspartners.com/AvailableOffers.aspx"),
+    "Chola Securities": (chola, "https://www.cholasecurities.com/bonds"),
+    "BondSmart": (bondsmart, "https://www.bondsmart.com/"),
+    "BondVue": (bondvue, "https://bondvue.com/explore_new_ind"),
+    "InCred Money (Biddeasy)": (incred_money, "https://www.incredmoney.com/"),
+    "Allvest": (allvest, "https://www.allvest.co/bonds/explore"),
+    # added 24-Dec-2026
+    "Bondbazaar (public list)": (bondbazaar, "https://www.bondbazaar.com/"),
     # added 12-Dec-2026 – market-data reference (NSE RFQ trades), not a place to sell bonds
     "EZBond (NSE trades)": (ezbond, "https://ezbond.in/bonds"),
     "Capri Global": (page_watch("Capri Global", "https://www.capriloans.in/investors/",
@@ -1088,7 +1530,15 @@ def login(platform):
             ctx.close()
         except Exception:  # noqa: BLE001
             pass
-    print("Saved. Daily runs will now include Wint Wealth.")
+    print("Checking that the login was saved ...")
+    try:
+        n = len(wint_wealth())
+        print(f"OK – login saved, {n} Wint bonds can be read. Daily runs will now include Wint Wealth.")
+    except NeedsLogin:
+        print("NOT saved – Wint still shows 'Get OTP'. Run the command again and close the window only\n"
+              "AFTER you can see the bond list with your account logged in.")
+    except Exception as e:  # noqa: BLE001
+        print(f"Logged in, but reading bonds failed: {e}")
 
 
 if __name__ == "__main__":
